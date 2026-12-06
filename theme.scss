@@ -1,0 +1,181 @@
+/*-- scss:defaults --*/
+
+// Callout-System (siehe Legende in Kapitel 0): Farbe und Icon stehen fuer eine Funktion
+$callout-color-note: #003A70;      // Orientierung: Lernziele, Lernpfad, Einstiegs-Check, Wie es weitergeht
+$callout-color-tip: #869E2F;       // Mitdenken: Gedankenexperiment, Kurz innehalten, Uebung, Reflexion
+$callout-color-important: #3F8585; // Loesungsvorschlag
+$callout-color-caution: #6B685F;   // Vertiefung und Beispiel: Exkurs, Fallbeispiel, Aus der Forschung am CDE
+$callout-color-warning: #E54D23;   // Kritisch betrachtet: Grenzen eines Modells, Gegenpositionen
+
+.sidebar-title {
+  color: #222322;
+}
+
+div.sidebar-item-container .active {
+  font-weight: bold;
+}
+
+.sidebar nav[role=doc-toc] ul>li>a.active, .sidebar nav[role=doc-toc] ul>li>ul>li>a.active{
+  font-weight: bold;
+}
+
+img.quarto-cover-image {
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+}
+
+div.sidebar-item-container .active{
+  color: #003A70 !important;
+}
+
+.sidebar-navigation a:hover{
+  color: #E54D23 !important;
+}
+
+.nav-link.active {
+  background-color: #EEECEA!important;
+}
+
+.footnotes{
+  font-size: .9rem;
+  color: var(--bs-gray-700);
+}
+
+// colours
+
+// main
+$primary: #003A70 !default;
+$link-color: #003A70;
+
+// sidebar
+$sidebar-hl: #E54D23 !default;
+
+// table of contents
+
+$toc-color: #000;
+$toc-active-border: #003A70;
+$toc-active-background: #EEECEA!default;
+
+// packages
+// hex logo
+.hex-logo{
+  padding-right: 15px; 
+  padding-left: 15px;
+}
+
+.sidebar-item .bi-file-earmark-pdf + span {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #555;
+}
+
+/* Custom callout for Learning Outcomes */
+.learning {
+  border: 1px solid #f5f5f5;
+  border-left: 6px solid gray;
+  border-radius: 4px;
+  margin-bottom: 1.5em;
+}
+
+.learning-header {
+  border: none;
+  margin-left: 0em;
+  padding-left:  60px;
+  padding-top:  5px;
+  color: black;
+  background-color: #f5f5f5;
+  border-top-right-radius: 4px;
+  font-size: 1em;
+  font-weight: bold;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  background-position: 15px center;
+  background-image: url("target-icon.png");
+  align-items: center;
+  }
+
+.learning-body {
+  padding-top: 5px;
+  padding-left: 10px;
+  padding-right:1em;
+  color: black;
+  background-color: white;
+  border-bottom-right-radius: 4px;
+  }
+  
+.small-table {
+  font-size: 0.85rem;   // or 0.8rem if you need smaller
+  line-height: 1.25;
+}
+
+.vsmall-table {
+  font-size: 0.8rem;   // or 0.8rem if you need smaller
+  line-height: 1.25;
+}
+
+/* Chapter header images */
+img.chapter-header {
+  width: 100%;
+  aspect-ratio: 12 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 0.25rem;
+}
+
+.header-credit {
+  font-size: 0.75rem;
+  color: var(--bs-gray-600);
+  margin-bottom: 1.5rem;
+}
+
+/* Chapter cards on the welcome page */
+.chapter-cards img {
+  width: 100%;
+  aspect-ratio: 12 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+  transition: opacity .2s;
+}
+.chapter-cards a:hover img { opacity: .85; }
+
+/*-- scss:rules --*/
+
+// Eigene Icons (Bootstrap Icons, von Quarto mitgeliefert) statt der Standard-Icons
+.callout .callout-icon::before {
+  background-image: none !important;
+  font-family: "bootstrap-icons" !important;
+  font-style: normal;
+  font-size: 1.05rem;
+  line-height: 1;
+  width: auto !important;
+  height: auto !important;
+  display: inline-block;
+}
+.callout-note .callout-icon::before      { content: "\f2d1"; color: $callout-color-note; }      // compass
+.callout-tip .callout-icon::before       { content: "\f46b"; color: $callout-color-tip; }       // lightbulb
+.callout-important .callout-icon::before { content: "\f270"; color: $callout-color-important; } // check2-circle
+.callout-caution .callout-icon::before   { content: "\f194"; color: $callout-color-caution; }   // book
+.callout-warning .callout-icon::before   { content: "\f52a"; color: $callout-color-warning; }   // search
+
+// Icon im Kopf rechtsbündig: Titel links, dann Icon, dann (falls eingeklappt) der Pfeil
+.callout .callout-header { align-items: center; }
+.callout .callout-header .callout-title-container { order: 1; }
+.callout .callout-header .callout-icon-container {
+  order: 2;
+  margin-left: auto;
+  padding: 0 0 0 .6em !important;
+}
+.callout .callout-header .callout-icon::before { font-size: 1.25rem; }
+.callout .callout-header .callout-btn-toggle { order: 3; float: none !important; }
+
+// Langer Buchtitel in der Sidebar ("Nachhaltigkeitstransformation") darf umbrechen statt abgeschnitten zu werden
+.sidebar-title,
+.sidebar-header .sidebar-title a {
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  white-space: normal;
+}
+
+// Legende in Kapitel 0
+.callout-legend i { font-size: 1.1rem; }

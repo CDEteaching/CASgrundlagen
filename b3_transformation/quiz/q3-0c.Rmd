@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussage beschreibt die Position der sozialwissenschaftlichen Transformationsforschung zur Gestaltbarkeit am besten?
+
+Answerlist
+----------
+* Transformationen sind Mischformen aus gezielter Gestaltung und eigendynamischen Entwicklungen
+* Transformationen lassen sich mit genügend politischem Willen vollständig planen
+* Transformationen geschehen von selbst, Gestaltung ist wirkungslos
+* Transformationen werden ausschliesslich durch neue Technologien ausgelöst
+
+Solution
+========
+Die Forschung sieht Gestaltungsmöglichkeiten in einzelnen Bereichen, erwartet aber wenig von der Idee, einen umfassenden Umbau gezielt zu steuern. Transformation ist ein kontingenter, offener Prozess.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Zu viele Ebenen, Interessen und Krisen greifen ineinander.
+* Falsch: Gezielte Eingriffe verschieben Bedingungen, wenn auch mit Nebenfolgen.
+* Falsch: Technik ist nur ein Element unter vielen.
+
+Meta-information
+================
+exname: Gestaltbarkeit Vorwissen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

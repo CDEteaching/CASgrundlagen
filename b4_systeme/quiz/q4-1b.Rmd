@@ -1,0 +1,28 @@
+Question
+========
+Eine Gemeinde baut eine Umfahrungsstrasse, um das Zentrum vom Verkehr zu entlasten. Zehn Jahre später ist der Verkehr im Zentrum wieder gleich hoch wie vorher. Welche Erklärung passt am besten zum Systemdenken?
+
+Answerlist
+----------
+* Die neue Kapazität hat zusätzlichen Verkehr angezogen (verstärkende Rückkopplung)
+* Die Umfahrung wurde technisch schlecht geplant
+* Die Bevölkerung hat sich nicht an die neue Verkehrsführung gehalten
+* Zehn Jahre sind zu kurz, um eine Wirkung zu messen
+
+Solution
+========
+Zusätzliche Strassenkapazität macht Autofahren attraktiver und erzeugt neuen Verkehr. Dieser Effekt ist in der Verkehrsforschung als induzierter Verkehr bekannt.
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch
+* Falsch
+
+Meta-information
+================
+exname: Induzierter Verkehr
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

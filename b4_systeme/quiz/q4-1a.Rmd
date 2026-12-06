@@ -1,0 +1,28 @@
+Question
+========
+In einem Unternehmen steigt der Papierverbrauch trotz Sparkampagne. Welche der folgenden Aussagen beschreiben die Ebene der **Strukturen** im Eisbergmodell?
+
+Answerlist
+----------
+* Verträge verlangen unterschriebene Originale auf Papier
+* Das Budget für Druckerpapier ist zentral und wird nie überprüft
+* Im letzten Quartal wurden 20 % mehr Papier bestellt
+* "Was auf Papier steht, gilt"
+
+Solution
+========
+Strukturen sind Regeln, Abläufe und Ressourcenflüsse, die ein Muster hervorbringen. Die Bestellmenge ist ein Muster, der Satz "Was auf Papier steht, gilt" ein Denkmodell.
+
+Answerlist
+----------
+* Richtig: eine Regel
+* Richtig: ein Ressourcenfluss
+* Falsch: ein Muster
+* Falsch: ein Denkmodell
+
+Meta-information
+================
+exname: Eisberg Strukturen
+extype: mchoice
+exsolution: 1100
+exshuffle: TRUE

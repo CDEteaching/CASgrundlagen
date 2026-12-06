@@ -1,0 +1,45 @@
+## 4.1 Warum gute Massnahmen verpuffen
+
+Ein System ist mehr als die Summe seiner Teile. Es besteht aus Elementen (Menschen, Organisationen, Infrastrukturen, Regeln), aus den Beziehungen zwischen ihnen und aus einem Zweck oder einer Funktion, die sich oft erst im Verhalten des Ganzen zeigt. Das Verkehrssystem einer Gemeinde umfasst Strassen, Autos, Busse und Velos, aber auch Bauvorschriften, Steuerabzüge, Ladenöffnungszeiten, Gewohnheiten und Vorstellungen davon, was ein gutes Leben ist.
+
+Systeme haben drei Eigenschaften, die im Alltag der Nachhaltigkeitsarbeit besonders oft unterschätzt werden.
+
+**Rückkopplungen.** Wirkungen wirken auf ihre Ursachen zurück. Bei einer *verstärkenden* Rückkopplung schaukelt sich etwas auf: Mehr Autoverkehr führt zu Staus, Staus führen zu Forderungen nach mehr Strassenkapazität, mehr Kapazität macht das Autofahren attraktiver, und der Verkehr nimmt weiter zu. Bei einer *ausgleichenden* Rückkopplung pendelt sich etwas ein: Wird es auf der Strasse zu eng, weichen manche auf andere Zeiten oder Verkehrsmittel aus.
+
+**Verzögerungen.** Zwischen Ursache und Wirkung liegen oft Jahre. Eine Heizung wird alle 20 bis 30 Jahre ersetzt, ein Quartier alle 50 bis 100 Jahre umgebaut. Was heute entschieden wird, prägt die Emissionen bis weit über 2050 hinaus.
+
+**Nebenwirkungen.** Massnahmen wirken auch dort, wo man es nicht beabsichtigt hat. Effizienzgewinne etwa verpuffen, wenn sie in mehr Konsum umgesetzt werden (Rebound, siehe Kapitel 2).
+
+Daraus folgt eine unbequeme Einsicht: Wer nur an einzelnen Symptomen ansetzt, wird vom System oft ausgebremst. Ein Systembild hilft, die Kräfte zu erkennen, die ein Problem stabil halten.
+
+### Das Eisbergmodell
+
+Das Eisbergmodell ist ein einfaches Werkzeug, um ein Ereignis auf vier Ebenen zu betrachten. Nur die Spitze ist sichtbar, der grössere Teil liegt unter der Wasseroberfläche.
+
+| Ebene | Leitfrage | Rebmatt |
+|---|---|---|
+| **Ereignisse** | Was ist passiert? | Die Begegnungszone scheitert an der Urne. |
+| **Muster** | Was wiederholt sich über die Zeit? | Der Autoverkehr wächst seit 20 Jahren, Verkehrsprojekte scheitern regelmässig knapp. |
+| **Strukturen** | Was erzeugt diese Muster? | Die Hauptachse ist eine Kantonsstrasse, das Parkplatzreglement schreibt Mindestzahlen vor, der Bus fährt nur im Halbstundentakt. |
+| **Denkmodelle** | Welche Annahmen halten die Strukturen aufrecht? | "Ohne Parkplätze stirbt das Gewerbe." "Auto heisst Freiheit." "Klimaschutz ist Sache der Technik." |
+
+Je tiefer die Ebene, desto grösser die Hebelwirkung, aber auch desto langsamer und umstrittener der Wandel. Ein Ereignis lässt sich mit einer Kampagne beantworten. Ein Denkmodell verändert sich über Jahre, durch neue Erfahrungen, Debatten und Vorbilder.
+
+### Hebelpunkte
+
+Ein ähnliches Argument macht die Systemforscherin Donella Meadows [-@meadowsLeveragePointsPlaces1999]. Sie beschreibt zwölf **Hebelpunkte** (*leverage points*), an denen man in ein System eingreifen kann, und ordnet sie nach ihrer Wirkung. @absonLeveragePointsSustainability2017 fassen sie zu vier Bereichen zusammen, die sich gut auf den Eisberg legen lassen:
+
+| Hebel | Was gehört dazu? | Ebene im Eisberg | Beispiel Rebmatt |
+|---|---|---|---|
+| **Parameter** (flach) | Zahlen wie Gebühren, Subventionen, Grenzwerte | Ereignisse | Die Parkgebühr steigt um 50 Rappen. |
+| **Rückkopplungen** | Stärke und Tempo von verstärkenden und bremsenden Kreisläufen | Muster | Ein dichterer Bustakt gewinnt Fahrgäste, die wiederum ein besseres Angebot rechtfertigen. |
+| **Gestaltung** | Regeln, Informationsflüsse, wer entscheidet | Strukturen | Das Parkplatzreglement legt Höchst- statt Mindestzahlen fest. |
+| **Absicht** (tief) | Ziele des Systems, Paradigmen, die Fähigkeit, Paradigmen zu wechseln | Denkmodelle | Die Hauptstrasse gilt nicht mehr als Verkehrsachse, sondern als Lebensraum. |
+
+Flache Hebel sind leicht zu bedienen, verändern aber wenig. Tiefe Hebel wirken stark, sind aber schwer zu bewegen. Meadows' Pointe: Die meiste Aufmerksamkeit gilt den Parametern, obwohl sie am wenigsten bewirken. Deshalb setzt Göpel (Abschnitt 2.4) beim Wandel der Denkmuster an, dem tiefsten Hebel. In der Praxis braucht es meist beides: flache Hebel, die rasch etwas bewegen, und tiefe, die dafür sorgen, dass die Richtung stimmt.
+
+::: {.callout-warning collapse="true"}
+## Grenzen des Modells
+
+Das Eisbergmodell ordnet, es erklärt nicht. Es sagt nichts darüber, *wer* Strukturen schafft und verteidigt, und es kann den Eindruck erwecken, Systeme seien neutrale Mechanismen. Tatsächlich profitieren manche Akteure von bestehenden Strukturen mehr als andere. Diese Frage nehmen die sechs Bedingungen im nächsten Abschnitt und dann Kapitel 5 auf.
+:::

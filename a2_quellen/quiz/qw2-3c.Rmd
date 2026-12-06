@@ -1,0 +1,28 @@
+Question
+========
+Der Bericht "Zürcher Begegnungszone: Läden schliessen reihenweise" stützt sich auf Aussagen von zwei Ladenbesitzer:innen. Wie gehen Sie damit um?
+
+Answerlist
+----------
+* Ich suche nach Daten zur Entwicklung der Läden in diesem Quartier, bevor ich den Bericht verwende
+* Ich übernehme die Aussage, weil Medien Fakten prüfen
+* Ich ignoriere Medienberichte grundsätzlich
+* Ich zitiere den Bericht als Beleg für die Wirkung von Begegnungszonen
+
+Solution
+========
+Medienberichte sind schnell und machen Debatten sichtbar, beruhen aber oft auf Einzelfällen. Gehen Sie zur Originalquelle oder zu Daten zurück.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Medienberichte spitzen oft zu und stützen sich auf Einzelfälle.
+* Falsch: Medien machen Debatten sichtbar und können auf Quellen hinweisen.
+* Falsch
+
+Meta-information
+================
+exname: Quellen-Check Medienbericht
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

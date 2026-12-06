@@ -1,0 +1,33 @@
+## 4.3 Pfadabhängigkeiten und Lock-ins
+
+Warum hält sich etwas, obwohl alle wissen, dass es nicht nachhaltig ist? Ein Teil der Antwort liegt in der Geschichte.
+
+**Pfadabhängigkeit** bedeutet: Frühere Entscheidungen schränken spätere Möglichkeiten ein. Wenn eine Technologie, eine Infrastruktur oder eine Regel einmal etabliert ist, wird sie mit jeder Nutzung günstiger, vertrauter und besser vernetzt. Alternativen müssen dann nicht nur besser sein, sondern gegen ein ganzes eingespieltes System antreten.
+
+Vier Mechanismen stabilisieren einen Pfad:
+
+- **Skaleneffekte und versunkene Kosten:** Strassen, Pipelines, Heizungen und Gebäude sind teuer und langlebig. Wer investiert hat, will sie nutzen.
+- **Netzwerkeffekte:** Je mehr Menschen ein Auto haben, desto mehr Einkaufszentren entstehen an Autobahnausfahrten, und desto mehr braucht man ein Auto.
+- **Institutionen:** Reglemente, Normen, Steuerabzüge und Finanzierungsregeln schreiben den Pfad fest. Ein Beispiel ist die Parkplatzpflicht in vielen Bauordnungen.
+- **Gewohnheiten und Identitäten:** Routinen sparen Energie, und sie werden Teil davon, wer wir sind ("Ich bin Autofahrer", "Wir sind ein Industriekanton").
+
+Wenn diese Mechanismen sich gegenseitig verstärken, spricht man von einem **Lock-in**. Für fossile Energie ist der Begriff *Carbon Lock-in* geläufig geworden: Technik, Infrastruktur, Organisationen und Institutionen sind so ineinander verzahnt, dass ein Ausstieg auch dann schwerfällt, wenn klimafreundliche Alternativen verfügbar und günstiger sind.
+
+Lock-ins gibt es nicht nur bei einzelnen Technologien, sondern auch im Wirtschaftssystem als Ganzem. Unternehmen investieren nur, wenn sie Profite erwarten, und das setzt wachsende Absatzmärkte voraus. Bleibt das Wachstum aus, sinken Investitionen, Einkommen und Beschäftigung. Auch die Sozialversicherungen hängen in ihrer heutigen Finanzierung daran. Im Ausschnitt aus der Vorlesung "Wirtschaft im Wandel" geht es um diesen Mechanismus (1:40 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k4_wachstum.mp4" type="video/mp4">
+  <track kind="captions" src="media/k4_wachstum.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+Wachstum ist in dieser Sicht weniger ein Ziel der einzelnen Akteure als eine Bedingung für die Stabilität des Systems. Das erklärt, warum Vorschläge, die Wachstum in Frage stellen, so schwer mehrheitsfähig sind, auch bei Menschen, die das Problem sehen.
+
+Pfadabhängigkeit ist kein Schicksal. Pfade können verlassen werden, aber meist nicht schrittweise und nicht ohne Kosten für jene, die vom alten Pfad profitieren. Hier liegt ein Grund, warum Transformation umkämpft ist (Kapitel 5).
+
+::: {.callout-caution collapse="true"}
+## Beispiel: Der Pfad von Rebmatt
+
+In den 1970er-Jahren wurde die Hauptstrasse ausgebaut und an die Autobahn angeschlossen. Das Zentrum verlor seine Läden an ein Einkaufszentrum am Ortsrand. Das Gewerbe, das im Zentrum blieb, ist heute stark von Kundschaft mit dem Auto abhängig, oder glaubt, es zu sein. Die Strasse gehört dem Kanton, der sie als Durchgangsachse plant. Jede dieser Entscheidungen war damals vernünftig. Zusammen bilden sie den Pfad, an dem die Begegnungszone gescheitert ist.
+:::

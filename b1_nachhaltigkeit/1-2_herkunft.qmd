@@ -1,0 +1,39 @@
+## 1.2 Woher das Konzept kommt
+
+Das Leitbild der nachhaltigen Entwicklung ist aus zwei Strängen zusammengewachsen: einer Debatte über die Grenzen natürlicher Ressourcen und einer Debatte darüber, was "Entwicklung" bedeutet. @fig-zwei-straenge zeigt, wie die beiden Stränge im Brundtland-Bericht von 1987 zusammenkommen.
+
+![Zwei Stränge der Nachhaltigkeitsdebatte: Nachhaltigkeit (ökologische Perspektive) und Entwicklung (ökonomische und soziale Perspektive) kommen im Brundtland-Bericht zusammen. Quelle: Eigene Darstellung CDE, erschienen in @baderLangeGeschichteNachhaltigkeit2026.](images/zwei_straenge.png){#fig-zwei-straenge fig-alt="Zeitstrahl mit zwei Linien. Obere Linie Nachhaltigkeit (ökologische Perspektive): 1713 Carlowitz, 18. Jahrhundert Diskussion über die Endlichkeit der Ressourcen, 1800 bis 1950 technischer Fortschritt vor Nachhaltigkeit, 1972 Club of Rome, 1970er- und 1980er-Jahre Umweltdebatten. Untere Linie Entwicklung (ökonomische und soziale Perspektive): 1950er- und 1960er-Jahre Entwicklungshilfe als Geopolitik, bis 1970 Entwicklung über Industrialisierung, 1970er-Jahre soziale Entwicklung als Leitlinie, 1980er-Jahre Strukturanpassung. Beide Linien treffen sich 1987 im Brundtland-Bericht und laufen danach verflochten weiter: 1992 Rio, ab 1990 Nachhaltigkeit als globaler Politikrahmen, 2000 Millenniumsziele, 2015 Agenda 2030."}
+
+### Strang 1: Nachhaltigkeit und die Endlichkeit der Ressourcen
+
+Der Begriff stammt aus der Forstwirtschaft. 1713 forderte der sächsische Oberberghauptmann Hans Carl von Carlowitz in seiner *Sylvicultura oeconomica* [@voncarlowitzSylviculturaOeconomicaOder1713] eine "nachhaltende" Nutzung des Waldes: Es soll nicht mehr Holz geschlagen werden, als nachwächst. Daraus entstand später das Prinzip des *maximum sustainable yield*, des höchsten dauerhaft möglichen Ertrags einer Ressource.
+
+Thomas Robert Malthus warnte Ende des 18. Jahrhunderts, die Bevölkerung wachse schneller als die Nahrungsmittelproduktion. Seine Prognose traf nicht ein, und seine Theorie wurde politisch missbraucht: Während der grossen Hungersnot in Irland (1845-1852) dienten malthusianische Argumente dazu, das Ausbleiben britischer Hilfe zu rechtfertigen. Daran lässt sich eine bleibende Frage festmachen: Wer gilt als "zu viel", wenn von Grenzen die Rede ist?
+
+1972 erschien der Bericht *The Limits to Growth* an den Club of Rome. Mit Computersimulationen zeigte er, dass exponentielles Wachstum von Bevölkerung, Produktion und Umweltverbrauch in einer endlichen Welt zu einem Zusammenbruch führen kann, wenn sich nichts ändert. Der Bericht wurde als zu vereinfacht kritisiert, prägt die Debatte aber bis heute.
+
+### Strang 2: Was heisst Entwicklung?
+
+Nach dem Zweiten Weltkrieg wurde "Entwicklung" zu einem geopolitischen Projekt, lange verstanden als nachholende Industrialisierung nach westlichem Vorbild. Kritische Ansätze von der Dependenztheorie bis zum Post-Development haben diese Vorstellung grundsätzlich in Frage gestellt und darauf hingewiesen, dass Armut im globalen Süden auch mit ungleichen Weltwirtschaftsbeziehungen zu tun hat.
+
+### Die Stränge verbinden sich
+
+| Jahr | Ereignis | Bedeutung |
+|---|---|---|
+| 1713 | Carlowitz, *Sylvicultura oeconomica* | Erste Formulierung des Nachhaltigkeitsprinzips (Forstwirtschaft) |
+| 1972 | *Limits to Growth* [@meadowsLimitsGrowthReport1972]; UNO-Umweltkonferenz Stockholm | Grenzen des Wachstums werden zum Thema; Indira Gandhi nennt Armut "den grössten Umweltverschmutzer" |
+| 1987 | Brundtland-Bericht *Our Common Future* | Definition der nachhaltigen Entwicklung, Verbindung von Umwelt und Entwicklung |
+| 1992 | Rio-Konferenz (Erdgipfel) | Klima- und Biodiversitätskonvention, Agenda 21 mit Auftrag an die Gemeinden ("Lokale Agenda 21") |
+| 2000 | Millenniumsziele (MDGs) | Acht Ziele bis 2015, vor allem für Länder des globalen Südens |
+| 2009 | Planetare Grenzen [@rockstromSafeOperatingSpace2009] | Naturwissenschaftliche Vermessung des "sicheren Handlungsraums" |
+| 2015 | Agenda 2030 mit 17 SDGs; Pariser Klimaabkommen | Ziele gelten für alle Länder, auch für die Schweiz; Begrenzung der Erwärmung auf deutlich unter 2 °C |
+
+<!-- Später ersetzen durch die H5P-Zeitleiste (Kurzname ch1-zeitleiste), Drehbuch: h5p/drehbuecher/ch1-zeitleiste.md -->
+
+Der **Brundtland-Bericht** von 1987 brachte die beiden Stränge zusammen. Seine Diagnose: Globale Umweltprobleme gehen auf nicht nachhaltige Konsum- und Produktionsmuster im Norden und auf grosse Armut im Süden zurück. Daraus folgt die bis heute meistzitierte Definition:
+
+> "Nachhaltige Entwicklung ist eine Entwicklung, welche die Bedürfnisse gegenwärtiger Generationen befriedigt, ohne zu riskieren, dass künftige Generationen ihre Bedürfnisse nicht befriedigen können." [@hauffUnsereGemeinsameZukunft1987, S. 46]
+
+Die Definition enthält zwei Gerechtigkeitsperspektiven. Die **intergenerationelle** Gerechtigkeit betrifft das Verhältnis zu zukünftigen Generationen. Die **intragenerationelle** Gerechtigkeit betrifft das Verhältnis zwischen heute lebenden Menschen, global und innerhalb eines Landes. Beide sind in der Praxis oft schwerer zu vereinbaren, als die Definition vermuten lässt.
+
+Auf die Definition folgten Vereinbarungen, aber selten verbindliche Pflichten. Keines der Rio-Dokumente enthielt überprüfbare Verpflichtungen. Die Bilanz nach über 30 Jahren ist ernüchternd: Die globalen CO₂-Emissionen liegen deutlich über dem Niveau von 1990, der Verlust der Artenvielfalt geht weiter, und die Ungleichheit hat in vielen Ländern zugenommen. Diese Lücke zwischen Leitbild und Wirklichkeit ist der Ausgangspunkt von Kapitel 2.

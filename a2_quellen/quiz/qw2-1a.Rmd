@@ -1,0 +1,28 @@
+Question
+========
+Wozu dient eine Literaturverwaltung wie Zotero?
+
+Answerlist
+----------
+* Quellen sammeln, ordnen und mit Notizen versehen
+* Zitierstil und Literaturverzeichnis automatisch einheitlich gestalten
+* Die Qualität einer Quelle automatisch beurteilen
+* Texte automatisch zusammenfassen
+
+Solution
+========
+Eine Literaturverwaltung ordnet Quellen und setzt den Zitierstil im Text und im Verzeichnis automatisch um. Die Beurteilung der Quellen nimmt sie Ihnen nicht ab.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Die Beurteilung bleibt Ihre Aufgabe.
+* Falsch
+
+Meta-information
+================
+exname: Literaturverwaltung
+extype: mchoice
+exsolution: 1100
+exshuffle: TRUE

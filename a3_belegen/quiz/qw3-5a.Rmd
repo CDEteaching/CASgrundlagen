@@ -1,0 +1,28 @@
+Question
+========
+Sie befragen Mitarbeitende Ihrer Organisation zu ihrem Pendelverhalten. Was gehört zu einem redlichen Vorgehen?
+
+Answerlist
+----------
+* Die Teilnahme ist freiwillig
+* Die Befragten wissen, wozu die Daten verwendet werden, und stimmen zu
+* Die Antworten werden vertraulich behandelt und wenn möglich anonymisiert
+* Wer nicht teilnimmt, wird der Leitung gemeldet
+
+Solution
+========
+Freiwilligkeit, informierte Einwilligung und Vertraulichkeit sind Grundregeln, wenn Menschen Auskunft geben. Zudem gilt das Datenschutzgesetz.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Richtig
+* Falsch: Niemand darf durch die (Nicht-)Teilnahme einen Nachteil erleiden.
+
+Meta-information
+================
+exname: Integritaet
+extype: mchoice
+exsolution: 1110
+exshuffle: TRUE

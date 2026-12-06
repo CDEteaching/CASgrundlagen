@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussage zur Verteilung der globalen Treibhausgasemissionen 1990-2019 trifft zu?
+
+Answerlist
+----------
+* Das reichste Prozent verursachte mehr Emissionen als die ärmere Hälfte der Weltbevölkerung
+* Alle Menschen tragen ungefähr gleich viel zu den Emissionen bei
+* Die ärmere Hälfte der Weltbevölkerung verursachte rund die Hälfte der Emissionen
+* Emissionen hängen nicht mit dem Einkommen zusammen
+
+Solution
+========
+Das reichste Prozent verursachte 16,9 %, die ärmere Hälfte 11,5 % der globalen Emissionen (Chancel 2022, zitiert in Niederhauser et al. 2025).
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch: Es waren 11,5 %.
+* Falsch
+
+Meta-information
+================
+exname: Ungleiche Emissionen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

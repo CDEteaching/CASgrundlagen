@@ -1,0 +1,28 @@
+Question
+========
+Welche der folgenden Aussagen ist eine **normative** Aussage?
+
+Answerlist
+----------
+* Die Gemeinde sollte bis 2040 netto null Emissionen erreichen
+* Die Emissionen der Gemeinde sind seit 2019 um 6 % gesunken
+* Der Verkehr verursacht den grössten Teil der Emissionen
+* Ölheizungen werden im Schnitt alle 20 bis 30 Jahre ersetzt
+
+Solution
+========
+Normative Aussagen sagen, was sein soll. Empirische Aussagen beschreiben, was ist, und lassen sich prüfen.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das ist eine empirische, überprüfbare Aussage.
+* Falsch: Das ist eine empirische Aussage.
+* Falsch: Das ist eine empirische Aussage.
+
+Meta-information
+================
+exname: Normative Aussage
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

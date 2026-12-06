@@ -1,0 +1,28 @@
+Question
+========
+Was meint "Pfadabhängigkeit"?
+
+Answerlist
+----------
+* Frühere Entscheidungen schränken spätere Handlungsmöglichkeiten ein
+* Transformationen verlaufen immer entlang eines vorher geplanten Pfads
+* Nachhaltige Entwicklung hängt vom gewählten Pfad zur Netto-Null ab
+* Organisationen folgen dem Beispiel von Vorreitern
+
+Solution
+========
+Pfadabhängigkeit bedeutet, dass einmal etablierte Technologien, Infrastrukturen und Regeln mit jeder Nutzung stabiler werden und Alternativen erschweren.
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch
+* Falsch
+
+Meta-information
+================
+exname: Pfadabhaengigkeit Begriff
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

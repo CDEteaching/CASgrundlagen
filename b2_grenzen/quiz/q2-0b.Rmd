@@ -1,0 +1,28 @@
+Question
+========
+Was beschreibt der **Rebound-Effekt**?
+
+Answerlist
+----------
+* Effizienzgewinne führen zu Mehrverbrauch, der einen Teil der Einsparung wieder aufzehrt
+* Nach einer Krise erholt sich die Wirtschaft schneller als erwartet
+* Rezyklierte Materialien werden wieder in denselben Produkten eingesetzt
+* Eine Massnahme wird nach Protesten zurückgenommen
+
+Solution
+========
+Effizienz macht Güter und Dienstleistungen günstiger oder bequemer. Das kann zu mehr Nutzung führen (direkter Rebound) oder das Gesparte fliesst in anderen Konsum (indirekter Rebound).
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch: Das beschreibt einen geschlossenen Kreislauf.
+* Falsch
+
+Meta-information
+================
+exname: Rebound
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

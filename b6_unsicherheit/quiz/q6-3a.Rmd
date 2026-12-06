@@ -1,0 +1,28 @@
+Question
+========
+Ein Gemeinderat sagt: "Wir warten mit Massnahmen, bis die Wirkung wissenschaftlich klar ist." Was lässt sich aus Sicht dieses Kapitels dazu sagen?
+
+Answerlist
+----------
+* Warten ist auch eine Entscheidung mit Folgen, die nur weniger sichtbar sind
+* Bei vertrackten Problemen wird die Wirkung oft nie ganz klar sein
+* Die Forderung nach mehr Wissen kann auch dazu dienen, eine Entscheidung aufzuschieben
+* Warten ist immer die verantwortungsvollste Option, weil sie keine Risiken schafft
+
+Solution
+========
+Auch Nicht-Handeln hat Folgen. Das Vorsorgeprinzip macht sichtbar, dass Warten das eine Risiko höher gewichtet als das andere.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Richtig
+* Falsch: Auch Warten hat Risiken.
+
+Meta-information
+================
+exname: Warten als Entscheidung
+extype: mchoice
+exsolution: 1110
+exshuffle: TRUE

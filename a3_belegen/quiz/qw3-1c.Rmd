@@ -1,0 +1,24 @@
+Question
+========
+Sie lassen einen Absatz von einem KI-Chatbot schreiben, prüfen die Fakten und übernehmen ihn, ohne den KI-Einsatz offenzulegen. Ist das in Ordnung?
+
+Answerlist
+----------
+* Nein, der KI-Einsatz muss offengelegt werden
+* Ja, weil die Fakten geprüft sind
+
+Solution
+========
+Ob man das Plagiat nennt, ist umstritten. Unredlich ist es in jedem Fall: Die KI-Richtlinien des CDE verlangen, den Einsatz von KI offenzulegen.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Geprüfte Fakten ersetzen die Offenlegung nicht.
+
+Meta-information
+================
+exname: Plagiat KI-Text
+extype: schoice
+exsolution: 10
+exshuffle: TRUE

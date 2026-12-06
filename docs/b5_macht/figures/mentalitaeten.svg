@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="619.2pt" viewBox="0 0 576 619.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T08:31:19.136323</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 619.2 
+L 576 619.2 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 57.6 557.28 
+L 558.72 557.28 
+L 558.72 61.92 
+L 57.6 61.92 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 57.6 356.777143 
+L 558.72 356.777143 
+" clip-path="url(#p82b71fe384)" style="fill: none; stroke: #d8d5ce; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 323.150769 557.28 
+L 323.150769 61.92 
+" clip-path="url(#p82b71fe384)" style="fill: none; stroke: #d8d5ce; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 149.02433 399.427473 
+C 178.269934 402.257033 209.776075 388.049971 236.603891 359.935228 
+C 263.431707 331.820485 283.390826 292.093504 292.085483 249.503693 
+C 300.78014 206.913882 297.500456 164.93851 282.968742 132.822164 
+C 268.437028 100.705819 243.839735 81.070658 214.594131 78.241098 
+C 185.348527 75.411538 153.842386 89.6186 127.01457 117.733343 
+C 100.186755 145.848087 80.227636 185.575067 71.532979 228.164878 
+C 62.838321 270.754689 66.118006 312.730062 80.64972 344.846407 
+C 95.181434 376.962752 119.778727 396.597913 149.02433 399.427473 
+z
+" clip-path="url(#p82b71fe384)" style="fill: #7badad; opacity: 0.22"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 391.68 429.017143 
+C 420.077132 429.017143 447.315014 409.599637 467.394818 375.041107 
+C 487.474623 340.482576 498.756923 293.604571 498.756923 244.731429 
+C 498.756923 195.858286 487.474623 148.980281 467.394818 114.42175 
+C 447.315014 79.86322 420.077132 60.445714 391.68 60.445714 
+C 363.282868 60.445714 336.044986 79.86322 315.965182 114.42175 
+C 295.885377 148.980281 284.603077 195.858286 284.603077 244.731429 
+C 284.603077 293.604571 295.885377 340.482576 315.965182 375.041107 
+C 336.044986 409.599637 363.282868 429.017143 391.68 429.017143 
+z
+" clip-path="url(#p82b71fe384)" style="fill: #e8b53a; opacity: 0.22"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 331.716923 527.794286 
+C 366.929367 527.794286 400.70434 522.202044 425.603298 512.249187 
+C 450.502256 502.296331 464.492308 488.795465 464.492308 474.72 
+C 464.492308 460.644535 450.502256 447.143669 425.603298 437.190813 
+C 400.70434 427.237956 366.929367 421.645714 331.716923 421.645714 
+C 296.504479 421.645714 262.729506 427.237956 237.830548 437.190813 
+C 212.931591 447.143669 198.941538 460.644535 198.941538 474.72 
+C 198.941538 488.795465 212.931591 502.296331 237.830548 512.249187 
+C 262.729506 522.202044 296.504479 527.794286 331.716923 527.794286 
+z
+" clip-path="url(#p82b71fe384)" style="fill: #e54d23; opacity: 0.22"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_3">
+      <defs>
+       <path id="m3bb16f4dfc" d="M 0 0 
+L 0 3.5 
+" style="stroke: #6b685f; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3bb16f4dfc" x="66.166154" y="557.28" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: middle; fill: #6b685f" x="66.166154" y="570.28" transform="rotate(-0 66.166154 570.28)">−0.6</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m3bb16f4dfc" x="151.827692" y="557.28" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: middle; fill: #6b685f" x="151.827692" y="570.28" transform="rotate(-0 151.827692 570.28)">−0.4</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m3bb16f4dfc" x="237.489231" y="557.28" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: middle; fill: #6b685f" x="237.489231" y="570.28" transform="rotate(-0 237.489231 570.28)">−0.2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m3bb16f4dfc" x="323.150769" y="557.28" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: middle; fill: #6b685f" x="323.150769" y="570.28" transform="rotate(-0 323.150769 570.28)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m3bb16f4dfc" x="408.812308" y="557.28" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: middle; fill: #6b685f" x="408.812308" y="570.28" transform="rotate(-0 408.812308 570.28)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m3bb16f4dfc" x="494.473846" y="557.28" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: middle; fill: #6b685f" x="494.473846" y="570.28" transform="rotate(-0 494.473846 570.28)">0.4</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Roboto'; text-anchor: middle; fill: #6b685f" x="308.16" y="583.926875" transform="rotate(-0 308.16 583.926875)">Statusgrundlage: eher Bildung (links) oder eher Besitz (rechts)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="mc0fbfb54e4" d="M 0 0 
+L -3.5 0 
+" style="stroke: #6b685f; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc0fbfb54e4" x="57.6" y="533.691429" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: end; fill: #6b685f" x="50.6" y="536.691429" transform="rotate(-0 50.6 536.691429)">−0.6</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mc0fbfb54e4" x="57.6" y="474.72" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: end; fill: #6b685f" x="50.6" y="477.72" transform="rotate(-0 50.6 477.72)">−0.4</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mc0fbfb54e4" x="57.6" y="415.748571" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: end; fill: #6b685f" x="50.6" y="418.748571" transform="rotate(-0 50.6 418.748571)">−0.2</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mc0fbfb54e4" x="57.6" y="356.777143" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: end; fill: #6b685f" x="50.6" y="359.777143" transform="rotate(-0 50.6 359.777143)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mc0fbfb54e4" x="57.6" y="297.805714" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: end; fill: #6b685f" x="50.6" y="300.805714" transform="rotate(-0 50.6 300.805714)">0.2</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mc0fbfb54e4" x="57.6" y="238.834286" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: end; fill: #6b685f" x="50.6" y="241.834286" transform="rotate(-0 50.6 241.834286)">0.4</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mc0fbfb54e4" x="57.6" y="179.862857" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: end; fill: #6b685f" x="50.6" y="182.862857" transform="rotate(-0 50.6 182.862857)">0.6</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mc0fbfb54e4" x="57.6" y="120.891429" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: end; fill: #6b685f" x="50.6" y="123.891429" transform="rotate(-0 50.6 123.891429)">0.8</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mc0fbfb54e4" x="57.6" y="61.92" style="fill: #6b685f; stroke: #6b685f; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 8px; font-family: 'Roboto'; text-anchor: end; fill: #6b685f" x="50.6" y="64.92" transform="rotate(-0 50.6 64.92)">1.0</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'Roboto'; text-anchor: middle; fill: #6b685f" x="28.90875" y="309.6" transform="rotate(-90 28.90875 309.6)">Sozialer Status</text>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 57.6 557.28 
+L 57.6 61.92 
+" style="fill: none; stroke: #d8d5ce; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 57.6 557.28 
+L 558.72 557.28 
+" style="fill: none; stroke: #d8d5ce; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #7badad" transform="translate(161.660337 318.731786)">Ökosoziales</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #7badad" transform="translate(168.376587 330.619286)">Spektrum</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #b8860b" transform="translate(404.490721 180.026652)">Konservativ-</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #b8860b" transform="translate(404.438221 191.914152)">steigerungs-</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #b8860b" transform="translate(407.613534 203.859777)">orientiertes</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #b8860b" transform="translate(412.511971 215.747277)">Spektrum</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #e54d23" transform="translate(285.239062 460.263214)">Defensiv-reaktives</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #e54d23" transform="translate(309.718125 472.150714)">Spektrum</text>
+   </g>
+   <g id="line2d_18">
+    <defs>
+     <path id="m2ccaa2b4ba" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #1a2533"/>
+    </defs>
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="408.812308" y="97.302857" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="160.393846" y="191.657143" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="130.412308" y="241.782857" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="374.547692" y="347.931429" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="395.963077" y="383.314286" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="421.661538" y="383.314286" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="263.187692" y="427.542857" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="293.169231" y="439.337143" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="line2d_26">
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="284.603077" y="489.462857" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <g clip-path="url(#p82b71fe384)">
+     <use xlink:href="#m2ccaa2b4ba" x="408.812308" y="501.257143" style="fill: #1a2533; stroke: #1a2533"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(364.092615 95.350357)">Liberaler</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(305.091365 104.067857)">Wachstumsoptimismus</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(171.101538 189.68333)">Ökosoziale</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(171.101538 198.40083)">Aktivbürgerlichkeit</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(141.12 239.76642)">Progressive</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(141.12 248.526545)">Selbstverwirklichung</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; text-anchor: start; fill: #222322" x="385.255385" y="350.337679" transform="rotate(-0 385.255385 350.337679)">Ökosoziale Reduktion</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(320.31551 381.361786)">Harmonistischer</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(327.32526 390.079286)">Konformismus</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(432.369231 381.361786)">Öko-</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(432.369231 390.079286)">Konservatismus</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; text-anchor: end; fill: #222322" x="252.48" y="429.949107" transform="rotate(-0 252.48 429.949107)">Akquieszenz</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(303.876923 437.384643)">Instrumenteller</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(303.876923 446.102143)">Wachstumsindividualismus</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(231.099885 487.44642)">Regressive</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(185.99301 496.206545)">Veränderungsaversion</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(419.52 499.262018)">Zurückgezogene</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(419.52 508.022143)">Notwendigkeit</text>
+   </g>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'Roboto'; text-anchor: start; fill: #003a70" x="11.52" y="18.192" transform="rotate(-0 11.52 18.192)">Mentalitäten im Raum der sozialen Positionen</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 11px; font-family: 'Roboto'; text-anchor: start; fill: #6b685f" x="11.52" y="41.022462" transform="rotate(-0 11.52 41.022462)">Deutschland, Befragung Ende 2021 (n = 4000)</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 7.5px; font-family: 'Roboto'; text-anchor: start; fill: #6b685f" x="11.52" y="597.528" transform="rotate(-0 11.52 597.528)">Quelle: Eigene Darstellung nach Eversberg &amp; Holz (2024, S. 26); Daten: Eversberg u. a. (2024). Positionen aus der Originalabbildung übertragen.</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 7px; font-family: 'Roboto'; text-anchor: start; fill: #6b685f" x="11.52" y="610.162881" transform="rotate(-0 11.52 610.162881)">Abbildung erstellt mit Unterstützung von Claude Code (Anthropic) — Transparenzhinweis gem. Art. 50 EU AI Act.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p82b71fe384">
+   <rect x="57.6" y="61.92" width="501.12" height="495.36"/>
+  </clipPath>
+ </defs>
+</svg>

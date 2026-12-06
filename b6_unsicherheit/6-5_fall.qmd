@@ -1,0 +1,95 @@
+## Fallschritt: Ein Pilotsommer für Rebmatt {.unnumbered}
+
+Der Gemeinderat hat entschieden: Im kommenden Jahr wird von Juni bis September ein 300 Meter langer Abschnitt der Hauptstrasse probeweise zur Begegnungszone mit Tempo 20. Der Durchgangsverkehr wird umgeleitet, der Kanton hat zugestimmt. Das Budget beträgt 80'000 Franken. Als Gemeinderätin für Umwelt und Verkehr sollen Sie den Versuch so gestalten, dass Rebmatt danach klüger ist als vorher.
+
+In der Debatte sind folgende Aussagen gefallen:
+
+| | Aussage |
+|---|---|
+| A | "Auf der Hauptstrasse fahren an Werktagen rund 9000 Fahrzeuge." (Verkehrszählung des Kantons) |
+| B | "Der Umsatz der Läden wird einbrechen." |
+| C | "Unsere Kundschaft kommt mit dem Auto." |
+| D | "Ein lebendiges Zentrum ist gut für alle." |
+| E | "Der Verkehr weicht auf die Quartierstrassen aus." |
+| F | "Mit Tempo 20 passieren weniger Unfälle." |
+
+Bearbeiten Sie die folgenden Aufgaben:
+
+1. **Nichtwissen sortieren:** Ordnen Sie die Aussagen A bis F den Feldern aus Abschnitt 6.2 zu. Welche Aussage ist gesichertes Wissen, welche gewusstes Nichtwissen, welche eine ungeprüfte Annahme, welche mehrdeutig?
+2. **Erfolg definieren:** Woran soll gemessen werden, ob der Pilotsommer gelungen ist? Nennen Sie vier Messgrössen. Wer sollte bei dieser Auswahl mitreden?
+3. **Grenzen des Versuchs:** Was kann der Pilotsommer nicht zeigen?
+4. **Vorher vereinbaren:** Was soll geschehen, wenn die Ergebnisse nicht eindeutig sind? Formulieren Sie eine Regel, die vor dem Versuch beschlossen wird.
+5. **Umkehrbar bleiben:** Was macht den Versuch umkehrbar? Unter welchen Bedingungen würden Sie ihn vorzeitig abbrechen?
+
+<!-- Später ergänzen durch die H5P Dialogkarten (Kurzname ch6-dialogkarten), Drehbuch: h5p/drehbuecher/ch6-dialogkarten.md -->
+
+::: {.callout-important collapse="true"}
+## Lösungsvorschlag
+
+**1. Nichtwissen sortieren**
+
+- *A: gesichertes Wissen.* Gezählt und überprüfbar.
+- *B: gewusstes Nichtwissen (Unsicherheit).* Die möglichen Folgen sind bekannt (weniger, gleich viel, mehr Umsatz), ihre Wahrscheinlichkeit nicht. Der Pilotsommer kann hier Hinweise liefern.
+- *C: ungewusstes Wissen.* Eine verbreitete Annahme, die sich wie Wissen anfühlt, aber nie überprüft wurde. Sie lässt sich mit einer einfachen Befragung der Kundschaft prüfen, auch schon vor dem Versuch.
+- *D: Mehrdeutigkeit.* Unklar ist nicht eine Tatsache, sondern was "lebendig" heisst und wer mit "alle" gemeint ist. Das lässt sich nicht messen, sondern nur aushandeln.
+- *E: gewusstes Nichtwissen.* Lässt sich mit Verkehrszählungen in den Quartierstrassen vor und während des Versuchs prüfen.
+- *F: eher Risiko.* Dazu gibt es viele Erfahrungen aus anderen Orten. Für Rebmatt allein ist die Zahl der Unfälle in vier Monaten aber zu klein für eine Aussage.
+
+**2. Erfolg definieren (Beispiel)**
+
+- Umsatz und Kundenfrequenz der Läden im Abschnitt, verglichen mit dem Vorjahr und mit Läden ausserhalb,
+- Verkehrsmengen auf der Hauptstrasse und in den Quartierstrassen,
+- Aufenthaltsqualität: Wie viele Menschen halten sich im Zentrum auf, und wie lange? Wie zufrieden sind Anwohnende?
+- Lärm und Sicherheit.
+
+Mitreden sollten nicht nur Gewerbeverein und Verwaltung, sondern auch Anwohnende, Mieter:innen, der Jugendklimarat und ältere Menschen, die auf kurze Wege angewiesen sind. Wer die Messgrössen mitbestimmt, akzeptiert das Ergebnis eher, auch wenn es nicht den eigenen Erwartungen entspricht.
+
+**3. Grenzen des Versuchs**
+
+Vier Monate zeigen nicht, wie sich Gewohnheiten langfristig verändern. Der Sommer ist nicht repräsentativ für den Winter. Viele Menschen werden die Zone besuchen, weil sie neu ist. Und der Versuch zeigt nicht, was mit den Mieten im Zentrum geschieht, wenn es attraktiver wird. Das ist eine Frage, die in Kapitel 5 die Mieter:innen betraf, die nicht am Tisch sassen.
+
+**4. Vorher vereinbaren (Beispiel)**
+
+"Sinkt der Umsatz im Abschnitt um mehr als 15 % gegenüber den Vergleichsläden, wird die Zone nicht weitergeführt. Liegen die Ergebnisse dazwischen, folgt ein zweiter, angepasster Versuch mit Lieferzonen und Kurzzeitparkplätzen am Rand. Über die definitive Einführung entscheiden die Stimmberechtigten." Die Zahlen sind verhandelbar. Entscheidend ist, dass die Regel vor dem Versuch steht und nicht danach passend gemacht wird.
+
+**5. Umkehrbar bleiben**
+
+Mobile Elemente statt Bauarbeiten: Pflanzentröge, Sitzbänke, Markierungen. Ein Abbruchkriterium könnte sein, dass sich der Verkehr in einer Quartierstrasse vor einem Schulhaus deutlich erhöht. Dazu eine Anlaufstelle, an die sich Menschen mit unerwarteten Problemen wenden können. Das ist der Umgang mit dem ungewussten Nichtwissen: Man kann es nicht vorhersehen, aber man kann sich darauf vorbereiten, es schnell zu bemerken.
+:::
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Ihre eigene Challenge
+
+Nehmen Sie die Challenge, die Sie an der Kick-off Retraite formuliert haben.
+
+1. Was ist in Ihrer Challenge gesichertes Wissen, was gewusstes Nichtwissen? Welche Annahme gilt als selbstverständlich, ohne je geprüft worden zu sein?
+2. Wo würde mehr Wissen tatsächlich helfen, und wo dient die Forderung nach mehr Wissen eher dazu, eine Entscheidung aufzuschieben?
+3. Welcher kleine, umkehrbare Versuch wäre in Ihrem Umfeld möglich?
+4. Wer müsste mitbestimmen, was bei diesem Versuch als Erfolg gilt?
+5. Blicken Sie auf Ihre Challenge, wie Sie sie an der Kick-off Retraite formuliert haben. Wie würden Sie sie heute beschreiben? Was sehen Sie jetzt, was Sie damals nicht gesehen haben?
+
+Bringen Sie Ihre Notizen an die Präsenztage mit. Dort arbeiten wir mit Ihren Challenges weiter.
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q6-1a.Rmd", "quiz/q6-1b.Rmd", "quiz/q6-2a.Rmd", "quiz/q6-2b.Rmd", "quiz/q6-3a.Rmd", "quiz/q6-3b.Rmd", "quiz/q6-4a.Rmd", "quiz/q6-4b.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- Stirling, A. (2010). Keep it complex. *Nature, 468*, 1029-1031. Englisch, drei Seiten. Mit der Matrix aus Risiko, Unsicherheit, Mehrdeutigkeit und Unwissen und den passenden Methoden.
+- Funtowicz, S. O. & Ravetz, J. R. (1993). Science for the post-normal age. *Futures, 25*(7), 739-755. Englisch, der Grundlagentext zur post-normalen Wissenschaft.
+- Rittel, H. W. J. & Webber, M. M. (1973). Dilemmas in a General Theory of Planning. *Policy Sciences, 4*(2), 155-169. Englisch, der Klassiker zu vertrackten Problemen. Immer noch erstaunlich aktuell.
+- Daheim, C. & Störmer, E. (2024). Foresight und Transformation. In *Zwischen Zumutung und Zuversicht. Transformation als gesellschaftliches Projekt*, S. 194-197. Bundeskanzleramt. Kurz, zu Vorausschau in konfliktreichen Zeiten.
+- Schneidewind, U. (2018). *Die Grosse Transformation*. Fischer. Darin die Abschnitte zu Reallaboren und transformativer Wissenschaft.
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Damit haben Sie das e-Learning durchgearbeitet. Sie haben Rebmatt durch sechs Kapitel begleitet: von einem Nachhaltigkeitsbegriff, auf den sich alle berufen, über die Grenzen inkrementeller Verbesserungen, Transformation als Bezugsrahmen, Systeme und Zielkonflikte und die Frage der Macht bis zum Handeln unter Unsicherheit. An den Präsenztagen vertiefen wir diese Begriffe, wenden sie auf Ihre Challenges an und üben den Umgang mit Ungewissheit. Bringen Sie Ihre Notizen zu den Reflexionsfragen mit.
+:::

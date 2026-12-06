@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussagen zur Geschichte der Nachhaltigkeitsdebatte sind korrekt?
+
+Answerlist
+----------
+* Der Begriff 'nachhaltend' stammt aus der Forstwirtschaft des frühen 18. Jahrhunderts
+* Die SDGs gelten nur für Länder des globalen Südens
+* Die Agenda 21 von 1992 richtete sich ausdrücklich auch an die Gemeinden
+* Die Rio-Konferenz verabschiedete verbindliche und überprüfbare Reduktionspflichten
+
+Solution
+========
+Von Carlowitz bis zur Agenda 2030 wurden viele Leitbilder und Ziele formuliert, aber selten verbindliche Pflichten.
+
+Answerlist
+----------
+* Richtig: Carlowitz, Sylvicultura oeconomica, 1713.
+* Falsch: Das galt für die Millenniumsziele. Die SDGs gelten für alle Länder, auch für die Schweiz.
+* Richtig: Stichwort 'Lokale Agenda 21'.
+* Falsch: Keines der Rio-Dokumente enthielt überprüfbare Verpflichtungen.
+
+Meta-information
+================
+exname: Meilensteine
+extype: mchoice
+exsolution: 1010
+exshuffle: TRUE

@@ -1,0 +1,93 @@
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - "*.png"
+    - "*.jpg"
+    - "*.gif"
+    - "*.svg"
+    # Videoclips aus den M1_1-Vorlesungen (mit Untertiteln), eingebunden per Raw-HTML
+    - "*/media/*.mp4"
+    - "*/media/*.vtt"
+    # H5P player and extracted content, used by the {{< h5p name >}} shortcode
+    - "h5p/player/**"
+    - "h5p/content/**"
+
+execute:
+  engine: knitr
+  echo: false
+
+lang: de-CH
+bibliography: references.bib
+csl: chicago-author-date-de.csl
+
+book:
+  title: "Grundlagen der Nachhaltigkeitstransformation"
+  subtitle: "e-Learning zu Modul 1 des CAS Nachhaltigkeitstransformation"
+  author: "Christoph Bader, Sabin Bieri, Björn Müller, Lara Lundsgaard-Hansen"
+  favicon: images/cdelogo_e.png
+  reader-mode: true
+  page-navigation: true
+  back-to-top-navigation: true
+  search: true
+  site-url: https://cdeteaching.github.io/CASgrundlagen/
+  repo-url: https://github.com/CDEteaching/CASgrundlagen
+  repo-actions: [issue]
+
+  sidebar:
+    search: true
+    logo: images/cdelogo_e.png
+    tools:
+      - icon: bug
+        href: https://github.com/CDEteaching/CASgrundlagen/issues/new
+        text: "Fehler melden"
+
+  page-footer:
+    border: true
+    left: |
+      Ein Produkt des <a href="https://www.cde.unibe.ch/">![](/images/cdelogo_e.png){style='width: auto; height: 35px; padding-left: 10px; padding-right: 10px; margin-bottom:5px;'}</a>
+    right: |
+      Erstellt mit <a href="https://quarto.org/">Quarto</a>. Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de).
+
+  # Kapitelnummern stehen im Titel (0-6, W1-W4), daher number-sections: false
+  chapters:
+    - index.qmd
+    - part: "Nachhaltigkeit und Transformation"
+      chapters:
+        - b0_orientierung/0_chapter.qmd
+        - b1_nachhaltigkeit/1_chapter.qmd
+        - b2_grenzen/2_chapter.qmd
+        - b3_transformation/3_chapter.qmd
+        - b4_systeme/4_chapter.qmd
+        - b5_macht/5_chapter.qmd
+        - b6_unsicherheit/6_chapter.qmd
+    - part: "Wissenschaftliches Arbeiten"
+      chapters:
+        - a1_wissen/w1_chapter.qmd
+        - a2_quellen/w2_chapter.qmd
+        - a3_belegen/w3_chapter.qmd
+        - a4_idtd/w4_chapter.qmd
+    - references.qmd
+
+number-sections: false
+
+format:
+  html:
+    mainfont: "Roboto, 'Helvetica Neue', Arial, sans-serif"
+    monofont: "'Fira Code', Consolas, monospace"
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    theme:
+      light: [theme.scss]
+      dark: [darkly]
+    toggle: true
+    default-mode: light
+    callout-icon: true
+    css: webex.css
+    include-after-body: webex.js
+    df-print: kable
+    # Externe Links (alles ausserhalb der Site) in neuem Fenster oeffnen
+    link-external-newwindow: true

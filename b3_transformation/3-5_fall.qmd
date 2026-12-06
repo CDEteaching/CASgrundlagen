@@ -1,0 +1,100 @@
+## Fallschritt: Ist Rebmatt in einer Transformation? {.unnumbered}
+
+Es ist Sommer, wenige Monate nach dem gescheiterten Referendum zur Begegnungszone. Der Gemeinderat bereitet eine Klausur zur Legislaturplanung vor. Als Gemeinderätin für Umwelt und Verkehr sollen Sie eine Frage beantworten, die der Gemeindepräsident gestellt hat: "Alle reden von Transformation. Sind wir in Rebmatt mittendrin, oder ist das ein Schlagwort?"
+
+Die Verwaltung hat Ihnen eine Liste mit Entwicklungen der letzten Jahre zusammengestellt:
+
+| | Entwicklung |
+|---|---|
+| A | Der Anteil E-Bikes am Veloverkehr hat sich seit 2019 mehr als verdoppelt. |
+| B | Seit der Pandemie arbeiten viele Rebmatter:innen zwei Tage pro Woche im Homeoffice. |
+| C | Die Klimastrategie von 2019 setzt das Ziel, bis 2040 netto null Treibhausgasemissionen zu erreichen. |
+| D | Über 600 Ölheizungen wurden durch Wärmepumpen oder Fernwärme ersetzt, unterstützt vom kantonalen Förderprogramm. |
+| E | Die Begegnungszone im Zentrum ist an einem Referendum des Gewerbevereins gescheitert. |
+| F | Jugendliche haben 2022 einen Jugendklimarat gegründet, der seither an jeder Gemeindeversammlung auftritt. |
+| G | Im alten Feuerwehrmagazin treffen sich monatlich ein Repair-Café und eine Kleidertauschbörse. |
+| H | Der Kanton plant, die Hauptstrasse für mehr Verkehr auszubauen. Die Gemeinde kann nur Stellung nehmen. |
+| I | Die Pensionskasse, der rund ein Drittel der Wohnungen im Zentrum gehört, plant Ersatzneubauten mit grösseren, teureren Wohnungen. |
+
+Bearbeiten Sie die Liste mit den Fragen dieses Kapitels:
+
+1. **Emergent oder gestaltet?** Welche Entwicklungen sind eher von selbst entstanden, welche wurden bewusst gestaltet? Wo knüpft Gestaltung an Emergentes an?
+2. **Diffusion oder Konflikt?** Bei welchen Entwicklungen hilft eher der diffusionsorientierte Blick, bei welchen eher der konfliktorientierte?
+3. **Multi-Level-Perspektive:** Ordnen Sie die Entwicklungen den drei Ebenen Nische, Regime und Landschaft zu. Welche Nischen könnten durch welches Gelegenheitsfenster ins Regime vordringen?
+4. **Phase und Ebene:** Wo sehen Sie Keimzellen oder Anzeichen einer Vor-Transformation? Welche Entwicklungen werden auf einer anderen Ebene als der Gemeinde entschieden?
+5. **Was müsste enden?** Nennen Sie zwei Dinge in Rebmatt, die abgebaut werden müssten, damit das Netto-null-Ziel erreichbar wird.
+6. **Ihre Antwort an den Gemeindepräsidenten:** Ist Rebmatt in einer Transformation? Formulieren Sie zwei bis drei Sätze.
+
+::: {.callout-important collapse="true"}
+## Lösungsvorschlag
+
+**1. Emergent oder gestaltet?**
+
+- *Eher emergent:* A (E-Bikes), B (Homeoffice), F (Jugendklimarat), G (Repair-Café). Niemand in der Gemeinde hat sie beschlossen. Sie entstanden aus technischen Entwicklungen, einer Krise oder aus der Initiative Einzelner.
+- *Eher gestaltet:* C (Klimastrategie mit Netto-null-Ziel), D (Heizungsersatz mit Förderprogramm), E (Begegnungszone, als Versuch), H und I (gestaltet, aber von anderen).
+- *Anknüpfungspunkte:* Die Gemeinde könnte A mit sicheren Velowegen und Abstellplätzen verstärken, B mit Coworking-Angeboten im Zentrum nutzen und G Räume zur Verfügung stellen. Gestaltung muss nicht bei null anfangen.
+
+**2. Diffusion oder Konflikt?**
+
+- *Diffusion:* A, B, D und G lassen sich gut als Verbreitung von Neuerungen beschreiben, die Vorteile bringen und nachgeahmt werden.
+- *Konflikt:* E, H und I lassen sich ohne den Blick auf Interessen und Macht kaum verstehen. Wer profitiert vom Bestehenden, wer trägt die Kosten der Veränderung? Bei I verschärft der Umbau zudem eine soziale Frage: Wer kann sich das Zentrum künftig noch leisten?
+- F liegt dazwischen: Der Jugendklimarat ist ein Versuch, Kräfteverhältnisse zu verschieben, und zugleich eine neue Form der Beteiligung, die sich verbreiten kann.
+
+**3. Multi-Level-Perspektive**
+
+- *Nische:* G (Repair-Café, Kleidertausch), F (Jugendklimarat als neue Form der Beteiligung). Die Begegnungszone (E) war ein Versuch, eine Nischenerfahrung ins Regime zu holen, bevor sie erprobt war.
+- *Regime:* das Mobilitätsregime mit H (Kantonsstrasse) und der Autopendelei, das Wohnungsregime mit I (Pensionskasse, Renditelogik), das Wärmeregime, das sich mit D gerade umbaut. Der Heizungsersatz zeigt, dass sich ein Regime verändern kann, wenn Technik, Förderung und Handwerk zusammenspielen.
+- *Landschaft:* B (die Pandemie als Schock, der Homeoffice schlagartig normal gemacht hat), dazu der Klimawandel, die Energiepreiskrise und die Klimabewegung, aus der auch F hervorging. A (E-Bikes) ist eine technische Innovation, die in der Nische begann und inzwischen im Regime angekommen ist.
+- *Gelegenheitsfenster:* Eine Sanierung der Kantonsstrasse, eine neue Legislatur oder eine weitere Energiepreiskrise könnten Fenster öffnen. Vorbereitet ist bisher wenig: Für eine neue Begegnungszone fehlen Erfahrungen, die man vorweisen könnte. Ein Pilotsommer wäre ein Weg, eine solche Lösung in der Nische zu erproben.
+
+**4. Phase und Ebene**
+
+- *Vor-Transformation und Keimzellen:* F (Sichtbarkeit, Organisation) und G (neue Praktiken im Kleinen). Auch E kann so gelesen werden: Die Begegnungszone ist gescheitert, aber das Thema ist auf dem Tisch, und es haben sich Allianzen gebildet.
+- *Andere Ebenen:* D hängt am kantonalen Förderprogramm, H wird vom Kanton entschieden, I von einer Pensionskasse, deren Anlageentscheide auf Rendite für Versicherte in der ganzen Schweiz ausgerichtet sind. Auch B folgt Entscheidungen von Arbeitgebern anderswo.
+
+**5. Was müsste enden?**
+
+Zum Beispiel: die Mindestzahl an Parkplätzen im Baureglement, kostenlose Parkplätze im Zentrum, der Glaube, dass Gewerbe nur mit Autozugang überlebt, Neueinzonungen auf der grünen Wiese oder die Gewohnheit, die Hauptstrasse in erster Linie als Verkehrsachse zu betrachten. Bei jedem dieser Punkte lohnt die Frage, wer verlieren würde und wie damit umzugehen ist.
+
+**6. Antwort an den Gemeindepräsidenten (Beispiel)**
+
+"Rebmatt ist in der Zwischenzeit: Es gibt Keimzellen und ein klares Ziel, und einige emergente Entwicklungen weisen in die richtige Richtung. Die Strukturen, die den Autoverkehr und den Flächenverbrauch stabil halten, haben sich aber kaum verändert, und einige werden auf anderen Ebenen gerade verstärkt. Ob daraus eine Transformation wird, hängt auch davon ab, ob wir den Mut haben, Bestehendes abzubauen."
+:::
+
+Kapitel 4 nimmt den Fall an dieser Stelle wieder auf und fragt, *warum* die Strukturen von Rebmatt so stabil sind.
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Ihre eigene Challenge
+
+Nehmen Sie die Challenge, die Sie an der Kick-off Retraite formuliert haben.
+
+1. Was verändert sich in Ihrem Feld bereits von selbst? Wo könnte Gestaltung daran anknüpfen?
+2. Was ist in Ihrem Feld das Regime, und welche Nischen gibt es? Welches Gelegenheitsfenster könnte sich in den nächsten Jahren öffnen, und was müsste bis dahin vorbereitet sein?
+3. Denken Sie in Ihrer Arbeit eher in Diffusion (Pilotprojekte, gute Beispiele, Skalierung) oder eher in Konflikt (Interessen, Macht, Widerstand)? Was sehen Sie dadurch, und was entgeht Ihnen?
+4. Was müsste in Ihrem Feld enden, damit Neues Platz hat? Wer würde dabei verlieren?
+
+Bringen Sie Ihre Notizen an die Präsenztage mit. Dort arbeiten wir mit Ihren Challenges weiter.
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q3-1a.Rmd", "quiz/q3-2a.Rmd", "quiz/q3-2b.Rmd", "quiz/q3-3a.Rmd", "quiz/q3-3c.Rmd", "quiz/q3-3d.Rmd", "quiz/q3-4a.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- Brand, K.-W. & Bornemann, B. (2026). Sozial-ökologische Transformation in Krisenzeiten. In K.-W. Brand (Hrsg.), *Die sozial-ökologische Transformation der Welt. Ein Handbuch*, S. 25-29: emergenter oder gestaltbarer Wandel, Forschungsrichtungen der Transformationsforschung.
+- de Castro, F., de Theije, M., Jain, A. & Adger, W. N. (2025). Transformations to sustainability: Processes, practices, and pathways. *Global Environmental Change, 92*, 103007. Englisch, Open Access, kurz. Besonders Abschnitte 1 und 3.
+- Moser, S., Gurtner, L. & Bader, C. (2025). Nachhaltigkeitsinitiativen und ihr Beitrag zu einem Wandel in eine nachhaltigere Zukunft. In S. Moser & C. Bader (Hrsg.), *Zivilgesellschaftliche Nachhaltigkeitsinitiativen in der Schweiz*, S. 19-40. transcript, Open Access. Deutschsprachige Einführung in die Multi-Level-Perspektive mit Beispielen aus der Schweiz.
+- Geels, F. W. (2019). Socio-technical transitions to sustainability: A review of criticisms and elaborations of the Multi-Level Perspective. *Current Opinion in Environmental Sustainability, 39*, 187-201. Englisch, der Überblick zur MLP und ihrer Kritik aus erster Hand.
+- Feola, G., Vincent, O. & Moore, D. (2021). (Un)making in sustainability transformation beyond capitalism. *Global Environmental Change, 69*, 102290. Englisch, für alle, die das Thema Abbau vertiefen möchten.
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Transformation ist ein offener, umkämpfter Prozess zwischen Emergenz und Gestaltung. Kapitel 4 fragt, warum Systeme sich so hartnäckig selbst erhalten: Rückkopplungen, Pfadabhängigkeiten und Zielkonflikte. An den Präsenztagen wenden wir die Multi-Level-Perspektive auf Ihre Challenges an, verbinden sie mit sozialen Praktiken und lernen die Wissensarten der Transformationsforschung kennen.
+:::

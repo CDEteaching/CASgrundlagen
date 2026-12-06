@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussage zu Macht in Transformationen trifft zu?
+
+Answerlist
+----------
+* Auch die Stabilität bestehender Strukturen wird von Menschen hergestellt und ist eine Form von Macht
+* Macht haben nur Regierungen und grosse Unternehmen
+* Wer Macht hat, kann sie für jeden beliebigen Zweck gleich gut einsetzen
+* Macht spielt in demokratischen Gesellschaften keine Rolle mehr
+
+Solution
+========
+Avelino spricht von bewahrender Macht: der Fähigkeit, Bestehendes zu reproduzieren. Sie ist eine andere Fähigkeit als die, Neues zu schaffen.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Auch Vereine, Bewegungen, Verwaltungen und Einzelne üben Macht aus.
+* Falsch: Bewahren und Erneuern sind unterschiedliche Fähigkeiten.
+* Falsch
+
+Meta-information
+================
+exname: Macht Vorwissen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

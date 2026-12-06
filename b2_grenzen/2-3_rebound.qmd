@@ -1,0 +1,24 @@
+## 2.3 Rebound und Entkopplung
+
+### Wenn Effizienz verpufft
+
+Effizienzgewinne machen Produkte und Dienstleistungen günstiger oder bequemer. Das kann dazu führen, dass mehr davon genutzt wird. Dieser **Rebound-Effekt** frisst einen Teil der Einsparung wieder auf. Übersteigt der Mehrverbrauch die Einsparung, spricht man von *Backfire*.
+
+- **Direkter Rebound:** Dasselbe Gut wird stärker genutzt. Ein sparsames Auto wird mehr gefahren, eine gut gedämmte Wohnung wird wärmer geheizt.
+- **Indirekter Rebound:** Das eingesparte Geld fliesst in anderen Konsum. Wer beim Benzin spart, gönnt sich eine zusätzliche Flugreise.
+- **Psychologischer Rebound:** Wer etwas Gutes getan hat, erlaubt sich anderswo mehr (*Moral Licensing*). Der Kauf eines effizienten Geräts fühlt sich wie ein Beitrag an, der weiteren Konsum rechtfertigt.
+
+Rebound-Effekte treffen auch die Konsistenzstrategie. Die Kreislaufwirtschaft gilt vielen als die Lösung schlechthin. Doch wenn kreislauffähige Produkte schneller gekauft, zurückgegeben und ersetzt werden, kann der Gesamtverbrauch steigen.
+
+### Relative und absolute Entkopplung
+
+Die zentrale Frage hinter grünem Wachstum lautet: Lässt sich wirtschaftliches Wachstum vom Umweltverbrauch **entkoppeln**?
+
+- **Relative Entkopplung:** Der Umweltverbrauch wächst langsamer als die Wirtschaft. Pro Franken Wertschöpfung wird weniger verbraucht, insgesamt aber immer noch mehr.
+- **Absolute Entkopplung:** Der Umweltverbrauch sinkt, während die Wirtschaft wächst.
+
+Für Nachhaltigkeit zählt nur die absolute Entkopplung, und zwar schnell genug und in ausreichendem Ausmass. Bei den CO₂-Emissionen gelingt einigen reichen Ländern eine absolute Entkopplung, meist aber nur territorial und weit langsamer, als es die Klimaziele verlangen. Beim Materialverbrauch ist weltweit keine Entkopplung zu beobachten.
+
+Das zeigt eine Grenze vieler Klimastrategien. Dekarbonisierung richtet den Blick fast nur auf die CO₂-Emissionen. Doch auch eine emissionsarme Wirtschaft braucht Material: Lithium, Kupfer und seltene Erden für Batterien, Netze und Windturbinen, Sand, Kies und Zement für Gebäude und Strassen. Abbau und Verarbeitung von Rohstoffen verursachen ökologische Schäden weit über die Emissionen hinaus, etwa durch Landverbrauch, Wasserentnahme, giftige Rückstände und den Verlust von Lebensräumen. Nach dem Internationalen Ressourcenrat der UNO gehen über 90 % des landnutzungsbedingten Biodiversitätsverlusts und des Wasserstresses auf die Gewinnung und Verarbeitung von Rohstoffen zurück [@unepinternationalresourcepanelGlobalResourcesOutlook2024]. Wer nur auf CO₂ schaut, verlagert Probleme, statt sie zu lösen. Es braucht deshalb den Blick auf die **Materialintensität** als Ganzes.
+
+Die Lehre aus diesem Abschnitt: Effizienz und Konsistenz sind notwendig, aber sie wirken nur, wenn die Gesamtmengen nicht gleichzeitig wachsen. Wer Wirkung will, muss deshalb auch über Mengen, Wachstum und Rahmenbedingungen sprechen.

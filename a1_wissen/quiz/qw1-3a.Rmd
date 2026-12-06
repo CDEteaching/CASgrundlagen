@@ -1,0 +1,28 @@
+Question
+========
+Eine Studie will messen, wie stark Elektroautos die CO₂-Emissionen einer Stadt senken. Im gleichen Jahr bricht der Verkehr wegen einer Grossbaustelle ein. Welches Gütekriterium ist gefährdet?
+
+Answerlist
+----------
+* Die interne Validität
+* Die Reliabilität
+* Die Durchführungsobjektivität
+* Keines, solange die Messgeräte genau sind
+
+Solution
+========
+Die Studie misst möglicherweise nicht den Effekt der Elektroautos, sondern den der Baustelle. Damit ist die interne Validität gefährdet: Misst die Untersuchung, was sie messen soll?
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch
+* Falsch: Auch präzise Messungen können das Falsche messen.
+
+Meta-information
+================
+exname: Interne Validitaet
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

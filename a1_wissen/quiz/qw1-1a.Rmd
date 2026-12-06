@@ -1,0 +1,28 @@
+Question
+========
+Die Ladenbesitzerin an der Hauptstrasse von Rebmatt weiss, wann ihre Kundschaft kommt und wie sie anreist. Welche Aussagen zu diesem Praxiswissen treffen zu?
+
+Answerlist
+----------
+* Es ist an ihre Rolle und Erfahrung gebunden
+* Es kann Studien aus anderen Städten sinnvoll ergänzen
+* Es ist weniger wert als wissenschaftliches Wissen und sollte ignoriert werden
+* Es ist automatisch richtig, weil es auf direkter Erfahrung beruht
+
+Solution
+========
+Praxiswissen ist an Personen und Rollen gebunden und oft nicht aufgeschrieben. Es ergänzt wissenschaftliches Wissen, zum Beispiel bei der Frage, ob Ergebnisse aus anderen Städten auf Rebmatt übertragbar sind. Geprüft werden muss es trotzdem.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Praxiswissen ist anders, nicht weniger wert.
+* Falsch: Auch Praxiswissen muss im Austausch mit anderen Perspektiven geprüft werden.
+
+Meta-information
+================
+exname: Praxiswissen
+extype: mchoice
+exsolution: 1100
+exshuffle: TRUE

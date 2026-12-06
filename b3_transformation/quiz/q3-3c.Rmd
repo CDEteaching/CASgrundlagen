@@ -1,0 +1,28 @@
+Question
+========
+Welche Beispiele gehören in der Multi-Level-Perspektive zur Ebene des **Regimes**?
+
+Answerlist
+----------
+* Die Parkplatzvorschriften, die Kantonsstrasse und die Gewohnheit, mit dem Auto zu pendeln
+* Ein Repair-Café, das sich einmal im Monat im Quartiertreff trifft
+* Die Covid-19-Pandemie
+* Öl- und Gasheizungen zusammen mit dem Handwerk, das sie installiert, und den Normen, die sie regeln
+
+Solution
+========
+Das Regime ist das eingespielte Gefüge von Technik, Infrastruktur, Märkten, Regeln, Praktiken und Werten in einem Teilsystem. Weil die Elemente ineinandergreifen, ist es sehr stabil.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das ist eine Nische.
+* Falsch: Das ist ein Schock auf der Landschaftsebene.
+* Richtig
+
+Meta-information
+================
+exname: MLP Ebenen
+extype: mchoice
+exsolution: 1001
+exshuffle: TRUE

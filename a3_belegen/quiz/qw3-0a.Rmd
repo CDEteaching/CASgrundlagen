@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussage braucht in einem Bericht für Fachleute der Gemeindeverwaltung keinen Beleg?
+
+Answerlist
+----------
+* Die Schweiz hat sich verpflichtet, ihre Treibhausgasemissionen zu senken
+* In Begegnungszonen steigen die Umsätze im Detailhandel im Durchschnitt um 10 %
+* Laut dem Modell von Kania et al. gibt es sechs Bedingungen für Systemwandel
+* Die Hauptstrasse wird täglich von rund 9000 Fahrzeugen befahren
+
+Solution
+========
+Allgemeinwissen des Zielpublikums braucht keinen Beleg. Zahlen, Daten, Modelle und Studienergebnisse dagegen schon.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Eine Zahl aus einer Studie braucht immer einen Beleg.
+* Falsch: Ein Modell einer bestimmten Autor:innengruppe wird belegt.
+* Falsch: Daten brauchen eine Quelle, hier das Verkehrsgutachten.
+
+Meta-information
+================
+exname: Allgemeinwissen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

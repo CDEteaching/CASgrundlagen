@@ -1,0 +1,51 @@
+## 6.1 Wenn Fakten unsicher und Werte umstritten sind
+
+### Zwei Achsen
+
+Kapitel 4 hat Puzzles und Rätsel unterschieden: Ein Puzzle ist schwierig, aber lösbar, ein Rätsel hat keine eindeutige Lösung. Woran liegt es, dass ein Problem zum Rätsel wird? Es hilft, zwei Fragen getrennt zu stellen:
+
+1. **Wie sicher ist unser Wissen?** Wissen wir, wie das Problem entsteht und was eine Massnahme bewirkt?
+2. **Wie einig sind wir uns?** Teilen die Beteiligten die Vorstellung davon, was überhaupt das Problem ist und was eine gute Lösung wäre?
+
+Kombiniert man die beiden Fragen, ergeben sich vier Typen von Problemen (@fig-vertrackt):
+
+- *Einfach:* Ein Velo hat einen Platten. Alle wissen, was zu tun ist, und niemand streitet darüber.
+- *Kompliziert:* Ausstieg aus der Kernenergie. Wie man ein Kraftwerk abschaltet, ist bekannt. Umstritten ist, was danach kommen soll.
+- *Komplex:* Verkehrsstau. Alle wollen weniger Stau, aber jede Massnahme verändert das Verhalten, und die Wirkung ist schwer vorherzusagen.
+- *Vertrackt:* Die meisten Nachhaltigkeitsfragen, etwa Klimawandel und Dekarbonisierung. Das Wissen ist unsicher, und die Werte sind umstritten.
+
+![Nachhaltigkeitsherausforderungen als vertrackte Probleme. Quelle: Eigene Darstellung CDE basierend auf @rothTheoryPracticeResearch1996.](images/vertrackte_probleme.png){#fig-vertrackt width="80%" fig-alt="Vierfeldermatrix. Horizontale Achse: Unsicherheit, also Komplexität des erforderlichen Wissens, von tief bis hoch. Vertikale Achse: gesellschaftliche Meinungsverschiedenheiten, also Komplexität des Verhaltens, von tief bis hoch. Unten links einfache Probleme (Reifenpanne), oben links komplizierte Probleme (Ausstieg aus der Kernenergie), unten rechts komplexe Probleme (Verkehrsstaus, Obdachlosigkeit), oben rechts vertrackte Probleme (Klimawandel, Dekarbonisierung)."}
+
+In der Vorlesung zu Nachhaltigkeitswissenschaften wird die Matrix mit diesen Beispielen erklärt (3:30 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k6_vertrackt.mp4" type="video/mp4">
+  <track kind="captions" src="media/k6_vertrackt.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+### Vertrackte Probleme
+
+Den Begriff haben die Planungstheoretiker Horst Rittel und Melvin Webber 1973 geprägt [@rittelDilemmasGeneralTheory1973]. Sie stellten fest, dass sich viele Aufgaben der Stadtplanung und Sozialpolitik nicht wie technische Probleme lösen lassen. Sie nannten sie *wicked problems*, auf Deutsch meist "vertrackte" oder "bösartige" Probleme. Einige ihrer Merkmale:
+
+- **Es gibt keine abschliessende Formulierung.** Wie man das Problem beschreibt, hängt davon ab, welche Lösung man im Kopf hat. Ist das Problem in Rebmatt der Verkehr, das Lädelisterben oder die Frage, wem der öffentliche Raum gehört?
+- **Es gibt kein Ende.** Man hört nicht auf, weil das Problem gelöst ist, sondern weil Zeit, Geld oder Geduld ausgehen.
+- **Lösungen sind nicht richtig oder falsch, sondern besser oder schlechter,** und zwar je nachdem, wen man fragt.
+- **Jeder Versuch zählt.** Man kann nicht folgenlos ausprobieren. Eine gebaute Strasse, ein geschlossener Laden, eine verlorene Abstimmung verändern die Ausgangslage für alle weiteren Versuche.
+
+### Post-normale Wissenschaft
+
+Was heisst das für die Rolle von Wissenschaft und Expertise? Die Wissenschaftsphilosophen Silvio Funtowicz und Jerome Ravetz haben dafür den Begriff der **post-normalen Wissenschaft** vorgeschlagen [@funtowiczSciencePostnormalAge1993]. Er gilt für Situationen, in denen
+
+> "facts are uncertain, values in dispute, stakes high and decisions urgent" [@funtowiczSciencePostnormalAge1993, S. 744]
+
+In solchen Situationen kann Wissenschaft keine eindeutige Antwort liefern, die man nur noch umsetzen müsste. Sie kann Optionen aufzeigen, Annahmen offenlegen und Unsicherheiten benennen. Funtowicz und Ravetz fordern deshalb eine "erweiterte Gemeinschaft" von Prüfenden: Neben Fachleuten sollen auch Betroffene beurteilen, ob das Wissen für die anstehende Entscheidung taugt. Sie bringen Erfahrungswissen ein, das in keinem Gutachten steht.
+
+Das hat eine unbequeme Konsequenz. Politik und Öffentlichkeit erwarten von der Wissenschaft oft Eindeutigkeit: Sollen wir das tun oder nicht? In der Covid-Pandemie zeigte sich, wie schnell Vertrauen verloren geht, wenn Empfehlungen sich ändern. Dabei ist es normal, dass Wissen sich mit neuen Erkenntnissen verändert. Wer bei vertrackten Problemen einfache Gewissheit verspricht, verspricht mehr, als Wissenschaft halten kann.
+
+::: {.callout-caution}
+## Rebmatt: ein vertracktes Problem
+
+Ob die Begegnungszone dem Gewerbe schadet, ist unsicheres Wissen. Ob ein Zentrum vor allem Durchfahrtsraum, Einkaufsort oder Aufenthaltsraum sein soll, ist eine Wertfrage. Beides lässt sich nicht trennen: Wer eine Messung zum Umsatz in Auftrag gibt, hat schon entschieden, dass der Umsatz das wichtigste Kriterium ist. Darauf kommen wir im Fallschritt zurück.
+:::

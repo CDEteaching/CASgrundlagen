@@ -1,0 +1,32 @@
+## 4.4 Zielkonflikte und Dilemmata
+
+Nachhaltigkeit ist kein einzelnes Ziel, sondern ein Bündel. Zwischen ökologischen, sozialen und wirtschaftlichen Zielen gibt es **Synergien**, die sich gegenseitig stärken (eine gute Velo-Infrastruktur senkt Emissionen, fördert Gesundheit und belebt das Zentrum). Es gibt aber auch **Zielkonflikte**: Eine Massnahme für ein Ziel schwächt ein anderes. Ein höherer Parkplatzpreis senkt den Autoverkehr, trifft aber Menschen mit tiefem Einkommen und schlechter ÖV-Anbindung stärker als andere.
+
+Zielkonflikte lassen sich selten technisch auflösen. Sie verlangen Abwägungen, und Abwägungen sind politische Entscheidungen. Wer Zielkonflikte verschweigt, verliert Vertrauen, sobald sie sichtbar werden.
+
+@mikfeldGrosseZieleKleine2024 beschreiben zehn Dilemmata, mit denen demokratische Transformationspolitik immer wieder konfrontiert ist. Sie entstehen, weil Transformation schnelles und kohärentes Handeln verlangt, während demokratische Aushandlung Zeit braucht und von widersprüchlichen Positionen lebt. Drei dieser Dilemmata begegnen Ihnen im Alltag von Verwaltungen, Unternehmen und Organisationen besonders häufig:
+
+- **Gewohnheitsdilemma:** Bestehende Regeln, Institutionen und Routinen haben sich bewährt. Man kennt sie und vertraut ihnen. Neue Zukunftsentwürfe müssen sich erst beweisen. Daraus entsteht eine gesellschaftliche Trägheit mit einer paradoxen Folge: Je grösser der Handlungsdruck, desto grösser die Beharrungskräfte.
+- **Gerechtigkeitsdilemma:** Transformation erzeugt Gewinner und Verlierer, materiell, aber auch symbolisch, wenn bestimmte Lebensstile auf- oder abgewertet werden. Eine als fair empfundene Verteilung ist Voraussetzung für Zustimmung. Doch ein Ausgleich für die einen kann aus Sicht anderer neue Ungerechtigkeit schaffen, und nicht alle Folgen lassen sich abfedern.
+- **Ambitionsdilemma:** Transformationspolitik muss so ambitioniert sein wie die Herausforderung gross ist. Hohe Ambition weckt aber hohe Erwartungen, und reale Erfolge wirken dann kleiner, als sie sind. Die Botschaft "Alles muss sich ändern" steht zudem quer zu Alltagserfahrungen: Wenn nicht einmal der Bus pünktlich fährt, wirkt der grosse Umbau unglaubwürdig. Die Frage ist, wie Vorhaben in der Sache ambitioniert und zugleich als machbar erlebt werden können.
+
+Eine mögliche Antwort auf das Ambitionsdilemma ist die Haltung "gut, besser, am besten". Sie kennt das Ziel, lädt aber zum nächsten besseren Schritt ein, statt alle auszuschliessen, die noch nicht so weit sind (3 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k4_gut-besser.mp4" type="video/mp4">
+  <track kind="captions" src="media/k4_gut-besser.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+Die übrigen Dilemmata (Pluralität, Abstraktion, Steuerung, Partizipation, Verantwortung, Technologie, Finanzierung) finden Sie in der Einleitung des Bandes. Einige davon begegnen Ihnen im Fall Rebmatt.
+
+Diese Dilemmata verschwinden nicht durch bessere Kommunikation. Sie lassen sich aber gestalten: durch Ausgleichsmechanismen, durch Experimente, die Erfahrungen ermöglichen, durch transparente Abwägung und durch Bündnisse, die mehrere Ziele zugleich verfolgen.
+
+::: {.callout-caution collapse="true"}
+## Aus der Forschung am CDE: Zielkonflikte im Ernährungssystem aushandeln
+
+Das Projekt [Szenarien für ein nachhaltiges Ernährungssystem Schweiz](https://www.cde.unibe.ch/forschung/projekte/szenarien_fuer_ein_nachhaltiges_ernaehrungssystem_schweiz/index_ger.html) (2022-2026, Sinergia des Schweizerischen Nationalfonds) entwickelt zusammen mit Konsument:innen Szenarien und politische Strategien. Es verbindet eine Bewertung nach mehreren Kriterien mit Modellen des Ernährungssystems, und es verfolgt Lieferketten bis in die Anbauländer, etwa Kakao aus Ecuador sowie Öl- und Nusskulturen aus Spanien.
+
+Das Vorgehen macht Zielkonflikte sichtbar, statt sie zu verstecken: Was gut fürs Klima ist, ist nicht automatisch gut für die Biodiversität, für die Einkommen in den Anbauländern oder für das Haushaltsbudget. Ein Szenario zu wählen heisst, solche Abwägungen offen zu treffen.
+:::

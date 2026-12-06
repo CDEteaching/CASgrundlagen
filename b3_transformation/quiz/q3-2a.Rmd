@@ -1,0 +1,28 @@
+Question
+========
+Die Gemeinde Rebmatt möchte die Transformation im Bereich Mobilität voranbringen. Welche Vorgehensweisen entsprechen der Haltung "Bedingungen verschieben statt Ergebnisse planen"?
+
+Answerlist
+----------
+* Das Parkplatzreglement anpassen und beobachten, wie sich das Verhalten verändert
+* Einen Masterplan beschliessen, der den Modal Split für jedes Jahr bis 2040 verbindlich festlegt
+* Den bereits wachsenden E-Bike-Verkehr mit sicheren Velowegen und Abstellplätzen verstärken
+* Einen Pilotsommer für die Begegnungszone durchführen und die Erfahrungen auswerten
+
+Solution
+========
+Weil Transformation nicht vollständig planbar ist, verschieben wirksame Interventionen Regeln, Räume und Anreize, knüpfen an emergente Entwicklungen an und rechnen mit Lernen und Nachsteuern.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Ein solcher Plan unterstellt eine Steuerbarkeit, die es nicht gibt. Ziele sind sinnvoll, Jahresvorgaben für das Verhalten aller kaum.
+* Richtig
+* Richtig
+
+Meta-information
+================
+exname: Bedingungen verschieben
+extype: mchoice
+exsolution: 1011
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+Welches Problem ist nach der Matrix aus Abschnitt 6.1 **kompliziert** (Wissen sicher, Einigkeit tief)?
+
+Answerlist
+----------
+* Der Ausstieg aus der Kernenergie: Wie man abschaltet, ist bekannt, umstritten ist, was danach kommt
+* Ein platter Veloreifen
+* Ein Verkehrsstau, den alle loswerden wollen, bei dem aber jede Massnahme das Verhalten verändert
+* Die Frage, wie eine Gemeinde klimaneutral und zugleich sozial gerecht wird
+
+Solution
+========
+Kompliziert heisst hier: Das Wissen ist vorhanden, aber die Beteiligten sind sich über Ziele und Werte nicht einig. Der Stau ist komplex, die klimaneutrale und gerechte Gemeinde vertrackt.
+
+Answerlist
+----------
+* Richtig
+* Falsch: einfach
+* Falsch: komplex (Wissen unsicher, Einigkeit hoch)
+* Falsch: vertrackt (Wissen unsicher, Einigkeit tief)
+
+Meta-information
+================
+exname: Problemtypen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

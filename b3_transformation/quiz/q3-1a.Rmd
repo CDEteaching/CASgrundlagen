@@ -1,0 +1,28 @@
+Question
+========
+Transformation lässt sich als **Prozess** und als **Ergebnis** verstehen. Welche Aussagen treffen zu?
+
+Answerlist
+----------
+* Als Ergebnis ist Transformation die Summe zusammenhängender Veränderungen in Infrastrukturen, Märkten, Politik, Praktiken und Narrativen
+* Als Prozess ist Transformation eine Zwischenzeit, in der Altes und Neues miteinander ringen
+* Eine Transformation ist vollzogen, sobald eine neue Technologie verfügbar ist
+* In der Zwischenzeit nehmen Konflikte typischerweise zu statt ab
+
+Solution
+========
+Eine Transformation ist erst vollzogen, wenn sich viele Bereiche gemeinsam verschoben haben und sich gegenseitig stabilisieren. Die Zwischenzeit davor ist von Konflikten und Unsicherheit geprägt.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Technik allein verändert die Strukturen nicht.
+* Richtig
+
+Meta-information
+================
+exname: Prozess und Ergebnis
+extype: mchoice
+exsolution: 1101
+exshuffle: TRUE

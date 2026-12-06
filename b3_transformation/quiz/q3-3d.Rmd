@@ -1,0 +1,28 @@
+Question
+========
+Nach Fukushima 2011 beschloss Deutschland innerhalb weniger Monate den Atomausstieg, Japan dagegen nicht. Was erklärt die Multi-Level-Perspektive damit?
+
+Answerlist
+----------
+* Ein Schock auf der Landschaftsebene öffnet ein Gelegenheitsfenster, durchsetzen kann sich aber nur, was vorher in Nischen und Bewegungen vorbereitet wurde
+* Grosse Katastrophen führen in allen Ländern zum gleichen Wandel
+* Der Atomausstieg ist ein Beispiel für rein inkrementellen Wandel innerhalb des Regimes
+* Das Regime spielt keine Rolle, entscheidend ist allein die Nische
+
+Solution
+========
+Hinter dem schnellen Entscheid lagen rund vierzig Jahre Vorarbeit: Anti-Atom-Bewegung, Grüne, Atomkonsens 2000 und eine wachsende Branche erneuerbarer Energien. Durch das Gelegenheitsfenster kam nur, was bereits vorbereitet war.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das zeigt gerade der Vergleich mit Japan.
+* Falsch: Es war ein Bruch, der aber lange vorbereitet wurde.
+* Falsch: Wandel entsteht im Zusammenspiel aller drei Ebenen.
+
+Meta-information
+================
+exname: MLP Gelegenheitsfenster
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

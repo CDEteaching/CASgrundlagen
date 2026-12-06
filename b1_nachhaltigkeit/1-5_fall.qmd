@@ -1,0 +1,66 @@
+## Fallschritt: Was meint Rebmatt mit "nachhaltig"? {.unnumbered}
+
+Der Gemeinderat überarbeitet das Leitbild. Als Gemeinderätin für Umwelt und Verkehr erhalten Sie den Entwurf zur Stellungnahme:
+
+::: {.callout-caution appearance="simple"}
+**Leitbild Rebmatt 2035 (Entwurf)**
+
+1. Rebmatt ist eine lebenswerte und wirtschaftlich starke Gemeinde. Wir sichern Arbeitsplätze und ein attraktives Steuerklima.
+2. Wir entwickeln uns nachhaltig und bringen Wirtschaft, Gesellschaft und Umwelt ins Gleichgewicht.
+3. Wir schaffen Raum für 2000 zusätzliche Einwohnende. Wo gebaut wird, schaffen wir gleichwertige ökologische Ausgleichsflächen.
+4. Wir erreichen bis 2040 netto null Treibhausgasemissionen. Was wir nicht vermeiden können, kompensieren wir mit Zertifikaten.
+5. Wir erhalten die Bachläufe und die Hochstammobstgärten als unersetzliches Erbe für kommende Generationen.
+6. Wir fördern den Zusammenhalt der Generationen und ein vielfältiges Vereinsleben.
+:::
+
+Lesen Sie den Entwurf mit der Brille dieses Kapitels:
+
+1. Welche Sätze folgen eher einem Verständnis **schwacher Nachhaltigkeit**, welche eher **starker Nachhaltigkeit**?
+2. Welches der drei Modelle (Säulen, Schnittmenge, Vorrang) steckt hinter Satz 2?
+3. Wessen Bedürfnisse kommen vor, wessen nicht? Denken Sie an die intra- und die intergenerationelle Perspektive.
+4. Was müsste im Leitbild stehen, damit sich der Gewerbeverein und der Jugendklimarat nicht mehr gleichermassen darauf berufen können?
+
+::: {.callout-important collapse="true"}
+## Lösungsvorschlag
+
+- **Schwache Nachhaltigkeit:** Satz 3 (Überbauung wird durch Ausgleichsflächen ersetzt) und der zweite Teil von Satz 4 (Kompensation mit Zertifikaten). Beide setzen voraus, dass Naturkapital an einem Ort durch Massnahmen an einem anderen gleichwertig ersetzt werden kann.
+- **Starke Nachhaltigkeit:** Satz 5 ("unersetzlich") und der erste Teil von Satz 4, sofern netto null als feste Obergrenze verstanden wird.
+- **Satz 2** entspricht dem Säulen- oder Schnittmengenmodell: Die drei Dimensionen stehen gleichrangig nebeneinander. Was bei einem Konflikt Vorrang hat, bleibt offen. Genau deshalb können sich alle darauf berufen.
+- **Wer fehlt:** Menschen mit tiefem Einkommen, Mieter:innen im Zentrum, Pendler:innen und die Menschen anderswo, bei denen die Emissionen des Rebmatter Konsums anfallen. Zukünftige Generationen kommen nur in Satz 5 vor.
+- **Mögliche Präzisierung:** eine Vorrangregel für Zielkonflikte (zum Beispiel "Netto null 2040 ist verbindlich, wirtschaftliche Ziele werden innerhalb dieses Rahmens verfolgt") oder klare Kriterien dafür, was als gleichwertiger Ausgleich gilt.
+
+Es gibt keine einzig richtige Lesart. Wichtig ist, dass Sie Ihre Zuordnung begründen können.
+:::
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Ihre eigene Challenge
+
+Nehmen Sie die Challenge, die Sie an der Kick-off Retraite formuliert haben.
+
+1. Welches Verständnis von Nachhaltigkeit herrscht in Ihrer Organisation vor? Eher schwach oder eher stark? Woran machen Sie das fest?
+2. Wo stossen in Ihrer Challenge unterschiedliche Werte aufeinander? Formulieren Sie die stärkste Gegenposition zu Ihrer eigenen Haltung.
+3. Wessen Interessen sind in Ihrer Challenge kaum vertreten?
+
+Bringen Sie Ihre Notizen an die Präsenztage mit. Dort arbeiten wir mit Ihren Challenges weiter.
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q1-1a.Rmd", "quiz/q1-1b.Rmd", "quiz/q1-2a.Rmd", "quiz/q1-2b.Rmd", "quiz/q1-3a.Rmd", "quiz/q1-4a.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- Raworth, K. (2018). *Die Donut-Ökonomie. Endlich ein Wirtschaftsmodell, das den Planeten nicht zerstört.* Hanser. Einführung und Kapitel 1.
+- Brand, K.-W. & Bornemann, B. (2026). Sozial-ökologische Transformation in Krisenzeiten. In K.-W. Brand (Hrsg.), *Die sozial-ökologische Transformation der Welt. Ein Handbuch*, S. 15-20: der veränderte Krisenkontext.
+- Zum Nachschlagen: CDE-Lehrbuch [Grundlagen der Nachhaltigkeit](https://cdeteaching.github.io/NEgrundlagen/) (Bachelorniveau).
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Kapitel 2 fragt, warum trotz Leitbildern, Strategien und Berichten so wenig passiert, und warum effizienter, sauberer und besser allein nicht reicht. In der Präsenz vertiefen wir die Frage, welches Wissen es für Ziele, Systeme und Wandel braucht.
+:::

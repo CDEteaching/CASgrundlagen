@@ -1,0 +1,62 @@
+## 2.1 Was Instrumente sehen und was nicht
+
+Nachhaltigkeitsberichte, CO₂-Bilanzen und Wesentlichkeitsanalysen gehören heute zum Standard, in Unternehmen ebenso wie in Verwaltungen und NGOs. Sie sind wichtig: Ohne Daten keine Ziele, ohne Ziele keine Rechenschaft. Aber jedes Instrument hat einen eingebauten Blickwinkel. Es macht manches sichtbar und anderes unsichtbar.
+
+### Der Nachhaltigkeitsbericht
+
+Ein Bericht dokumentiert, was eine Organisation tut und erreicht. Seine typischen Grenzen:
+
+- **Gemessen wird, was messbar ist.** Stromverbrauch, Abfallmengen und Weiterbildungsstunden lassen sich leicht erheben. Wirkungen auf Lebensqualität, Biodiversität oder Machtverhältnisse kaum.
+- **Relative statt absolute Werte.** "Energieverbrauch pro Arbeitsplatz minus 18 %" klingt gut, auch wenn der Gesamtverbrauch gestiegen ist, weil es mehr Arbeitsplätze gibt.
+- **Viele Indikatoren verwässern das Wesentliche.** 31 grüne Ampeln können eine einzige rote überdecken, die für das Ergebnis entscheidend ist.
+- **Die Systemgrenze ist die eigene Organisation.** Was ausserhalb geschieht, bei Lieferanten, Kundschaft oder in der Gesellschaft, bleibt oft unberücksichtigt.
+
+Hinzu kommt ein bekannter Mechanismus: Sobald eine Kennzahl zum Ziel wird, optimiert man die Kennzahl, nicht unbedingt die Sache.
+
+### Die CO₂-Bilanz
+
+Treibhausgasbilanzen unterscheiden drei Bereiche (*Scopes*): direkte Emissionen aus eigenen Anlagen und Fahrzeugen (Scope 1), Emissionen aus eingekaufter Energie (Scope 2) und alle übrigen Emissionen in der Wertschöpfungskette (Scope 3), etwa aus eingekauften Gütern, Pendelverkehr oder der Nutzung verkaufter Produkte. Scope 3 macht bei vielen Organisationen den grössten Teil aus, ist aber am schwierigsten zu erfassen und wird deshalb oft weggelassen.
+
+Für Länder und Gemeinden gilt Ähnliches. Die übliche **territoriale** Bilanz zählt, was auf dem eigenen Gebiet ausgestossen wird. Eine **konsumbasierte** Bilanz zählt auch, was der Konsum der Bevölkerung anderswo verursacht. Für die Schweiz fällt nach Angaben des Bundesamts für Umwelt rund zwei Drittel des Treibhausgas-Fussabdrucks im Ausland an. Eine Gemeinde kann ihre territoriale Bilanz verbessern, während ihr Fussabdruck wächst.
+
+### Die Wesentlichkeitsanalyse
+
+Die Wesentlichkeitsanalyse bestimmt, welche Themen für eine Organisation und ihre Anspruchsgruppen am wichtigsten sind. Die neueren Standards fordern eine **doppelte Wesentlichkeit**: Wie wirkt die Organisation auf Umwelt und Gesellschaft, und wie wirken Umwelt- und Gesellschaftsrisiken auf die Organisation? Auch hier gibt es blinde Flecken. Wer befragt wird, bestimmt das Ergebnis. Anspruchsgruppen ohne Stimme, etwa künftige Generationen oder Menschen in fernen Lieferketten, sind selten vertreten. Und die Analyse fragt, welche Themen wichtig sind, aber nicht, ob das Geschäftsmodell als Ganzes mit Nachhaltigkeit vereinbar ist.
+
+### Das gemeinsame Muster
+
+Die Instrumente haben eines gemeinsam: Sie messen Verbesserungen **innerhalb** eines gegebenen Rahmens. Sie fragen, wie eine Organisation dasselbe mit weniger Schaden tun kann. Sie fragen selten, ob sie etwas anderes tun sollte. Wo dieser Unterschied verwischt wird, entsteht im schlimmsten Fall **Greenwashing**: Kommunikation, die eine Organisation oder ein Produkt nachhaltiger erscheinen lässt, als es ist.
+
+Die EU setzt hier seit Kurzem klare Grenzen. Seit dem 27. September 2026 sind nach der Richtlinie (EU) 2024/825 unter anderem allgemeine Umweltaussagen wie "umweltfreundlich" oder "grün" ohne anerkannten Nachweis verboten, ebenso Nachhaltigkeitssiegel ohne Zertifizierungssystem und die Behauptung, ein Produkt sei dank Kompensation "klimaneutral" [@RichtlinieEU20242024]. Das betrifft auch Schweizer Unternehmen, die in der EU verkaufen. Die Richtlinie zielt genau auf die Lücke zwischen Verbesserung im Kleinen und Wirkung im Ganzen.
+
+::: {.callout-caution}
+## Exkurs: Nachhaltigkeit 3.0
+
+@dyllickClarifyingMeaningSustainable2016 haben für Unternehmen eine Typologie entwickelt, die genau diesen Unterschied fassbar macht. Sie unterscheiden vier Stufen:
+
+| Stufe | Leitfrage | Was zählt |
+|---|---|---|
+| **Business as usual** | Wie steigern wir den Wert für die Eigentümer? | Nur wirtschaftlicher Erfolg |
+| **Nachhaltigkeit 1.0** | Welche ökologischen und sozialen Themen nützen unserem Geschäft? | Verfeinerter Shareholder Value: Nachhaltigkeit als Chance oder Risiko fürs Geschäft |
+| **Nachhaltigkeit 2.0** | Wie richten wir weniger Schaden an? | Dreifache Wertschöpfung (*Triple Bottom Line*): Mensch, Planet, Gewinn. Das Geschäftsmodell bleibt im Kern gleich. |
+| **Nachhaltigkeit 3.0** | Welche gesellschaftlichen Probleme gibt es, und wie können wir mit unseren Kompetenzen und Ressourcen zu ihrer Lösung beitragen? | Beitrag zum Gemeinwohl. Nachhaltigkeit ist im Kern des Geschäftsmodells verankert. |
+
+Entscheidend ist der **Perspektivwechsel**. Die Stufen 1.0 und 2.0 schauen *von innen nach aussen*: Sie gehen vom bestehenden Geschäft aus und fragen, wie es weniger schädlich wird. Die Stufe 3.0 schaut *von aussen nach innen*: Sie geht von den Herausforderungen in Gesellschaft und Umwelt aus und fragt, welchen Beitrag die eigene Organisation dazu leisten kann. Die meisten Instrumente aus diesem Abschnitt sind Werkzeuge der Stufe 2.0.
+
+Im Ausschnitt erklärt Manuel Sutter den Unterschied zwischen Nachhaltigkeit 2.0 und 3.0 (2:20 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k2_nachhaltigkeit3.mp4" type="video/mp4">
+  <track kind="captions" src="media/k2_nachhaltigkeit3.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+Die Typologie wurde für Unternehmen entwickelt, lässt sich aber übertragen. Eine Gemeinde der Stufe 2.0 senkt den Stromverbrauch ihrer Verwaltung. Eine Gemeinde der Stufe 3.0 fragt, welche Probleme ihre Bevölkerung hat, etwa Verkehr, Lärm oder fehlende Treffpunkte, und wie sie mit ihren Kompetenzen wie Raumplanung, Reglementen und Liegenschaften zur Lösung beitragen kann.
+:::
+
+::: {.callout-warning collapse="true"}
+## Kein Plädoyer gegen Instrumente
+
+Dieser Abschnitt heisst nicht, dass Berichte und Bilanzen nutzlos sind. Sie schaffen Transparenz und sind oft der erste Schritt, um überhaupt über Nachhaltigkeit zu sprechen. Problematisch wird es erst, wenn sie mit Wirkung verwechselt werden. Die Frage lautet also nicht "Bericht ja oder nein?", sondern: Wofür nutzen wir ihn, und was schauen wir uns zusätzlich an?
+:::

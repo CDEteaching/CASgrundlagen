@@ -1,0 +1,87 @@
+## 2.4 Optimierung oder Transformation?
+
+### Inkrementell und transformativ
+
+Die Abschnitte 2.1 bis 2.3 zeigen ein gemeinsames Muster. Viele Ansätze verbessern das Bestehende Schritt für Schritt: effizientere Technik, sauberere Energie, bessere Berichte. Man spricht von **inkrementellen** Ansätzen. Sie sind unverzichtbar, aber sie stellen die Strukturen nicht in Frage, die das Problem hervorbringen: Wachstumsabhängigkeiten, Infrastrukturen, Konsummuster, Machtverhältnisse.
+
+Daraus folgt nicht, dass kleine Schritte wertlos sind. Die Ökonomin Maja Göpel lehnt die Gegenüberstellung von radikal und inkrementell ausdrücklich ab und spricht von **radikal inkrementeller Transformation** [@gopelGreatMindshiftHow2016, S. 2, 7-8]. Radikal ist das Ziel: ein neuer Zweck des Systems, bei ihr nachhaltige Entwicklung statt Wirtschaftswachstum als Leitstern. Inkrementell sind die Wege dorthin: viele und vielfältige Schritte, die nach und nach jene Pfadabhängigkeiten lösen, die das System im alten Muster halten. Wer ein System zu schnell oder zu drastisch verändern will, löst nach Göpel oft Abwehr aus. Entscheidend ist also weniger die Grösse eines Schritts als die Frage, ob er sich am neuen Ziel ausrichtet. Dafür braucht es einen Wandel der Denkmuster, den titelgebenden *Great Mindshift*. Solange das Paradigma unverändert bleibt, wird jede Massnahme daran gemessen, ob sie das Bestehende effizienter macht.
+
+Was mit grundlegendem Wandel gemeint ist, präzisieren @brandSozialoekologischeTransformationKrisenzeiten2026: Klassische Nachhaltigkeitspolitik versucht, die Teilziele des Leitbilds in Abstimmung zwischen wirtschaftlichen, sozialen und ökologischen Interessen umzusetzen. Die Debatte um sozial-ökologische **Transformation** dagegen zielt auf einen grundlegenden, strukturellen oder systemischen Wandel. Die fossile Basis moderner Gesellschaften ist mit Technologien, Wirtschafts- und Sozialstrukturen, politischen Institutionen, kulturellen Orientierungen und Lebensweisen verbunden. Wer sie verändern will, muss deshalb immer auch an Strukturen und Machtverhältnissen ansetzen. Und weil dabei viel auf dem Spiel steht, sind solche Veränderungen hoch umstritten.
+
+### Konkurrierende Leitbilder
+
+Was genau sich verändern soll, ist allerdings selbst umstritten. Vereinfacht lassen sich vier Leitbilder unterscheiden (@tbl-leitbilder).
+
+```{r}
+#| label: tbl-leitbilder
+#| tbl-cap: "Vier konkurrierende Leitbilder (vereinfacht). Quelle: Eigene Darstellung nach @brandSozialoekologischeTransformationKrisenzeiten2026; zur grossen Transformation z. B. @wbguWeltImWandel2011."
+
+library(kableExtra)
+
+df <- data.frame(
+  ` ` = c("Problemdiagnose", "Zielbild", "Zentrale Strategie", "Häufige Kritik"),
+  `Grünes Wachstum` = c(
+    "Umweltschäden sind Marktversagen und technischer Rückstand",
+    "Emissionsarme, ressourceneffiziente Wirtschaft, die weiter wächst",
+    "Effizienz, Konsistenz, Innovation, Preise und Investitionen",
+    "Absolute Entkopplung gelingt nicht schnell genug, Rebound wird unterschätzt"),
+  `Grosse Transformation` = c(
+    "Das fossile Wirtschafts- und Gesellschaftsmodell stösst an Grenzen",
+    "Postfossile Gesellschaft, gestaltet von aktivem Staat und Pionieren des Wandels",
+    "Umbau in Schlüsselfeldern (Energie, Mobilität, Ernährung, Städte)",
+    "Technokratisch, unterschätzt Konflikte und Macht"),
+  `Postwachstum / Degrowth` = c(
+    "Wachstumszwang treibt Ressourcenverbrauch und Ungleichheit",
+    "Wohlstand und Lebensqualität ohne Wachstumsabhängigkeit",
+    "Suffizienz, Umverteilung, Abbau von Wachstumsabhängigkeiten",
+    "Unklar, wie Sozialsysteme und Beschäftigung ohne Wachstum funktionieren, schwer mehrheitsfähig"),
+  `Politische Ökologie (kapitalismuskritisch)` = c(
+    "Soziale und ökologische Krise haben eine gemeinsame Ursache im kapitalistischen Wirtschaftssystem",
+    "Grundlegend anderes, gerechteres Wirtschafts- und Gesellschaftsmodell",
+    "Veränderung von Eigentums-, Macht- und Herrschaftsverhältnissen",
+    "Wenig konkrete Übergangspfade, polarisierend"),
+  check.names = FALSE
+)
+
+df |>
+  kbl(booktabs = TRUE) |>
+  kable_styling(
+    bootstrap_options = c("striped", "hover", "condensed"),
+    full_width = TRUE
+  ) |>
+  row_spec(0, bold = TRUE) |>
+  column_spec(1, bold = TRUE, width = "14%") |>
+  column_spec(2:5, width = "21.5%")
+```
+
+Brand und Bornemann plädieren dafür, keines dieser Leitbilder als selbstverständlichen Bezugspunkt zu nehmen. Transformation vollzieht sich in einem umkämpften Feld konkurrierender Problemdeutungen, Gesellschaftsentwürfe und Lösungsansätze. Wer in der Praxis arbeitet, sollte erkennen können, welches Leitbild hinter einem Vorschlag steckt, auch hinter dem eigenen.
+
+### Suffizienz: mehr als Verzicht
+
+Suffizienz ist die Strategie, die in der Praxis am wenigsten diskutiert wird. Sie gilt als Nischenthema oder als Aufforderung zum Verzicht. Doch Suffizienz heisst nicht automatisch weniger, sondern die Frage, wo es genug ist und wo es mehr braucht. Und sie ist nicht nur eine Frage individueller Lebensstile. **Suffizienzpolitik** gestaltet Rahmenbedingungen, die suffiziente Lebensweisen einfach machen: kurze Wege, attraktive öffentliche Räume, Angebote zum Teilen und Reparieren. Auch der Weltklimarat IPCC nennt solche Massnahmen ausdrücklich (1:30 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k2_suffizienz.mp4" type="video/mp4">
+  <track kind="captions" src="media/k2_suffizienz.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+*"Niemand soll immer mehr haben wollen müssen."* Der Satz verschiebt die Perspektive: Nicht die einzelne Person soll sich beschränken, sondern die Zwänge zum Immer-mehr, die in Wirtschaft und Gesellschaft eingebaut sind, werden zum Thema.
+
+::: {.callout-caution collapse="true"}
+## Aus der Forschung am CDE: Suffizienz und gutes Leben
+
+Zwei abgeschlossene Projekte am CDE haben untersucht, wie Suffizienz im Alltag aussieht:
+
+- [Zeit als neuer Wohlstand](https://www.cde.unibe.ch/forschung/projekte/zeit_als_neuer_wohlstand/index_ger.html) (2017-2023) fragte, ob Teilzeitarbeit nachhaltigere Lebensstile fördert. Mit einer grossen Befragung, Interviews, einem Panel und einem Experiment mit Pflegenden, deren Arbeitszeit um 10 % sank, zeigte sich: Das tiefere Einkommen senkt den Konsum, die zusätzliche freie Zeit verringert das Pendeln mit dem Auto und verbessert das Wohlbefinden.
+- [Die Bedeutung eines suffizienten Lebensstils für ein gutes Leben](https://www.cde.unibe.ch/forschung/projekte/die_bedeutung_eines_suffizienten_lebensstils_fuer_ein_gutes_leben/index_ger.html) hat Menschen in der Schweiz interviewt, die bei Mobilität und Konsum suffizient leben, und gefragt, was sie dabei unterstützt oder behindert und wie zufrieden sie sind.
+
+Beide Projekte stützen den Gedanken der Suffizienzpolitik: Ob Menschen mit weniger gut leben, hängt stark von Rahmenbedingungen wie Arbeitszeit, Wohnort und Angeboten ab.
+:::
+
+::: {.callout-warning collapse="true"}
+## Grenzen dieser Gegenüberstellung
+
+Die Tabelle und die Unterscheidung von inkrementell und transformativ vereinfachen. Wie Göpel zeigt, ist es kein Entweder-oder: Kleine Schritte können Teil einer Transformation sein, wenn sie Strukturen verschieben, neue Erfahrungen ermöglichen oder Bündnisse schaffen. Und grosse Visionen bleiben folgenlos ohne konkrete Schritte. Die Frage ist, ob eine Massnahme nur das Bestehende optimiert oder ob sie Spielräume für Veränderung öffnet. Wie Transformation verläuft und ob sie sich überhaupt gestalten lässt, ist Thema von Kapitel 3.
+:::

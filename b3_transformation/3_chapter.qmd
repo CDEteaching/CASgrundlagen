@@ -1,0 +1,46 @@
+---
+title: "3 Transformation als Bezugsrahmen"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+**Zeitbedarf:** ca. 80 Minuten, plus optionale Vertiefung
+
+Nach diesem Kapitel können Sie
+
+- erklären, was Transformation von sozialem Wandel und von Optimierung unterscheidet, und Transformation als Prozess und als Ergebnis beschreiben,
+- begründen, warum sozial-ökologische Transformation weder ganz geplant noch ganz von selbst geschieht, und warum sie trotzdem Orientierung an Zielen braucht,
+- diffusions- und konfliktorientierte Erklärungen von Wandel unterscheiden,
+- mit der Multi-Level-Perspektive (Nische, Regime, Landschaft) beschreiben, warum Wandel zäh ist und wann er gelingt, und ihre Grenzen benennen,
+- an einem Fall fragen, in welcher Phase und auf welcher Ebene sich etwas verändert und was dafür enden müsste.
+:::
+
+## Einstieg {.unnumbered}
+
+An der Gemeindeversammlung von Rebmatt ergreift ein Mitglied des Jugendklimarats das Wort: "Wir brauchen keine Massnahmen mehr, wir brauchen eine Transformation." Applaus aus den hinteren Reihen. Der Präsident des Gewerbevereins antwortet trocken: "Transformation hatten wir schon. Vor dreissig Jahren gab es hier noch zwölf Bauernhöfe und eine Spinnerei. Heute haben wir ein Logistikzentrum und eine Autobahnausfahrt. Gefragt hat uns damals auch niemand."
+
+Beide verwenden dasselbe Wort, und beide haben recht. Das zeigt, warum der Begriff so viel verspricht und so wenig klärt. **Was genau ist eigentlich gemeint, wenn von Transformation die Rede ist? Und kann man sie überhaupt gestalten?**
+
+Kapitel 2 hat gezeigt, dass Optimierung allein nicht reicht. Dieses Kapitel liefert den Bezugsrahmen für alles Weitere: Was Transformation ist, wie sie verläuft und wie die Forschung sie erklärt.
+
+::: {.callout-note collapse="true"}
+## Was wissen Sie schon? Kurzer Check zum Einstieg
+
+Beantworten Sie die drei Fragen. Wenn alle richtig sind, können Sie Abschnitt 3.1 überfliegen. Die Abschnitte 3.2 bis 3.4 sollten Sie in jedem Fall lesen.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q3-0a.Rmd", "quiz/q3-0b.Rmd", "quiz/q3-0c.Rmd"), n = 1)
+```
+:::
+
+{{< include "3-1_begriff.qmd" >}}
+
+{{< include "3-2_gestaltbar.qmd" >}}
+
+{{< include "3-3_erklaeren.qmd" >}}
+
+{{< include "3-4_moving-target.qmd" >}}
+
+{{< include "3-5_fall.qmd" >}}

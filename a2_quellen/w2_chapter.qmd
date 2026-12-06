@@ -1,0 +1,144 @@
+---
+title: "W2 Quellen finden, lesen und beurteilen"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+Nach diesem Kapitel können Sie
+
+- gezielt nach wissenschaftlicher und grauer Literatur suchen und Ihre Quellen mit einer Literaturverwaltung ordnen,
+- einen Fachtext mit einem klaren Leseziel strategisch lesen,
+- Fachliteratur, graue Literatur, Policy-Papiere, Medienberichte und KI-Output mit wenigen Leitfragen beurteilen,
+- eine Frage so formulieren, dass sie sich bearbeiten lässt.
+:::
+
+## Einstieg {.unnumbered}
+
+Eine Woche vor der Sondersitzung zum Pilotsommer liegt auf Ihrem Tisch als Gemeinderätin ein Stapel:
+
+- eine Studie des kantonalen Gewerbeverbands: "Parkplätze sichern den Detailhandel",
+- ein Artikel aus einer Fachzeitschrift zur Wirkung von Begegnungszonen in Schweizer Kleinstädten,
+- ein Bericht im Regionalblatt mit dem Titel "Zürcher Begegnungszone: Läden schliessen reihenweise",
+- eine Zusammenfassung, die der Jugendklimarat mit einem KI-Chatbot erstellt hat, mit sieben Literaturangaben.
+
+Alle vier Quellen stützen eine Position. Welchen trauen Sie wie weit? Dieses Kapitel gibt Ihnen das Werkzeug dafür, von der Suche über das Lesen bis zur Beurteilung.
+
+::: {.callout-note collapse="true"}
+## Was wissen Sie schon? Kurzer Check zum Einstieg
+
+Wenn Sie beide Fragen richtig beantworten, können Sie W2.1 und W2.2 überfliegen und bei W2.3 einsteigen.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw2-0a.Rmd", "quiz/qw2-0b.Rmd"), n = 1)
+```
+:::
+
+## W2.1 Recherchieren und ordnen
+
+Für die Suche nach Fachliteratur empfehlen wir den Onlinekurs zu [Recherchekompetenzen der Universitätsbibliothek Bern](https://ilias.unibe.ch/goto.php?target=crs_2562058). Er zeigt, wie und wo Sie recherchieren, führt in die Suchplattform [swisscovery](https://ubbern.swisscovery.slsp.ch/discovery/search?vid=41SLSP_UBE:UBE) ein und enthält Unterlagen zu Literaturverwaltungsprogrammen.
+
+Für Praxisaufgaben ist neben Fachliteratur oft **graue Literatur** wichtig: Berichte von Bundesämtern, Kantonen und Gemeinden, Studien von Forschungsbüros, Verbänden und NGOs, Evaluationen, Leitfäden. Sie ist häufig aktueller und näher an der Praxis, durchläuft aber kein Begutachtungsverfahren. Gute Startpunkte sind die Publikationslisten der zuständigen Bundesämter (zum Beispiel BAFU, ARE, BFE) und der Akademien der Wissenschaften Schweiz.
+
+Ordnen Sie, was Sie finden, von Anfang an in einer **Literaturverwaltung**. Wir empfehlen [Zotero](https://www.zotero.org/): kostenlos, quelloffen und mit Plugins für Word und Google Docs.
+
+## W2.2 Strategisch lesen
+
+Fachtexte liest man anders als einen Zeitungsartikel. Sie verlangen Genauigkeit, Kenntnis der Textkonventionen (Abstract, Methode, Ergebnisse, Diskussion) und eine eigene Haltung zum Text. Der wichtigste Schritt kommt vor dem Lesen: Legen Sie ein **Leseziel** fest. Suchen Sie einen Beleg für eine bestimmte Aussage? Wollen Sie sich einen Überblick über ein Thema verschaffen? Oder wollen Sie eine Methode verstehen, um sie selbst anzuwenden? Je nach Ziel genügt es, Abstract und Fazit zu lesen, oder Sie arbeiten den ganzen Text durch.
+
+Eine bewährte Strategie für gründliches Lesen ist die **SQ3R-Methode** (Survey, Question, Read, Recite, Review): Text überfliegen, Fragen an den Text formulieren, lesen, das Gelesene in eigenen Worten wiedergeben und am Schluss rekapitulieren. Ein kurzes Video erklärt sie:
+
+{{< video https://www.youtube.com/watch?v=YjOgV9OOQCE >}}
+
+Nutzen Sie die Methode für die Texte zur Vorbereitung der Präsenztage.
+
+::: {.callout-tip collapse="true"}
+## Übung: Visuell gestützte Textanalyse
+
+Lesen Sie den Artikel von Giger, Eckert & Lay ([2021, *One Earth*](https://doi.org/10.1016/j.oneear.2021.04.020)).
+
+1. Lesen Sie den Text einmal in einem Fluss.
+2. Lesen Sie ihn ein zweites Mal und unterstreichen Sie, was Ihnen wichtig erscheint.
+3. Lesen Sie ihn ein drittes Mal und markieren Sie farbig, was Ihnen noch immer wichtig erscheint. Verwenden Sie verschiedene Farben für verschiedene Elemente, etwa Definitionen, Beispiele und Behauptungen.
+4. Worum geht es? Schreiben Sie zu jedem Absatz ein inhaltliches Leitwort an den Rand.
+5. Wie wird argumentiert? Notieren Sie, was die Autor:innen in jedem Absatz tun: eine Behauptung aufstellen, begründen, ein Beispiel anführen, schlussfolgern.
+
+Schreiben Sie zum Schluss auf Basis Ihrer Markierungen eine Zusammenfassung von höchstens einer halben Seite.
+:::
+
+## W2.3 Quellen beurteilen
+
+Ob eine Quelle taugt, lässt sich selten mit Ja oder Nein beantworten. Die Beurteilung ist graduell und stützt sich auf mehrere Fragen. Für wissenschaftliche Publikationen schlagen wir fünf Leitfragen vor, die sich sinngemäss auf jede Quelle anwenden lassen:
+
+1. **Wie gut ist der Inhalt?** Sind Daten, Methoden und Schlüsse nachvollziehbar (Gütekriterien, Kapitel W1)?
+2. **Wer schreibt?** Forscht die Person selbst zum Thema, oder äussert sie sich ausserhalb ihres Fachgebiets? Hat sie in diesem Feld einen Ruf? Gibt es Interessenkonflikte?
+3. **Wer veröffentlicht?** Ist der Verlag oder die Zeitschrift auf das Fachgebiet spezialisiert und angesehen? Vorsicht bei sogenannten **Raubverlagen** (*predatory journals*), die gegen Gebühr fast alles ohne echte Begutachtung publizieren.
+4. **Für wen ist der Text geschrieben?** Für ein Fachpublikum, für Studierende, für die Öffentlichkeit oder für Entscheidungsträger:innen?
+5. **Wie wurde der Text aufgenommen?** Wird er von anderen zitiert? Gibt es Rezensionen oder Gegenstudien?
+
+In der Praxis begegnen Ihnen verschiedene Typen von Quellen. Jeder hat Stärken und typische Schwachstellen (@tbl-quellentypen).
+
+| Quellentyp | Stärken | Worauf Sie achten sollten |
+|:--|:--|:--|
+| **Fachliteratur** (begutachtete Artikel, Fachbücher) | Methoden offengelegt, von Fachleuten geprüft | Oft eng gefasst, mit Verzögerung publiziert; Übertragbarkeit auf Ihren Kontext prüfen |
+| **Graue Literatur** (Berichte von Behörden, Forschungsbüros, NGOs) | Aktuell, praxisnah, oft mit lokalen Daten | Keine Begutachtung; Auftraggeber, Methode und Datenbasis prüfen |
+| **Policy-Papiere und Positionspapiere** (Verbände, Parteien, Think Tanks) | Zeigen Positionen und Argumente von Akteuren | Interessengeleitet; wer hat sie finanziert, was wird weggelassen? |
+| **Medienberichte** | Schnell, machen Debatten sichtbar | Zugespitzt, Einzelfälle; zur Originalquelle zurückgehen |
+| **KI-Output** (Chatbots, KI-Suchmaschinen) | Schneller Überblick, Hilfe bei Begriffen und Suchstrategien | Keine Quelle im eigentlichen Sinn; kann Fakten und Literaturangaben erfinden; jede Angabe im Original prüfen |
+
+: Quellentypen und worauf Sie bei der Beurteilung achten sollten. Quelle: Eigene Darstellung. {#tbl-quellentypen}
+
+Für KI-Output gilt eine einfache Regel: **Zitieren Sie nie den Chatbot, sondern die Originalquelle, die Sie selbst geprüft haben.** Sprachmodelle erzeugen plausible Texte, keine geprüften Fakten. Literaturangaben, die es nicht gibt, sind ein bekanntes Problem. Prüfen Sie jede Angabe in swisscovery, Google Scholar oder über die DOI.
+
+### Quellen-Check Rebmatt {.unnumbered}
+
+Wenden Sie die Leitfragen auf den Stapel aus dem Einstieg an.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw2-3a.Rmd", "quiz/qw2-3b.Rmd", "quiz/qw2-3c.Rmd", "quiz/qw2-3d.Rmd"), n = 1)
+```
+
+::: {.callout-caution}
+## Gute Fragen stellen
+
+Ob Sie eine Quelle suchen, einen Auftrag vergeben oder in Ihrer Organisation ein Problem bearbeiten: Am Anfang steht eine Frage. Eine gute Frage ist
+
+- **präzise:** Gegenstand, Ort und Zeitraum sind so klar umrissen, dass auch Dritte verstehen, worum es geht;
+- **bearbeitbar:** Es gibt Daten, Literatur oder Gesprächspartner:innen, um sie mit den vorhandenen Mitteln zu beantworten;
+- **offen:** Sie ist meist als W-Frage formuliert und nimmt die Antwort nicht vorweg;
+- **zielklar:** Sie zeigt, ob etwas beschrieben, erklärt, verglichen, bewertet oder gestaltet werden soll.
+
+Beispiel aus Rebmatt: "Warum stärkt die Begegnungszone das Gewerbe?" setzt die Antwort schon voraus. Besser: "Wie verändern sich Passant:innenfrequenzen und Umsätze der Läden an der Hauptstrasse während des Pilotsommers im Vergleich zum Vorjahr?"
+
+Wenn Sie für eine Frage selbst Daten erheben möchten, finden Sie Methoden für die Zusammenarbeit von Wissenschaft und Praxis in der [td-net toolbox](https://naturwissenschaften.ch/co-producing-knowledge-explained/methods/td-net_toolbox) und im [Sustainability Methods Wiki](https://sustainabilitymethods.org/index.php/Main_Page).
+:::
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Ihre eigene Challenge
+
+1. Welche drei Quellen sind für Ihre Challenge am wichtigsten? Welchem Quellentyp gehören sie an?
+2. Welche Interessen stehen hinter diesen Quellen? Welche Perspektive fehlt?
+3. Formulieren Sie Ihre Challenge als eine präzise, offene Frage.
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw2-1a.Rmd", "quiz/qw2-2a.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- Voss, R. (2020). *Wissenschaftliches Arbeiten: leicht verständlich!* 7. Auflage. UVK. Kompakte Einführung, besonders die Kapitel zu Recherche und Lesetechniken.
+- Die Justus-Liebig-Universität Giessen bietet einen offenen [Kurs zu Lesetechniken](https://ilias.uni-giessen.de/goto.php/pg/73036_98011) an.
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Kapitel W3 zeigt, wie Sie das, was Sie gefunden und gelesen haben, sauber belegen, redlich damit umgehen und den Einsatz von KI offenlegen.
+:::

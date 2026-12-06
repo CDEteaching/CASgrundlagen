@@ -1,0 +1,46 @@
+## Fallschritt: Sie sind Gemeinderätin in Rebmatt {.unnumbered}
+
+Drei Monate nach dem gescheiterten Referendum erwartet der Gemeinderat von Ihnen als Gemeinderätin für Umwelt und Verkehr bis zum Herbst einen Vorschlag, wie es weitergeht. Jede Entscheidung, die Sie treffen, öffnet Türen und schliesst andere. Es gibt keine richtige Lösung, aber es gibt Entscheidungen, die mehr Ebenen des Systems in Bewegung bringen als andere.
+
+{{< h5p ch4-rebmatt-scenario title="Branching Scenario: Wie weiter in Rebmatt?" >}}
+
+::: {.callout-tip collapse="true"}
+## Nach dem Szenario
+
+- Welche der sechs Bedingungen haben Sie mit Ihren Entscheidungen bewegt? Welche blieben unberührt?
+- Welches Dilemma war für Sie am schwierigsten? Warum?
+- Wenn Sie das Szenario nochmals spielen würden: Was würden Sie anders machen?
+:::
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Ihre eigene Challenge
+
+Nehmen Sie die Challenge, die Sie an der Kick-off Retraite formuliert haben.
+
+1. Skizzieren Sie einen Eisberg: Welches *Ereignis* ist sichtbar? Welche *Muster*, *Strukturen* und *Denkmodelle* liegen darunter?
+2. Welche Pfadabhängigkeit macht es in Ihrem Feld schwer, etwas zu ändern?
+3. Welcher Zielkonflikt wird in Ihrer Organisation eher verschwiegen als offen besprochen?
+
+Bringen Sie Ihre Notizen an die Präsenztage mit. Dort arbeiten wir mit Ihren Challenges weiter.
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q4-1a.Rmd", "quiz/q4-1b.Rmd", "quiz/q4-2a.Rmd", "quiz/q4-3a.Rmd", "quiz/q4-4a.Rmd", "quiz/q4-5a.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- Kania, J., Kramer, M. & Senge, P. (2018). *The Water of Systems Change.* FSG. Kurz, praxisnah, englisch. Besonders S. 3-9 (die sechs Bedingungen).
+- Mikfeld, B., Neufeind, M. & Schreiter, F. (2024). Einleitung zu *Zwischen Zumutung und Zuversicht*, S. 10-19: die zehn Dilemmata demokratischer Transformationspolitik.
+- Für Systemdenken-Interessierte: Meadows, D. (1999). *Leverage Points: Places to Intervene in a System.* Ein Klassiker zur Frage, wo in einem System Eingriffe am meisten bewirken.
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Kapitel 5 fragt, wer die Strukturen und Denkmodelle prägt, die Sie hier kennengelernt haben, und warum Transformation deshalb immer auch ein Konflikt um Macht ist. In Modul 6 nutzen Sie den Systemblick, um Akteure und Dynamiken zu analysieren und Hebel zu priorisieren.
+:::

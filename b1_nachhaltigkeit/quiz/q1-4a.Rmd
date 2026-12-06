@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussagen zu den planetaren Grenzen und zur Doughnut-Ökonomie treffen zu?
+
+Answerlist
+----------
+* Mehr als die Hälfte der neun planetaren Grenzen gilt heute als überschritten
+* Die planetaren Grenzen legen fest, welches Land wie viel Umwelt nutzen darf
+* Die Doughnut-Ökonomie ergänzt die ökologische Decke um ein soziales Fundament
+* Kallis kritisiert, dass ein reines Denken in physischen Grenzen dazu verleiten kann, den Status quo bloss effizienter zu organisieren
+
+Solution
+========
+Planetare Grenzen und Doughnut machen ökologische (und soziale) Grenzen sichtbar. Wer innerhalb dieser Grenzen wie viel nutzen darf und was 'genug' ist, bleibt eine gesellschaftliche Entscheidung.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Die Verteilungsfrage beantwortet das Konzept nicht. Das ist einer seiner Kritikpunkte.
+* Richtig
+* Richtig
+
+Meta-information
+================
+exname: Planetare Grenzen Kritik
+extype: mchoice
+exsolution: 1011
+exshuffle: TRUE

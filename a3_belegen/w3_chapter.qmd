@@ -1,0 +1,149 @@
+---
+title: "W3 Belegen, zitieren, redlich arbeiten"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+Nach diesem Kapitel können Sie
+
+- erkennen, wann eine Aussage einen Beleg braucht, und Plagiate vermeiden,
+- direkt zitieren und paraphrasieren und einen Zitierstil einheitlich anwenden,
+- auch in Präsentationen und Texten für ein nicht-wissenschaftliches Publikum transparent belegen,
+- die Grundprinzipien wissenschaftlicher Integrität nennen und den Einsatz von KI verantwortungsvoll gestalten und offenlegen.
+:::
+
+## Einstieg {.unnumbered}
+
+Für die Sondersitzung schreiben Sie als Gemeinderätin einen kurzen Antrag zum Pilotsommer. Unter Zeitdruck übernehmen Sie eine Grafik aus der Studie des Gewerbeverbands, ein paar Sätze aus einem Fachartikel und einen Absatz, den ein KI-Chatbot für Sie formuliert hat. Der Antrag liest sich gut. In der Sitzung fragt der Präsident des Gewerbevereins: "Woher stammt diese Zahl?" Sie wissen es nicht mehr genau.
+
+Belegen ist keine Formalität. Es macht sichtbar, welche Aussagen von Ihnen stammen und welche von anderen, und es macht Ihre Argumente überprüfbar. Damit sind sie auch schwerer zu entkräften.
+
+::: {.callout-note collapse="true"}
+## Was wissen Sie schon? Kurzer Check zum Einstieg
+
+Wenn Sie beide Fragen richtig beantworten, können Sie W3.1 und W3.2 überfliegen und bei W3.3 einsteigen.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw3-0a.Rmd", "quiz/qw3-0b.Rmd"), n = 1)
+```
+:::
+
+## W3.1 Warum und wann belegen?
+
+Neues Wissen entsteht nicht im leeren Raum. Es baut auf bestehenden Debatten und Erkenntnissen auf. Wissenschaftliches Arbeiten unterscheidet sich von anderen Formen der Wissensproduktion dadurch, dass **klar erkennbar ist, welche Aussagen von Ihnen stammen und welche von anderen**, und wo man diese findet. Wer fremde Ideen, Daten, Formulierungen oder Abbildungen ohne Hinweis auf die Quelle übernimmt, begeht ein **Plagiat** [@zabedPlagiarismReferencingTechniques2022]. Das gilt als schweres Fehlverhalten und kann rechtliche Folgen haben.
+
+Einen Beleg braucht es zum Beispiel, wenn Sie
+
+- eine Definition, Theorie, ein Modell oder Konzept einer bestimmten Person oder Gruppe verwenden,
+- Daten, Zahlen oder Abbildungen von anderen übernehmen,
+- auf Studien verweisen, die Ihre Aussage stützen oder ihr widersprechen,
+- eine Methode beschreiben, die andere entwickelt haben.
+
+Keinen Beleg braucht **Allgemeinwissen** des Zielpublikums ("Der Klimawandel bedroht die Ernährungssysteme"). Auch **eigene Überlegungen und Schlussfolgerungen** brauchen keinen Beleg. Machen Sie sie aber als solche erkennbar, zum Beispiel mit "Ich schlage vor ...", "Wir folgern daraus ...".
+
+## W3.2 Zitieren und paraphrasieren
+
+Ein **direktes Zitat** übernimmt einen Text wörtlich, in Anführungszeichen und mit Seitenangabe. Setzen Sie direkte Zitate sparsam ein: für prägnante Definitionen oder Formulierungen, auf deren Wortlaut es ankommt. Eine **Paraphrase** (indirektes Zitat) gibt fremde Gedanken sinngemäss in eigenen Worten wieder. Auch sie braucht einen Beleg.
+
+::: {.callout-caution appearance="simple"}
+**Original:** "A new field of sustainability science is emerging that seeks to understand the fundamental character of interactions between nature and society." [@katesSustainabilityScience2001, S. 641]
+
+**Direktes Zitat:** Kates und Kolleg:innen sahen 2001 ein neues Forschungsfeld entstehen, "that seeks to understand the fundamental character of interactions between nature and society" (Kates et al. 2001, S. 641).
+
+**Paraphrase:** Die Nachhaltigkeitswissenschaft entstand um die Jahrtausendwende als Forschungsfeld, das die Wechselwirkungen zwischen Natur und Gesellschaft grundlegend verstehen will (Kates et al. 2001).
+
+**Plagiat:** Die Nachhaltigkeitswissenschaft ist ein neues Feld, das den grundlegenden Charakter der Interaktionen zwischen Natur und Gesellschaft verstehen will. (Übersetzt, aber ohne Beleg.)
+:::
+
+## W3.3 Zitierstile und Literaturverwaltung
+
+Belege folgen einem **Zitiersystem**, das im ganzen Dokument einheitlich angewendet wird. Es besteht aus zwei Teilen [@zabedPlagiarismReferencingTechniques2022]:
+
+1. dem Kurzbeleg im Text,
+2. dem vollständigen Verzeichnis aller Quellen am Schluss, in dem nur steht, was im Text auch belegt ist.
+
+Es gibt viele Zitierstile. Stile wie APA, Chicago oder Harvard nennen im Text Autor:in und Jahr (Autor-Jahr-System), Stile wie Vancouver oder IEEE eine Nummer (numerisches System). Im CAS ist kein bestimmter Stil vorgeschrieben. Wählen Sie einen und wenden Sie ihn konsequent an. Eine Literaturverwaltung wie Zotero (Kapitel W2) setzt den Stil automatisch um und erstellt das Literaturverzeichnis.
+
+**Tabellen und Abbildungen** brauchen eine Beschriftung mit Titel und Quelle. Zeichnen Sie eine Darstellung nach einer fremden Vorlage neu, schreiben Sie "Eigene Darstellung nach ...". Übernehmen Sie eine Abbildung unverändert, prüfen Sie, ob die Lizenz das erlaubt. Bei Bildern mit einer Creative-Commons-Lizenz geben Sie Urheber:in und Lizenz an. Ein guter Überblick zu Urheberrecht und Lizenzen: [SNF, Copyright and licences](https://oa100.snf.ch/en/context/open-access/copyright-and-licences/).
+
+## W3.4 Belegen in Präsentationen und Praxistexten
+
+Im CAS und in Ihrer Organisation schreiben Sie selten Fachartikel. Häufiger sind Präsentationen, Berichte, Anträge, Newsletter oder Blogbeiträge. Auch dort gilt: Wissen von anderen wird ausgewiesen.
+
+- **Präsentationen:** Nennen Sie Quellen im Vortrag ("Eine Studie der Universität Bern zeigt ...") oder auf der Folie. Das gilt auch für übernommene Bilder, Grafiken und Tabellen. Bewährt hat sich ein Kurzbeleg auf der Folie und eine Liste am Schluss.
+- **Texte für ein nicht-wissenschaftliches Publikum:** Hier stehen Ihre eigenen Ergebnisse und Schlüsse im Vordergrund. Belegen Sie die zentralen Quellen, aber sparsamer. Wählen Sie eine Form, die den Lesefluss wenig stört, zum Beispiel Fussnoten oder Hyperlinks auf die Originalquelle.
+- **Einordnen statt nur nennen:** Für Laien wird ein Text verständlicher, wenn Sie kurz sagen, wer spricht: "Maja Göpel, eine der bekanntesten Transformationsforscher:innen im deutschsprachigen Raum, schlägt vor ..."
+
+## W3.5 Wissenschaftliche Integrität
+
+**Wissenschaftliche Integrität** bezeichnet die Pflicht, nach anerkannten ethischen, rechtlichen und fachlichen Standards zu arbeiten. Nur so bleibt das Vertrauen der Gesellschaft in Forschung erhalten und lassen sich Fehlverhalten und Betrug verhindern [@alaviResearchIntegrity2023]. Die Akademien der Wissenschaften Schweiz nennen in ihrem Kodex vier Grundprinzipien [@swissacademiesofartsandsciencesCodeConductScientific2021, S. 15]:
+
+1. **Zuverlässigkeit:** Qualität sichern, damit Wissenschaft glaubwürdig ist. Das zeigt sich in Design, Methode und Analyse und verlangt Transparenz und Nachvollziehbarkeit.
+2. **Ehrlichkeit:** in Planung, Durchführung, Begutachtung, Berichterstattung und Kommunikation, transparent und möglichst unparteiisch.
+3. **Respekt:** gegenüber Kolleg:innen, Studienteilnehmenden, Gesellschaft, Kulturerbe und Umwelt, mit Rücksicht auf die Vielfalt der Beteiligten.
+4. **Verantwortung:** für die Forschung von der Idee bis zur Umsetzung, für Betreuung und den sorgfältigen Umgang mit Ressourcen.
+
+Daraus folgen konkrete Regeln guter Praxis, die auch ausserhalb der Wissenschaft gelten:
+
+- **Daten sorgfältig behandeln:** sicher ablegen, dokumentieren, nichts erfinden oder schönen.
+- **Interessenkonflikte offenlegen:** etwa wenn Sie ein Projekt evaluieren, an dem Ihre Organisation beteiligt ist.
+- **Beiträge anderer würdigen:** Wer wesentlich zu einem Produkt beigetragen hat, wird genannt.
+- **Menschen schützen, die Auskunft geben:** Wenn Sie in Ihrer Organisation oder Gemeinde Personen befragen oder beobachten, gilt das Datenschutzgesetz. Die Teilnahme ist **freiwillig**, die Personen sind **informiert** und haben **eingewilligt**, ihre Angaben werden **vertraulich** behandelt und wenn möglich anonymisiert. Niemand darf durch die Teilnahme einen Nachteil erleiden.
+
+::: {.callout-caution collapse="true"}
+## Vertiefung: Kodizes und Leitfäden
+
+- [Kodex zur wissenschaftlichen Integrität](https://api.swiss-academies.ch/site/assets/files/25607/kodex_layout_en_web-1.pdf) der Akademien der Wissenschaften Schweiz
+- [The European Code of Conduct for Research Integrity](https://www.alleageneralassembly.org/wp-content/uploads/2023/06/European-Code-of-Conduct-Revised-Edition-2023.pdf) (ALLEA)
+- [A Guide for Transboundary Research Partnerships](https://globalresearch.scnat.ch/en/publications/uuid/i/13beb0f7-4780-5967-a257-bd6cc3d5e424-A_Guide_for_Transboundary_Research_Partnerships_3rd_edition_-_2018) der Swiss Alliance for Global Research Partnerships
+- [Belmont Report](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html) mit den drei forschungsethischen Grundprinzipien Respekt vor Personen, Wohltun und Gerechtigkeit
+- [Empfehlungen der Universität Bern zu Research Compliance und guter wissenschaftlicher Praxis](https://www.unibe.ch/research/compliance_and_grp/index_eng.html)
+:::
+
+## W3.6 KI verantwortungsvoll nutzen und deklarieren
+
+KI-Werkzeuge können beim Recherchieren, Strukturieren, Formulieren und Überarbeiten helfen. Die Verantwortung für den Inhalt bleibt bei Ihnen. Vier Grundsätze:
+
+1. **KI ist keine Quelle.** Prüfen Sie Fakten und Literaturangaben im Original und belegen Sie die Originalquelle (Kapitel W2).
+2. **Keine vertraulichen Daten eingeben.** Personendaten, interne Dokumente und unveröffentlichte Ergebnisse gehören nicht in öffentliche KI-Dienste.
+3. **Gut anleiten.** Bessere Ergebnisse erhalten Sie, wenn Sie Rolle, Aufgabe, Kriterien, Ziel und Format klar benennen und die Antwort danach gezielt nachschärfen lassen. Beispiel: "Du bist Verkehrsplanerin in einer Schweizer Gemeinde. Fasse die Argumente für und gegen Begegnungszonen in fünf Punkten zusammen, getrennt nach Gewerbe und Anwohnenden, in neutralem Ton."
+4. **Offenlegen.** Deklarieren Sie, wofür Sie KI eingesetzt haben, zum Beispiel in einer kurzen Notiz am Schluss: "Für die Gliederung und die sprachliche Überarbeitung wurde [Werkzeug] verwendet. Inhalte und Quellen wurden von mir geprüft." Für Arbeiten im CAS gelten die [KI-Richtlinien des CDE](https://ilias.unibe.ch/goto_ilias3_unibe_file_3416376.html).
+
+Die Werkzeuge ändern sich schnell. Eine Übersicht über KI-Tools für die akademische Arbeit gibt Pinzolits, R. (2023). AI in academia: An overview of selected tools and their areas of application. *MAP Education and Humanities* 4, 37-50, [doi:10.53880/2744-2373.2023.4.37](https://doi.org/10.53880/2744-2373.2023.4.37).
+
+## Plagiat oder nicht? {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw3-1a.Rmd", "quiz/qw3-1b.Rmd", "quiz/qw3-1c.Rmd"), n = 1)
+```
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Ihre eigene Challenge
+
+1. In welchen Produkten Ihrer Arbeit (Berichte, Präsentationen, Anträge) belegen Sie heute Quellen, in welchen nicht?
+2. Wofür nutzen Sie KI bereits? Wie würden Sie das gegenüber Ihrer Leitung oder Ihrem Publikum offenlegen?
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw3-3a.Rmd", "quiz/qw3-5a.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- [Quick Start Guide von Zotero](https://www.zotero.org/support/quick_start_guide) und die [Tutorials zum APA-Stil](https://apastyle.apa.org/instructional-aids/tutorials-webinars).
+- Kühtz, S. (2021). *Wissenschaftlich formulieren: Tipps und Textbausteine für Studium und Schule.* 6. Auflage. Schöningh. Hilfreich, wenn Sie Texte sprachlich schärfen wollen.
+- [Online-Kurs "Research Integrity"](https://www.unibe.ch/research/compliance_and_grp/research_integrity_online_course/index_eng.html) der Universität Bern.
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Kapitel W4 öffnet den Blick: Nachhaltigkeitsprobleme lassen sich selten von einer Disziplin oder einer Organisation allein bearbeiten. Wen brauchen Sie dafür?
+:::

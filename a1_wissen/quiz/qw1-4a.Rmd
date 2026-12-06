@@ -1,0 +1,28 @@
+Question
+========
+Welche der folgenden Kriterien gehören zu den vier Qualitätskriterien transdisziplinärer Forschung nach Belcher et al. (2016)?
+
+Answerlist
+----------
+* Relevanz
+* Legitimität
+* Wirksamkeit
+* Repräsentativität
+
+Solution
+========
+Die vier Kriterien sind Relevanz, Glaubwürdigkeit, Legitimität und Wirksamkeit. Glaubwürdigkeit schliesst die klassischen Gütekriterien ein.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Richtig
+* Falsch: Das vierte Kriterium ist Glaubwürdigkeit.
+
+Meta-information
+================
+exname: TD-Qualitaetskriterien
+extype: mchoice
+exsolution: 1110
+exshuffle: TRUE

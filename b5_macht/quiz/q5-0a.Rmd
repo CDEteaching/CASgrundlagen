@@ -1,0 +1,28 @@
+Question
+========
+Eine Gemeinde legt ein Geschäft so vor, dass eine bestimmte Alternative gar nicht zur Abstimmung steht. Um welche Form von Macht handelt es sich?
+
+Answerlist
+----------
+* Verdeckte Macht: Einfluss darauf, was überhaupt zur Entscheidung kommt
+* Sichtbare Macht: ein offizieller Entscheid
+* Unsichtbare Macht: verinnerlichte Normen
+* Gar keine Macht, weil niemand gezwungen wird
+
+Solution
+========
+Verdeckte Macht bestimmt die Traktanden. Was nicht auf dem Tisch liegt, kann nicht gewählt werden.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Sichtbar wäre der Entscheid selbst, nicht die Auswahl der Optionen.
+* Falsch: Unsichtbare Macht wirkt über Selbstverständlichkeiten, nicht über die Gestaltung einer Vorlage.
+* Falsch: Macht braucht keinen Zwang.
+
+Meta-information
+================
+exname: Verdeckte Macht Vorwissen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

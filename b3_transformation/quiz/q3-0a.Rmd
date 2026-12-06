@@ -1,0 +1,28 @@
+Question
+========
+Was unterscheidet **Transformation** vom allgemeinen Begriff des sozialen Wandels?
+
+Answerlist
+----------
+* Transformation meint strukturelle, krisenbedingte Veränderungen, bei denen bewusste Gestaltung eine grössere Rolle spielt
+* Transformation meint jede Veränderung, die schneller als zehn Jahre abläuft
+* Transformation meint technische Neuerungen, sozialer Wandel kulturelle
+* Transformation und sozialer Wandel sind Synonyme
+
+Solution
+========
+Sozialer Wandel gilt meist als ungeplantes Ergebnis vieler Entwicklungen. Transformation meint strukturelle, krisenbedingte Veränderungen, bei denen kollektive Gestaltungsversuche wichtiger sind.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Tempo ist kein Kriterium.
+* Falsch: Transformation umfasst Technik, Institutionen, Praktiken und Kultur.
+* Falsch: Transformation ist enger gefasst.
+
+Meta-information
+================
+exname: Begriff Transformation
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

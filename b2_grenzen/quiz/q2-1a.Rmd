@@ -1,0 +1,28 @@
+Question
+========
+Ein Unternehmen meldet: "Energieverbrauch pro produzierter Einheit minus 15 %". Welche Schlüsse sind **zulässig**?
+
+Answerlist
+----------
+* Der Gesamtenergieverbrauch kann trotzdem gestiegen sein
+* Das Unternehmen hat seine Umweltwirkung insgesamt verringert
+* Die Kennzahl misst Effizienz
+* Über Emissionen in der Lieferkette sagt die Kennzahl nichts aus
+
+Solution
+========
+Relative Kennzahlen zeigen Effizienzgewinne, aber nicht, ob die absolute Umweltwirkung sinkt. Ausserdem erfassen sie meist nur die eigene Organisation.
+
+Answerlist
+----------
+* Richtig: Wenn mehr produziert wird, kann der Gesamtverbrauch steigen.
+* Falsch: Das lässt sich aus einer relativen Kennzahl nicht ableiten.
+* Richtig
+* Richtig
+
+Meta-information
+================
+exname: Blinde Flecken Bericht
+extype: mchoice
+exsolution: 1011
+exshuffle: TRUE

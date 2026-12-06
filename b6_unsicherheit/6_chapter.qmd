@@ -1,0 +1,61 @@
+---
+title: "6 Unsicherheit als Normalfall"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+**Zeitbedarf:** ca. 75 Minuten, plus optionale Vertiefung
+
+Nach diesem Kapitel können Sie
+
+- erklären, warum viele Nachhaltigkeitsprobleme vertrackt sind: Das Wissen ist unsicher, und die Werte sind umstritten,
+- verschiedene Arten von Nichtwissen unterscheiden und je passende Umgangsweisen zuordnen,
+- das Vorsorgeprinzip erklären und begründen, warum Warten keine neutrale Option ist,
+- Strategien für das Handeln trotz Nichtwissen beschreiben, von Experimenten bis zu Szenarien, und ihre Grenzen benennen.
+:::
+
+## Einstieg {.unnumbered}
+
+Ein halbes Jahr nach der Abstimmung trifft sich der Gemeinderat von Rebmatt zu einer Sondersitzung. Auf dem Tisch liegt eine Petition des Jugendklimarats mit 900 Unterschriften: Die Gemeinde soll die Begegnungszone im kommenden Sommer probeweise einführen.
+
+Der Präsident des Gewerbevereins, als Gast eingeladen, winkt ab: "Eine Begegnungszone kostet uns ein Drittel des Umsatzes. Das weiss jeder, der ein Geschäft führt." Die Vertreterin des Jugendklimarats hält dagegen: "Studien aus anderen Städten zeigen das Gegenteil. Wer zu Fuss oder mit dem Velo kommt, kauft öfter ein." Die Leiterin der Bauverwaltung blättert im Verkehrsgutachten: "Wir wissen genau, wie viele Autos durchfahren. Was mit dem Umsatz passiert, steht hier nicht."
+
+Schliesslich sagt der Gemeindepräsident: "Dann warten wir, bis wir es wissen." Alle nicken erleichtert.
+
+Klingt vernünftig. Aber wie lange müsste Rebmatt warten? Und was geschieht in der Zwischenzeit?
+
+**Dieses Kapitel zeigt, dass Nichtwissen in Transformationen kein Betriebsunfall ist, sondern der Normalfall, und dass Warten auch eine Entscheidung ist.** Kapitel 4 hat zwischen Puzzles und Rätseln unterschieden. Hier geht es darum, welche Arten von Nichtwissen es gibt und wie man trotzdem verantwortungsvoll handeln kann.
+
+::: {.callout-tip}
+## Gedankenexperiment: Was wissen Sie wirklich?
+
+Nehmen Sie Ihre eigene Challenge und notieren Sie:
+
+- eine Aussage dazu, die Sie sicher wissen,
+- eine Frage, von der Sie wissen, dass Sie die Antwort nicht kennen,
+- eine Überzeugung, die in Ihrem Umfeld als selbstverständlich gilt. Woher stammt sie eigentlich?
+
+Und dann: Was könnte geschehen, woran heute niemand denkt? Wenn Ihnen nichts einfällt, ist das kein Versagen. Es liegt in der Natur dieser Frage, wie Sie in Abschnitt 6.2 sehen werden.
+:::
+
+::: {.callout-note collapse="true"}
+## Was wissen Sie schon? Kurzer Check zum Einstieg
+
+Beantworten Sie die drei Fragen. Wenn alle richtig sind, können Sie Abschnitt 6.1 überfliegen. Die Abschnitte 6.2 bis 6.4 sollten Sie in jedem Fall lesen.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q6-0a.Rmd", "quiz/q6-0b.Rmd", "quiz/q6-0c.Rmd"), n = 1)
+```
+:::
+
+{{< include "6-1_vertrackt.qmd" >}}
+
+{{< include "6-2_nichtwissen.qmd" >}}
+
+{{< include "6-3_vorsorge.qmd" >}}
+
+{{< include "6-4_erproben.qmd" >}}
+
+{{< include "6-5_fall.qmd" >}}

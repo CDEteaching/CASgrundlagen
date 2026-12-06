@@ -1,0 +1,28 @@
+Question
+========
+Ordnen Sie zu: Welche Aussagen entsprechen der **Anthropozän-Erzählung** der ökologischen Krise?
+
+Answerlist
+----------
+* Die Krise ist eine unbeabsichtigte Nebenfolge des Fortschritts, die sich innerhalb planetarer Grenzen bändigen lässt
+* Transformation besteht vor allem in technischen Lösungen
+* Die Krise existiert nicht oder wird übertrieben
+* Die Krise wurzelt in Machtverhältnissen zwischen Kapital und Arbeit, Nord und Süd
+
+Solution
+========
+Die Anthropozän-Erzählung erkennt die Krise an, stellt Wachstum und Wirtschaftsweise aber nicht grundsätzlich in Frage. Kritiker:innen bemängeln, dass "der Mensch" als Verursacher die ungleiche Verantwortung verdeckt.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Das ist das Bezweifeln.
+* Falsch: Das ist die herrschaftskritische Deutung.
+
+Meta-information
+================
+exname: Krisendeutungen
+extype: mchoice
+exsolution: 1100
+exshuffle: TRUE

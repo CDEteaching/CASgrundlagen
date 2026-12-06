@@ -1,0 +1,78 @@
+## 3.3 Wie Wandel erklärt wird
+
+### Ausbreitung oder Konflikt?
+
+Wenn sich etwas grundlegend verändert, wie kommt das zustande? @decastroTransformationsSustainabilityProcesses2025 unterscheiden zwei Familien von Theorien, die der Transformationsforschung zugrunde liegen.
+
+**Diffusionsorientierte Theorien** sehen den Ausgangspunkt von Wandel in Neuerungen, die sich ausbreiten. Einzelne probieren etwas Neues aus, weil es ihnen Vorteile bringt. Andere ahmen es nach, bis es sich durchsetzt, ähnlich wie sich eine Ansteckung in einer Bevölkerung verbreitet. Zu dieser Familie gehören Vorstellungen von sozialen Kipppunkten, vom Wandel sozialer Normen und von der Verbreitung neuer Technologien.
+
+**Konfliktorientierte Theorien** sehen den Motor von Wandel nicht in der Nachahmung, sondern im Konflikt zwischen Gruppen. Ungleiche Machtverhältnisse wirken als Bremse. Veränderungen in Bevölkerung, Technik oder Raum verschärfen Konflikte, und erst diese Konflikte bringen schliesslich Veränderung hervor.
+
+| | Diffusionsorientiert | Konfliktorientiert |
+|---|---|---|
+| **Was treibt Wandel?** | Neuerungen, die Vorteile bringen und nachgeahmt werden | Auseinandersetzungen zwischen Gruppen mit ungleicher Macht |
+| **Was bremst?** | Gewohnheiten, fehlende Information, hohe Kosten des Umstiegs | Interessen und Macht derer, die vom Bestehenden profitieren |
+| **Typische Begriffe** | Innovation, Nische, Skalierung, Kipppunkt | Macht, Interessen, Hegemonie, Gerechtigkeit |
+| **Blinder Fleck** | Wer verliert, und wer verhindert? | Wie entsteht konkret Neues, und wie verbreitet es sich? |
+| **Frage an Rebmatt** | Wie verbreiten sich E-Bikes, Carsharing, Wärmepumpen? | Wer hat das Referendum gegen die Begegnungszone ergriffen, und warum mit Erfolg? |
+
+Beide Perspektiven erfassen etwas Richtiges. Das Problem beginnt, wenn man nur eine davon verwendet, ohne es zu merken. Wer nur auf Diffusion schaut, plant Pilotprojekte und Kommunikationskampagnen und wundert sich, dass das Neue in der Nische bleibt. Wer nur auf Konflikt schaut, sieht überall Blockaden und übersieht, was sich bereits verändert. Mit Macht und Konflikt befasst sich Kapitel 5 ausführlicher.
+
+### Die Multi-Level-Perspektive
+
+Die **Multi-Level-Perspektive** (MLP) ist das in der Nachhaltigkeitsforschung am weitesten verbreitete Modell dafür, wie gesellschaftliche Teilsysteme sich grundlegend verändern [@geelsSociotechnicalTransitionsSustainability2019]. Sie stammt aus der Transition-Forschung, die den Wandel einzelner gesellschaftlicher Teilsysteme wie Energie, Mobilität oder Ernährung untersucht, und wurde zunächst für technische Umbrüche verwendet, etwa den Übergang vom Segelschiff zum Dampfschiff oder heute die erneuerbaren Energien. Inzwischen wird sie auch für soziale Innovationen genutzt, von Carsharing über Repair-Cafés bis zu alternativen Ernährungsnetzwerken [@moserNachhaltigkeitsinitiativenUndIhr2025]. An den Präsenztagen arbeiten wir mit ihr. Hier lernen Sie die Grundbegriffe kennen.
+
+#### Warum Wandel so zäh ist: das Regime
+
+Die MLP beginnt mit einer Erklärung dafür, warum sich so wenig verändert. Gesellschaftliche Teilsysteme wie das Energie-, das Mobilitäts- oder das Ernährungssystem bestehen aus vielen Elementen: Technologien und Infrastrukturen, Märkten und Unternehmen, Gesetzen und Förderprogrammen, Wissen und Forschung, sozialen Praktiken und kulturellen Werten. Diese Elemente haben sich über lange Zeit aufeinander eingespielt. Die MLP nennt ein solches eingespieltes Gefüge ein **sozio-technisches Regime**.
+
+Weil die Elemente ineinandergreifen, ist das Regime sehr stabil. Veränderungen geschehen vor allem *inkrementell*, entlang der eingeschlagenen Pfade. Radikale Neuerungen haben es schwer, und viele Beteiligte haben auch kein Interesse daran [@moserNachhaltigkeitsinitiativenUndIhr2025, S. 30].
+
+Das Mobilitätsregime in Rebmatt ist ein gutes Beispiel. Die Kantonsstrasse, die Parkplatzvorschriften, das Einkaufszentrum am Ortsrand, die Pendeldistanzen, die Steuerabzüge für den Arbeitsweg, die Gewohnheit, für jeden Einkauf ins Auto zu steigen, und die Vorstellung "Auto heisst Freiheit": All das stützt sich gegenseitig. Wer nur an einem Element ansetzt, etwa mit einer Kampagne für das Velo, stösst auf den Widerstand aller anderen.
+
+#### Drei Ebenen
+
+Die MLP beschreibt grundlegenden Wandel als Zusammenspiel von drei Ebenen (siehe @fig-mlp) [@geelsSociotechnicalTransitionsSustainability2019; @moserNachhaltigkeitsinitiativenUndIhr2025, S. 28-31]:
+
+| Ebene | Was ist das? | Beispiele aus Rebmatt und darüber hinaus |
+|---|---|---|
+| **Nische** | Geschützte Räume, in denen Neues ausprobiert wird, abgeschirmt vom Druck der etablierten Märkte: Start-ups, Pilotprojekte, Forschungslabors, aber auch der Quartiertreff oder eine Gruppe engagierter Menschen | Repair-Café im alten Feuerwehrmagazin, Carsharing-Verein, Wohnbaugenossenschaft mit wenig Wohnfläche pro Person |
+| **Regime** | Das eingespielte Gefüge von Technik, Infrastruktur, Märkten, Regeln, Praktiken und Werten in einem Teilsystem. Es stabilisiert und reproduziert sich selbst | Mobilitätsregime mit Kantonsstrasse, Parkplatzpflicht und Autopendeln; Wärmeregime mit Öl- und Gasheizungen |
+| **Landschaft** | Langsame, grossräumige Entwicklungen und plötzliche Schocks, die niemand in einem Teilsystem direkt beeinflussen kann | Klimawandel, Wertewandel, Pandemie, Energiepreiskrise, Klimabewegung |
+
+Die Landschaft übt Druck auf das Regime aus. Langsame Entwicklungen wie der Klimawandel stellen bestehende Lösungen allmählich in Frage. Plötzliche Ereignisse wie eine Pandemie, eine Finanzkrise oder ein Atomunfall können das Regime ins Wanken bringen. Dann öffnen sich **Gelegenheitsfenster**, durch die Nischeninnovationen in das Regime vordringen und zum neuen Normalzustand werden können. Das gelingt allerdings nur, wenn in den Nischen bereits erprobte, verbreitungsfähige Lösungen vorhanden sind [@moserNachhaltigkeitsinitiativenUndIhr2025, S. 30f.].
+
+::: {.callout-caution}
+## Beispiel: Der deutsche Atomausstieg
+
+Nach der Reaktorkatastrophe von Fukushima im März 2011 beschloss Deutschland innerhalb weniger Monate, alle Atomkraftwerke bis 2022 abzuschalten. Von aussen sah das aus wie ein plötzlicher Kurswechsel. Tatsächlich lagen hinter dem Entscheid rund vierzig Jahre Vorarbeit: die Anti-Atom-Bewegung seit den 1970er-Jahren, die Gründung der Grünen, der Atomkonsens von 2000 und eine wachsende Branche erneuerbarer Energien. Japan, das von der Katastrophe direkt betroffen war, nahm seine Reaktoren zwar vorübergehend vom Netz, stieg aber nicht aus.
+
+Der Schock auf der Landschaftsebene öffnete das Fenster. Durch das Fenster kam nur, was bereits vorbereitet war.
+:::
+
+Ähnliches zeigt sich im Kleinen. Der Solarboom nach der Energiepreiskrise 2022 wäre kaum zu bewältigen gewesen, hätten Energiegenossenschaften nicht schon jahrelang Modelle vom Selbstbau bis zur Miete von Dachflächen ausprobiert [@moserZivilgesellschaftlicheNachhaltigkeitsinitiativenSchweiz2025, S. 12].
+
+#### Vier Phasen
+
+Die MLP beschreibt auch, wie sich eine Nischeninnovation über die Zeit verbreitet. Die Abbildung zeigt beides zusammen, die drei Ebenen und die zeitliche Abfolge. Die mittlere Ebene heisst dort *Subsysteme*. Gemeint sind die etablierten Regime, zum Beispiel das Energie- oder das Ernährungssystem.
+
+![Phasen der Verbreitung von Innovationen aus Nachhaltigkeitsinitiativen in der Multi-Level-Perspektive. Quelle: @moserNachhaltigkeitsinitiativenUndIhr2025 [S. 29], in Anlehnung an @geelsSociotechnicalTransitionsSustainability2019 [S. 191], CC BY 4.0.](images/mlp_phasen.jpg){#fig-mlp fig-alt="Grafik mit drei horizontalen Ebenen, Landschaft oben, Subsysteme in der Mitte und Nischen unten, und einer Zeitachse mit vier Phasen. In Phase 1 entstehen in der Nische viele kleine, unverbundene Initiativen, manche scheitern. In Phase 2 stimmen sie ihre Prozesse aufeinander ab. In Phase 3 bewegen sich gebündelte Initiativen nach oben und nutzen Gelegenheitsfenster, die durch Druck von der Landschaftsebene entstehen. In Phase 4 bilden sie ein neues Gefüge aus Märkten, Politik, Wissenschaft, Industrie, Technologie und Kultur auf der Ebene der Subsysteme."}
+
+@moserNachhaltigkeitsinitiativenUndIhr2025 [S. 31-33] unterscheiden in Anlehnung an @geelsSociotechnicalTransitionsSustainability2019 vier Phasen:
+
+1. **Experimentieren:** Einzelne Initiativen probieren neue Ideen aus, meist ohne voneinander zu wissen. Die Unsicherheit ist gross, viele scheitern, und Pionier:innen brennen aus. Bewilligungsverfahren, höhere Kosten und das Misstrauen von Kundschaft und Behörden machen es ihnen schwer.
+2. **Stabilisieren:** Erste Initiativen fassen Fuss, andere ahmen sie nach. Die Initiativen tauschen sich aus, bewährte Vorgehensweisen setzen sich durch, Netzwerke und Dachorganisationen entstehen. Aus vielen einzelnen Projekten wird eine *globale Nische*.
+3. **Diffundieren und Aufbrechen:** Die Innovation wird zu einer ernsthaften Konkurrenz für das Bestehende. Jetzt kommt starker Gegenwind aus dem Regime. Der Durchbruch gelingt oft nur, wenn sich zugleich auf der Landschaftsebene ein Gelegenheitsfenster öffnet.
+4. **Institutionalisieren und Verankern:** Die Innovation wird zur neuen Normalität. Sie ist in Standards, Gesetzen, Abläufen und Gewohnheiten verankert, etwa wenn Grossverteiler Gemüse unverpackt anbieten oder ein Standard gesetzlich vorgeschrieben wird.
+
+Solche Prozesse dauern Jahre bis Jahrzehnte, und die meisten guten Ideen schaffen es nicht bis in Phase 4. Versteht man Transformation aber als gesellschaftlichen Lernprozess und nicht als Erfolg einzelner Initiativen, ist auch ein Scheitern in frühen Phasen ein Beitrag: wenn andere daraus lernen.
+
+#### Was die MLP gut erklärt und was nicht
+
+Die MLP ist eine Heuristik, keine Theorie, die Abläufe vorhersagt. Ihre Stärke liegt darin, sichtbar zu machen, warum gute Ideen in der Nische stecken bleiben und warum es für einen Durchbruch das Zusammenspiel aller drei Ebenen braucht. An ihr wurde aber auch viel Kritik geübt, die @geelsSociotechnicalTransitionsSustainability2019 selbst aufgearbeitet hat:
+
+- **Zu viel Hoffnung auf die Nische:** Die frühe MLP setzte stark auf Innovation von unten. Dass das Regime auch gezielt abgebaut werden muss (*unmaking*, siehe 3.4), kam zu kurz.
+- **Zu wenig Akteur:innen und Macht:** Die Ebenen wirken fast wie Mechanik. Wer im Regime Widerstand leistet, mit welchen Ressourcen, und wie Konflikte ausgetragen werden, bleibt unterbelichtet. Hier ergänzen die konfliktorientierten Theorien.
+- **Zu wenig Alltag:** Die MLP schaut auf Technologien und Teilsysteme, kaum auf das, was Menschen tagtäglich tun, beim Kochen, Pendeln oder Heizen. Hier setzt die Theorie sozialer Praktiken an [@kellerConnectingMultilevelperspectiveSocial2022], die wir an den Präsenztagen vertiefen.
+
+Die MLP mit Akteur:innen, Macht und Praktiken zu verbinden, ist eine der Aufgaben, an denen wir an den Präsenztagen weiterarbeiten.

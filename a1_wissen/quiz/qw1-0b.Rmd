@@ -1,0 +1,28 @@
+Question
+========
+Eine Umfrage zum Umweltbewusstsein wird im März und im Mai unter gleichen Bedingungen durchgeführt und liefert fast identische Ergebnisse. Welches Gütekriterium ist damit vor allem belegt?
+
+Answerlist
+----------
+* Reliabilität
+* Validität
+* Objektivität
+* Relevanz
+
+Solution
+========
+Reliabilität (Zuverlässigkeit) heisst: Bei wiederholter Messung unter gleichen Bedingungen kommt dasselbe heraus. Ob die Umfrage das Richtige misst, ist eine Frage der Validität.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Validität fragt, ob die Umfrage tatsächlich Umweltbewusstsein misst.
+* Falsch: Objektivität fragt, ob das Ergebnis von der durchführenden Person abhängt.
+* Falsch
+
+Meta-information
+================
+exname: Reliabilitaet
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

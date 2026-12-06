@@ -1,0 +1,46 @@
+## 1.4 Worüber heute gestritten wird
+
+### Planetare Grenzen
+
+2009 schlugen Johan Rockström und rund 30 Forschende vor, für neun Prozesse des Erdsystems Belastungsgrenzen zu bestimmen, darunter Klimawandel, Biodiversität, Stickstoff- und Phosphorkreisläufe, Landnutzung und Süsswasser [@rockstromSafeOperatingSpace2009]. Innerhalb dieser Grenzen liegt ein "sicherer Handlungsraum für die Menschheit".
+
+Nach @richardsonEarthSixNine2023 sind sechs der neun Grenzen überschritten. Die Aktualisierung von 2025 zählt sieben, neu auch die Ozeanversauerung [@sakschewskiPlanetaryHealthCheck2025]. Eng verwandt ist die Debatte um **Kipppunkte**: Schwellen, jenseits derer Teile des Klimasystems, etwa die Eisschilde oder die Ozeanzirkulation, abrupt und kaum umkehrbar in einen anderen Zustand übergehen.
+
+Das Konzept ist wirkungsvoll, weil es Dringlichkeit in Zahlen fasst. Es hat aber auch Grenzen. Die Werte beruhen auf Modellen und Annahmen, über die in der Wissenschaft diskutiert wird. Und es sagt nichts darüber, wer wie viel des sicheren Handlungsraums nutzen darf.
+
+### Doughnut-Ökonomie
+
+Kate Raworth [-@raworthDonutOekonomieEndlichWirtschaftsmodell2018] hat die planetaren Grenzen um ein soziales Fundament ergänzt. Ihr Bild ist ein Doughnut (ein Ring): Der äussere Rand markiert die ökologische Decke, der innere Rand das soziale Fundament, also Grundbedürfnisse wie Nahrung, Wohnen, Gesundheit, Bildung und Mitsprache. Ziel ist ein "sicherer und gerechter Raum" zwischen beiden Rändern (@fig-doughnut). Nach heutigen Schätzungen gelingt es keinem Land, die Grundbedürfnisse seiner Bevölkerung zu sichern, ohne die ökologische Decke zu durchstossen. Kritiker wie der Ökonom Branko Milanovic bezweifeln, dass sich Gesellschaften vom Streben nach immer mehr Wohlstand lösen lassen.
+
+![Der Doughnut der sozialen und planetaren Grenzen. Quelle: Kate Raworth und Christian Guthier, [doughnuteconomics.org](https://doughnuteconomics.org), CC BY-SA 4.0.](images/doughnut.png){#fig-doughnut width="70%" fig-alt="Ringförmiger Doughnut. Innerer Ring: soziales Fundament mit zwölf Bereichen wie Wasser, Nahrung, Gesundheit, Bildung, Einkommen und Arbeit, Frieden und Gerechtigkeit, politische Mitsprache, soziale Gleichheit, Geschlechtergleichheit, Wohnen, Netzwerke und Energie. Äusserer Ring: ökologische Decke mit neun planetaren Grenzen wie Klimawandel, Ozeanversauerung, chemische Verschmutzung und Biodiversitätsverlust. Dazwischen der sichere und gerechte Raum für die Menschheit."}
+
+### Sind Grenzen naturgegeben?
+
+Der Ökonom Giorgos Kallis [-@kallisLimitsWhyMalthus2019] bringt einen Einwand vor, der beide Konzepte betrifft. Wer Nachhaltigkeit vor allem als Einhalten physischer Grenzen versteht, denkt in Knappheit. Er versucht, den Status quo möglichst effizient innerhalb der Grenzen zu organisieren, statt zu fragen, welche Produktions- und Konsummuster wir überhaupt brauchen. Grenzen sind für Kallis deshalb auch gesellschaftlich wählbar: Wir können entscheiden, was genug ist (3:40 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k1_grenzen.mp4" type="video/mp4">
+  <track kind="captions" src="media/k1_grenzen.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+Dieser Gedanke führt direkt zu Kapitel 2: Effizienz und Optimierung innerhalb des Bestehenden reichen möglicherweise nicht, wenn das Bestehende selbst Teil des Problems ist.
+
+### Multiple Krisen
+
+Die Nachhaltigkeitsdebatte findet heute in einem anderen Umfeld statt als 1987 oder 2015. Pandemie, Krieg in Europa, Energiepreiskrise, geopolitische Spannungen und eine Krise liberaler Demokratien überlagern sich. @brandSozialoekologischeTransformationKrisenzeiten2026 zeigen, wie Klimapolitik dabei immer wieder von Fragen der Energiesicherheit und der Sicherheitspolitik verdrängt wird. Zugleich nehmen die Folgen des Klimawandels zu. Oft ist dafür von einer **Polykrise** die Rede: Krisen, die sich gegenseitig verstärken und nicht einzeln gelöst werden können.
+
+Für die Praxis bedeutet das zweierlei. Erstens konkurriert Nachhaltigkeit mit anderen dringenden Anliegen um Aufmerksamkeit, Geld und politische Mehrheiten. Zweitens sind Nachhaltigkeitsfragen eng mit Fragen von Macht, Ungleichheit und Verteilung verknüpft. Diese Spur nehmen die Kapitel 4 und 5 auf. Kapitel 5 fragt dabei auch, wer zum Problem beigetragen hat, wer die Folgen trägt und wer am Tisch sitzt, wenn entschieden wird.
+
+::: {.callout-caution collapse="true"}
+## Aus der Forschung am CDE: Die Schweiz und ihre Spuren anderswo
+
+Ein grosser Teil der Umweltbelastung, die der Schweizer Konsum verursacht, fällt im Ausland an. Mehrere Projekte am CDE gehen dieser Verbindung nach:
+
+- Die [Land Matrix](https://www.cde.unibe.ch/forschung/projekte/land_matrix/index_ger.html) ist eine Initiative, die das CDE 2012 mitgegründet hat. Sie erfasst grossflächige Landgeschäfte in Ländern mit tiefem und mittlerem Einkommen und stellt die Daten frei zur Verfügung.
+- Das Projekt [Rohstoffhandel in der Schweiz](https://www.cde.unibe.ch/forschung/projekte/commodity_trading_in_switzerland_and_related_research_needs/index_ger.html) hat zusammengetragen, was über die Wirkungen des Schweizer Rohstoffhandels in der Schweiz und in den Förderländern bekannt ist und wo Wissen fehlt.
+- [PATHS](https://www.cde.unibe.ch/forschung/projekte/pathways_to_sustainable_cocoa_and_coffee_paths/index_ger.html) (2026-2030) untersucht, wie Sorgfaltspflichten, Nachhaltigkeitsstrategien von Unternehmen, Solidarökonomie und Multi-Stakeholder-Plattformen die Landnutzung und das Wohlergehen entlang der Kakao- und Kaffeeketten prägen, in der Schweiz, in Peru, Nigeria und Kamerun.
+
+Die Projekte zeigen, was die intragenerationelle Gerechtigkeit aus Abschnitt 1.1 konkret bedeutet: Nachhaltigkeit in Rebmatt lässt sich nicht allein an der Gemeindegrenze messen.
+:::

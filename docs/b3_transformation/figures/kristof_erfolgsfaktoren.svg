@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="590.4pt" viewBox="0 0 648 590.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T08:30:50.704531</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 590.4 
+L 648 590.4 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 324 562.829434 
+C 387.14736 562.829434 447.716869 537.740722 492.368795 493.088795 
+C 537.020722 448.436869 562.109434 387.86736 562.109434 324.72 
+C 562.109434 261.57264 537.020722 201.003131 492.368795 156.351205 
+C 447.716869 111.699278 387.14736 86.610566 324 86.610566 
+C 260.85264 86.610566 200.283131 111.699278 155.631205 156.351205 
+C 110.979278 201.003131 85.890566 261.57264 85.890566 324.72 
+C 85.890566 387.86736 110.979278 448.436869 155.631205 493.088795 
+C 200.283131 537.740722 260.85264 562.829434 324 562.829434 
+z
+" clip-path="url(#pe0d17de4d4)" style="fill: #eef3f3"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 100.250322 406.158223 
+C 116.960727 452.069683 147.403945 491.744058 187.426039 519.76783 
+C 227.448134 547.791602 275.142044 562.829434 324 562.829434 
+C 372.857956 562.829434 420.551866 547.791602 460.573961 519.76783 
+C 500.596055 491.744058 531.039273 452.069683 547.749678 406.158223 
+L 526.55234 398.443023 
+C 511.425026 440.004976 483.865902 475.920726 447.635375 501.289614 
+C 411.404847 526.658503 368.229307 540.271698 324 540.271698 
+C 279.770693 540.271698 236.595153 526.658503 200.364625 501.289614 
+C 164.134098 475.920726 136.574974 440.004976 121.44766 398.443023 
+z
+" clip-path="url(#pe0d17de4d4)" style="fill: #7badad; opacity: 0.35"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 324 276.716353 
+Q 324 250.779922 324 224.84349 
+" clip-path="url(#pe0d17de4d4)" style="fill: none; stroke: #6b685f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 371.998522 324.72 
+Q 414.232134 324.72 456.465746 324.72 
+" clip-path="url(#pe0d17de4d4)" style="fill: none; stroke: #6b685f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 324 372.723647 
+Q 324 398.660078 324 424.59651 
+" clip-path="url(#pe0d17de4d4)" style="fill: none; stroke: #6b685f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 276.001478 324.72 
+Q 233.767866 324.72 191.534254 324.72 
+" clip-path="url(#pe0d17de4d4)" style="fill: none; stroke: #6b685f; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9.5px; font-family: 'Roboto'; text-anchor: middle; fill: #003a70" x="324" y="554.375856" transform="rotate(-0 324 554.375856)">Politische Rahmenbedingungen, Veränderungskultur, Lernprozesse</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 324 389.886792 
+C 341.282435 389.886792 357.859354 383.020408 370.079881 370.799881 
+C 382.300408 358.579354 389.166792 342.002435 389.166792 324.72 
+C 389.166792 307.437565 382.300408 290.860646 370.079881 278.640119 
+C 357.859354 266.419592 341.282435 259.553208 324 259.553208 
+C 306.717565 259.553208 290.140646 266.419592 277.920119 278.640119 
+C 265.699592 290.860646 258.833208 307.437565 258.833208 324.72 
+C 258.833208 342.002435 265.699592 358.579354 277.920119 370.799881 
+C 290.140646 383.020408 306.717565 389.886792 324 389.886792 
+z
+" clip-path="url(#pe0d17de4d4)" style="fill: #ffffff; stroke: #1a2533; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 324 229.476226 
+C 337.95889 229.476226 351.347939 223.930301 361.218365 214.059875 
+C 371.088791 204.189449 376.634717 190.8004 376.634717 176.841509 
+C 376.634717 162.882619 371.088791 149.49357 361.218365 139.623144 
+C 351.347939 129.752718 337.95889 124.206792 324 124.206792 
+C 310.04111 124.206792 296.652061 129.752718 286.781635 139.623144 
+C 276.911209 149.49357 271.365283 162.882619 271.365283 176.841509 
+C 271.365283 190.8004 276.911209 204.189449 286.781635 214.059875 
+C 296.652061 223.930301 310.04111 229.476226 324 229.476226 
+z
+" clip-path="url(#pe0d17de4d4)" style="fill: #869e2f"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 504.461887 377.354717 
+C 518.420777 377.354717 531.809826 371.808791 541.680252 361.938365 
+C 551.550678 352.067939 557.096604 338.67889 557.096604 324.72 
+C 557.096604 310.76111 551.550678 297.372061 541.680252 287.501635 
+C 531.809826 277.631209 518.420777 272.085283 504.461887 272.085283 
+C 490.502997 272.085283 477.113947 277.631209 467.243521 287.501635 
+C 457.373096 297.372061 451.82717 310.76111 451.82717 324.72 
+C 451.82717 338.67889 457.373096 352.067939 467.243521 361.938365 
+C 477.113947 371.808791 490.502997 377.354717 504.461887 377.354717 
+z
+" clip-path="url(#pe0d17de4d4)" style="fill: #e54d23"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 324 525.233208 
+C 337.95889 525.233208 351.347939 519.687282 361.218365 509.816856 
+C 371.088791 499.94643 376.634717 486.557381 376.634717 472.598491 
+C 376.634717 458.6396 371.088791 445.250551 361.218365 435.380125 
+C 351.347939 425.509699 337.95889 419.963774 324 419.963774 
+C 310.04111 419.963774 296.652061 425.509699 286.781635 435.380125 
+C 276.911209 445.250551 271.365283 458.6396 271.365283 472.598491 
+C 271.365283 486.557381 276.911209 499.94643 286.781635 509.816856 
+C 296.652061 519.687282 310.04111 525.233208 324 525.233208 
+z
+" clip-path="url(#pe0d17de4d4)" style="fill: #003a70"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 143.538113 377.354717 
+C 157.497003 377.354717 170.886053 371.808791 180.756479 361.938365 
+C 190.626904 352.067939 196.17283 338.67889 196.17283 324.72 
+C 196.17283 310.76111 190.626904 297.372061 180.756479 287.501635 
+C 170.886053 277.631209 157.497003 272.085283 143.538113 272.085283 
+C 129.579223 272.085283 116.190174 277.631209 106.319748 287.501635 
+C 96.449322 297.372061 90.903396 310.76111 90.903396 324.72 
+C 90.903396 338.67889 96.449322 352.067939 106.319748 361.938365 
+C 116.190174 371.808791 129.579223 377.354717 143.538113 377.354717 
+z
+" clip-path="url(#pe0d17de4d4)" style="fill: #7badad"/>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #1a2533" transform="translate(290.037187 309.300425)">Widerstände</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Roboto'; fill: #1a2533" transform="translate(305.599687 321.637925)">nutzen</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'Roboto'; fill: #6b685f" transform="translate(284.351484 352.751669)">um Idee und Prozess</text>
+    <text style="font-size: 8.5px; font-family: 'Roboto'; fill: #6b685f" transform="translate(287.778711 361.490731)">weiterzuentwickeln</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Roboto'; fill: #ffffff" transform="translate(283.755469 174.343658)">Tragfähige Ideen</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Roboto'; fill: #ffffff" transform="translate(298.48582 185.18983)">entwickeln</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(386.660377 164.536099)">anschlussfähige Veränderungsidee,</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(386.660377 173.956224)">passgenaue Umsetzung</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Roboto'; fill: #ffffff" transform="translate(485.823566 322.193437)">Akteure</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Roboto'; fill: #ffffff" transform="translate(481.269191 332.98875)">einbinden</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(451.091262 393.980377)">Change Agents, Zielgruppe,</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(446.802637 403.400502)">weitere Akteure; Rollen klären</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Roboto'; fill: #ffffff" transform="translate(304.822734 464.589287)">Prozess</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Roboto'; fill: #ffffff" transform="translate(293.120156 475.503709)">professionell</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Roboto'; fill: #ffffff" transform="translate(301.933594 486.299022)">gestalten</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(386.660377 475.307508)">Orientierung, Interaktion im</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(386.660377 484.727633)">Netzwerk, Rahmen anpassen</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Roboto'; fill: #ffffff" transform="translate(134.353074 322.168008)">Zeit</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Roboto'; fill: #ffffff" transform="translate(105.642137 332.96332)">berücksichtigen</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(80.323176 394.071127)">Pfadabhängigkeiten, Zeitfenster,</text>
+    <text style="font-size: 8.8px; font-family: 'Roboto'; fill: #222322" transform="translate(98.757801 403.491252)">Timing, Zeitressourcen</text>
+   </g>
+   <g id="text_12">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Roboto'; fill: #6b685f" transform="translate(225.672295 251.272289) rotate(-45)">komplex</text>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Roboto'; fill: #6b685f" transform="translate(394.010758 222.867174) rotate(-315)">dynamisch</text>
+   </g>
+   <g id="text_14">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Roboto'; fill: #6b685f" transform="translate(217.803881 397.558411) rotate(-315)">systemisch</text>
+   </g>
+   <g id="text_15">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Roboto'; fill: #6b685f" transform="translate(400.060719 427.781978) rotate(-45)">interaktiv</text>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'Roboto'; text-anchor: start; fill: #003a70" x="12.96" y="18.069" transform="rotate(-0 12.96 18.069)">Was Veränderungsprozesse erfolgreich macht</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 11px; font-family: 'Roboto'; text-anchor: start; fill: #6b685f" x="12.96" y="39.524863" transform="rotate(-0 12.96 39.524863)">Vereinfachte Darstellung nach Kristof (2010, 2022)</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 7px; font-family: 'Roboto'; text-anchor: start; fill: #6b685f" x="12.96" y="581.708481" transform="rotate(-0 12.96 581.708481)">Abbildung erstellt mit Unterstützung von Claude Code (Anthropic) — Transparenzhinweis gem. Art. 50 EU AI Act.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe0d17de4d4">
+   <rect x="23.230189" y="59.04" width="601.539623" height="531.36"/>
+  </clipPath>
+ </defs>
+</svg>

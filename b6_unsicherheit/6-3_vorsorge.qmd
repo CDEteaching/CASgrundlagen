@@ -1,0 +1,35 @@
+## 6.3 Vorsorge: handeln, bevor man sicher ist
+
+### Mehr Wissen führt nicht automatisch zum Handeln
+
+Eine verbreitete Vorstellung lautet: Zuerst klärt die Wissenschaft, was Sache ist, dann handelt die Politik. Wenn nicht gehandelt wird, fehlt es eben noch an Wissen. Diese Vorstellung ist bequem und meistens falsch. Beim Klimawandel ist das Grundlagenwissen seit über 30 Jahren vorhanden. Gehandelt wurde trotzdem nur zögerlich.
+
+Mit wissenschaftlichen Erkenntnissen kann eine Gesellschaft grob drei Dinge tun: sie ignorieren, sich an die Folgen anpassen oder Schäden verhindern. Welcher Weg gewählt wird, entscheidet nicht die Wissenschaft, sondern die gesellschaftliche Aushandlung, mit allen Interessen und Machtverhältnissen, die Kapitel 5 beschrieben hat. Die Forderung nach "mehr Wissen" kann deshalb auch eine Strategie sein, Entscheidungen hinauszuschieben. In der Schweiz kommt oft ein zweites Argument dazu: "Wir sind ohnehin zu klein, zuerst müssen die anderen handeln."
+
+### Das Vorsorgeprinzip
+
+Für Situationen, in denen schwere Schäden drohen, das Wissen aber unvollständig ist, gibt es eine bewährte Antwort: das **Vorsorgeprinzip**. Seine bekannteste Formulierung steht in der Rio-Erklärung der UNO von 1992 (Grundsatz 15). Sinngemäss heisst es dort: Drohen schwerwiegende oder nicht umkehrbare Schäden, darf fehlende wissenschaftliche Gewissheit kein Grund sein, wirksame Massnahmen aufzuschieben.
+
+In der Schweiz ist das Prinzip im Umweltschutzgesetz verankert:
+
+> "Im Sinne der Vorsorge sind Einwirkungen, die schädlich oder lästig werden könnten, frühzeitig zu begrenzen." (Umweltschutzgesetz, Art. 1 Abs. 2)
+
+Die Idee ist älter. Hans Jonas, dem Sie in Kapitel 1 begegnet sind, forderte, bei Unsicherheit der schlechteren Prognose mehr Gewicht zu geben als der besseren [@jonasPrinzipVerantwortungVersuch1987].
+
+Was ohne Vorsorge geschehen kann, zeigt die Geschichte des Asbests. Erste Warnungen vor den Gesundheitsfolgen gab es um 1900. Verboten wurde Asbest in der Schweiz erst 1990, nach Jahrzehnten, in denen Hersteller und Behörden auf fehlende Beweise verwiesen. Viele Menschen erkranken noch heute an den Folgen.
+
+### Warten ist auch eine Entscheidung
+
+Das Vorsorgeprinzip verschiebt die Beweislast. Nicht wer warnt, muss den Schaden beweisen, sondern wer abwartet, muss begründen, warum das Risiko tragbar ist. Damit macht es etwas sichtbar, das sonst leicht übersehen wird: **Nicht handeln hat ebenfalls Folgen.** Sie sind nur weniger sichtbar, weil niemand dafür einen Entscheid gefällt hat.
+
+Das Prinzip hat aber Grenzen, und es wird auch kritisiert:
+
+- **Es sagt nicht, was zu tun ist.** Es sagt nur, dass Nichtwissen kein Grund zum Warten ist. Welche Massnahme angemessen ist, muss trotzdem ausgehandelt werden.
+- **Es kann in beide Richtungen gewendet werden.** Auch neue Technologien oder Massnahmen haben ungewisse Folgen. Wer Vorsorge streng auslegt, kann damit auch Innovation blockieren.
+- **Es braucht Verhältnismässigkeit.** Wie gross ist der mögliche Schaden, wie umkehrbar, und was kostet die Vorsorge?
+
+::: {.callout-caution}
+## Rebmatt: Vorsorge für wen?
+
+Im Streit um die Begegnungszone berufen sich beide Seiten, ohne das Wort zu benutzen, auf Vorsorge. Der Gewerbeverein will die Läden vor einem möglichen Umsatzeinbruch schützen, der für einzelne Betriebe existenzbedrohend wäre. Der Jugendklimarat will Emissionen senken, bevor die Folgen des Klimawandels noch teurer werden. Beide Sorgen sind berechtigt. Das Vorsorgeprinzip entscheidet diesen Konflikt nicht. Es zeigt aber, dass "Warten, bis wir es wissen" keine neutrale Position ist, sondern eine, die das eine Risiko höher gewichtet als das andere.
+:::

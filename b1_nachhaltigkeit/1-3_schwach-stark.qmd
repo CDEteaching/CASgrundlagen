@@ -1,0 +1,54 @@
+## 1.3 Schwache und starke Nachhaltigkeit
+
+### Drei Dimensionen, verschiedene Bilder
+
+Fast alle Nachhaltigkeitsverständnisse unterscheiden eine ökologische, eine soziale und eine wirtschaftliche Dimension. Umstritten ist, wie diese zueinander stehen. Die gängigen Modelle zeigen das schon im Bild:
+
+- **Drei-Säulen-Modell:** Wirtschaft, Gesellschaft und Umwelt tragen gleichberechtigt ein gemeinsames Dach. Das Bild ist eingängig, hat aber eine Schwäche: Ein Dach steht auch auf zwei Säulen, wenn diese stark genug sind. Das Modell legt nahe, Schwächen in einer Dimension liessen sich durch Stärken in einer anderen ausgleichen.
+- **Schnittmengenmodell** (@fig-schnittmenge): Drei sich überlappende Kreise. Nachhaltig ist, was in der Mitte liegt. Die Dimensionen erscheinen verbunden, aber immer noch als getrennte Bereiche.
+- **Vorrangmodell oder verschachteltes Modell** (@fig-verschachtelt): Die Wirtschaft ist Teil der Gesellschaft, und die Gesellschaft ist Teil der Natur. Die Wirtschaft hat eine dienende Funktion und bewegt sich innerhalb ökologischer Grenzen.
+- **Vierdimensionales Modell** (@fig-vier-dimensionen): Weil unklar ist, was alles unter "sozial" fällt, teilen manche Modelle die soziale Dimension auf, etwa in Kultur [@hawkesFourthPillarSustainability2001] und Politik. So wird sichtbar, was im Sammelbegriff "Gesellschaft" leicht untergeht.
+
+::: {layout-ncol=3}
+![Nachhaltigkeit als Schnittmenge. Quelle: Eigene Darstellung CDE.](images/sustainability-intersection.png){#fig-schnittmenge fig-alt="Drei sich überlappende Kreise Ökologie, Gesellschaft und Wirtschaft. Nachhaltigkeit liegt in der gemeinsamen Mitte."}
+
+![Das verschachtelte Modell. Quelle: Eigene Darstellung CDE nach @giddingsEnvironmentEconomySociety2002 [S. 192].](images/sustainability-nested.png){#fig-verschachtelt fig-alt="Drei ineinanderliegende Kreise: Wirtschaft innen, darum Gesellschaft, aussen Ökologie. Pfeile zeigen Wechselwirkungen zwischen den Ebenen."}
+
+![Vierdimensionales Modell. Quelle: Eigene Darstellung CDE, adaptiert nach @hawkesFourthPillarSustainability2001.](images/sustainability-4-dimensions.png){#fig-vier-dimensionen fig-alt="Vier Kreise Ökologie, Wirtschaft, Kultur und Politik, die alle mit Doppelpfeilen verbunden sind."}
+:::
+
+Hinter diesen Bildern steht eine grundlegende Frage: Lässt sich Natur durch etwas anderes ersetzen?
+
+### Die Frage der Ersetzbarkeit
+
+Die Debatte um schwache und starke Nachhaltigkeit unterscheidet drei Arten von Kapital:
+
+- **Naturkapital:** Böden, Wasser, Luft, Biodiversität, Klima und die Leistungen von Ökosystemen
+- **Sachkapital:** Gebäude, Maschinen, Infrastrukturen
+- **Humankapital:** Wissen, Fähigkeiten, Gesundheit
+
+**Schwache Nachhaltigkeit** geht davon aus, dass sich diese Kapitalarten weitgehend gegenseitig ersetzen lassen. Entscheidend ist, dass der Gesamtbestand und damit die Wohlfahrt nicht sinkt. Wird ein Feuchtgebiet überbaut, ist das vertretbar, wenn dafür ausreichend Werte in Form von Infrastruktur oder Wissen entstehen.
+
+**Starke Nachhaltigkeit** hält das Naturkapital für nur begrenzt ersetzbar. Es soll über die Zeit erhalten bleiben. Ausgestorbene Arten, ein stabiles Klima oder fruchtbare Böden lassen sich nicht mit Geld oder Technik zurückkaufen.
+
+@doeringWieStarkIst2004 fasst den Unterschied in zwei Regeln: Starke Nachhaltigkeit folgt der *constant natural capital rule*, schwache Nachhaltigkeit der *non-declining utility rule*.
+
+In der Praxis handelt es sich weniger um zwei Lager als um ein **Kontinuum**. Kaum jemand vertritt eine sehr schwache Position (alles ist ersetzbar) oder eine sehr starke (nichts darf genutzt werden). Die eigentliche Frage lautet: Was darf ersetzt werden, was nicht, und wer entscheidet das?
+
+::: {.callout-caution collapse="true"}
+## Beispiel: Kompensation im Alltag
+
+Viele Instrumente der Nachhaltigkeitspraxis beruhen stillschweigend auf schwacher Nachhaltigkeit:
+
+- CO₂-Kompensation: Emissionen hier werden durch Projekte anderswo "ausgeglichen".
+- Ökologische Ausgleichsflächen: Eine überbaute Wiese wird durch eine aufgewertete Fläche an anderer Stelle ersetzt.
+- Nachhaltigkeitsratings: Schwache Umweltwerte eines Unternehmens werden durch gute Sozial- oder Governance-Werte ausgeglichen.
+
+Das ist nicht in jedem Fall falsch. Aber es lohnt sich zu fragen, ob das Ersetzte wirklich gleichwertig ist und ob es dauerhaft erhalten bleibt.
+:::
+
+::: {.callout-tip collapse="true"}
+## Kurz innehalten
+
+Wo in Ihrer Organisation wird ein Verlust in einer Dimension mit einem Gewinn in einer anderen verrechnet? Würden Sie diese Verrechnung eher schwacher oder starker Nachhaltigkeit zuordnen?
+:::

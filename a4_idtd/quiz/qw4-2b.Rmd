@@ -1,0 +1,28 @@
+Question
+========
+Drei Fachleute schreiben je ein eigenes Kapitel über den Pilotsommer, jede aus Sicht ihres Fachs. Die Kapitel werden in einem Bericht zusammengeheftet. Wie nennt man das?
+
+Answerlist
+----------
+* Multidisziplinär
+* Interdisziplinär
+* Transdisziplinär
+* Crossdisziplinär
+
+Solution
+========
+Der Teller mit verschiedenen Speisen: Die Perspektiven stehen nebeneinander, eine gemeinsame Synthese entsteht nicht.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Dafür bräuchte es ein gemeinsames Problemverständnis und einen gemeinsamen Ansatz.
+* Falsch
+* Falsch
+
+Meta-information
+================
+exname: Multidisziplinaer
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

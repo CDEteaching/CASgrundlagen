@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussagen zu den konkurrierenden Leitbildern treffen zu?
+
+Answerlist
+----------
+* Grünes Wachstum setzt vor allem auf Effizienz, Konsistenz und Innovation
+* Postwachstum strebt an, Wohlstand von Wachstumsabhängigkeiten zu lösen
+* Alle vier Leitbilder teilen dieselbe Problemdiagnose und unterscheiden sich nur in den Massnahmen
+* Suffizienzpolitik zielt auf Rahmenbedingungen, nicht nur auf individuelles Verhalten
+
+Solution
+========
+Die Leitbilder unterscheiden sich in Problemdiagnose, Zielbild und Strategie. Transformation vollzieht sich deshalb in einem umkämpften Feld konkurrierender Deutungen.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Sie unterscheiden sich gerade in der Problemdiagnose.
+* Richtig
+
+Meta-information
+================
+exname: Leitbilder
+extype: mchoice
+exsolution: 1101
+exshuffle: TRUE

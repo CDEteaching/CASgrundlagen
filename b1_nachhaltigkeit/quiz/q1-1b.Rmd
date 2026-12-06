@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussagen zu Hans Jonas' *Prinzip Verantwortung* treffen zu?
+
+Answerlist
+----------
+* Weil menschliches Handeln heute weit in die Zukunft wirkt, braucht es eine Ethik, die diese Fernwirkungen einbezieht
+* Bei Unsicherheit soll der schlechteren Prognose mehr Gewicht gegeben werden als der besseren
+* Jonas' Haltung prägt bis heute das Vorsorgeprinzip
+* Jonas fordert, technische Entwicklungen erst zu regulieren, wenn ihre Schäden bewiesen sind
+
+Solution
+========
+Jonas formulierte einen neuen Imperativ: "Handle so, dass die Wirkungen deiner Handlung verträglich sind mit der Permanenz echten menschlichen Lebens auf Erden." Auf seine Entscheidungsregel unter Unsicherheit kommt Kapitel 6 beim Vorsorgeprinzip zurück.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Richtig
+* Falsch: Das ist gerade die Haltung, die Jonas kritisiert. Er plädiert dafür, schon bei begründeter Sorge zu handeln.
+
+Meta-information
+================
+exname: Prinzip Verantwortung
+extype: mchoice
+exsolution: 1110
+exshuffle: TRUE

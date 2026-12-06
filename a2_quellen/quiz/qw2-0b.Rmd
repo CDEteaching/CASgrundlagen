@@ -1,0 +1,28 @@
+Question
+========
+Ein KI-Chatbot nennt Ihnen eine Studie mit Autor:innen, Jahr und Titel. Was tun Sie?
+
+Answerlist
+----------
+* Ich suche die Studie im Original, prüfe die Aussage und zitiere die Studie selbst
+* Ich zitiere den Chatbot als Quelle
+* Ich übernehme die Angabe, weil sie vollständig aussieht
+* Ich verzichte ganz auf die Aussage
+
+Solution
+========
+Sprachmodelle erzeugen plausible Texte, keine geprüften Fakten. Prüfen Sie jede Angabe im Original, zum Beispiel über swisscovery, Google Scholar oder die DOI, und zitieren Sie die Originalquelle.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Ein Chatbot ist keine Quelle im eigentlichen Sinn.
+* Falsch: Sprachmodelle erfinden auch vollständig aussehende Literaturangaben.
+* Falsch: Wenn sich die Studie findet und die Aussage stimmt, dürfen Sie sie verwenden.
+
+Meta-information
+================
+exname: KI als Quelle
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

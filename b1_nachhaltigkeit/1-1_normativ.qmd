@@ -1,0 +1,35 @@
+## 1.1 Nachhaltigkeit ist ein normatives Konzept
+
+Aussagen über die Welt lassen sich grob in zwei Gruppen teilen. **Empirische Aussagen** beschreiben, was ist, und lassen sich prüfen: "Die Emissionen von Rebmatt sind seit 2019 um 6 % gesunken." **Normative Aussagen** sagen, was sein soll, was gut oder schlecht, richtig oder falsch ist: "Rebmatt sollte bis 2040 netto null erreichen."
+
+Nachhaltige Entwicklung enthält beides. Sie stützt sich auf empirisch-analytisches Wissen über Ökosysteme, Wirtschaft und Gesellschaft. Aber schon das Wort "Entwicklung" meint eine Veränderung zum Besseren, und was besser ist, entscheiden Werte und Normen. Nachhaltige Entwicklung ist deshalb ein **normatives Konzept**.
+
+Das zeigt sich an Fragen, die rein technisch klingen. Wie viele Wölfe sind in einer Region nachhaltig? Die Zahl lässt sich nicht einfach ausrechnen. Sie hängt davon ab, welche Nutztierverluste man für zumutbar hält, wie man das Sicherheitsgefühl der Bevölkerung gewichtet und welchen Wert man einer Art an sich zuschreibt. Die Wissenschaft kann Folgen abschätzen. Die Abwägung bleibt eine gesellschaftliche Entscheidung.
+
+@hirschhadornEthischeProblemeNachhaltiger2007 nennen vier Merkmale, die "nachhaltig" als Leitbild kennzeichnen. Nachhaltige Entwicklung soll
+
+- der Befriedigung von Bedürfnissen dienen,
+- dies auf gerechte Weise tun,
+- heute lebende und zukünftige Menschen berücksichtigen,
+- die Vielfalt von Werten und die Grenzen der Nutzbarkeit der Natur beachten.
+
+Jedes dieser Merkmale wirft Wertfragen auf: Welche Bedürfnisse? Was ist gerecht? Wie viel zählt die Zukunft gegenüber der Gegenwart?
+
+### Wie Ethik Orientierung gibt
+
+Die Ethik fragt: Was soll ich tun, was sollen wir tun? Sie liefert keine fertigen Antworten, aber Kriterien, mit denen sich Entscheidungen begründen und kritisieren lassen. Besonders hilfreich ist sie in **Dilemmata**, also in Situationen ohne eindeutig beste Lösung.
+
+Zwei Begründungslogiken prägen viele Nachhaltigkeitsdebatten:
+
+- **Teleologische Ethik** beurteilt Handlungen nach ihren Folgen. Der Utilitarismus etwa fragt, welche Handlung insgesamt den grössten Nutzen stiftet.
+- **Deontologische Ethik** beurteilt Handlungen danach, ob sie Pflichten und Regeln entsprechen, unabhängig von den Folgen. Das bekannteste Beispiel ist Kants Pflichtethik.
+
+Ein Beispiel aus der Schweiz: Darf die **Restwassermenge** unterhalb von Wasserkraftwerken gesenkt werden, um im Winter mehr Strom zu produzieren? Eine teleologische Argumentation wägt den Nutzen des zusätzlichen Stroms gegen den Schaden für die Gewässerökologie ab. Eine deontologische Argumentation fragt zuerst, ob wir Pflichten gegenüber Ökosystemen oder zukünftigen Generationen haben, die eine solche Abwägung gar nicht zulassen. Weiss man, dass die Schäden irreversibel sind, verändert sich die Beurteilung.
+
+Hans Jonas hat mit dem **Prinzip Verantwortung** [-@jonasPrinzipVerantwortungVersuch1987] eine Ethik für die technische Zivilisation entworfen. Weil menschliches Handeln heute Folgen hat, die weit in die Zukunft reichen, fordert er einen neuen Imperativ: *"Handle so, dass die Wirkungen deiner Handlung verträglich sind mit der Permanenz echten menschlichen Lebens auf Erden."* Bei Unsicherheit empfiehlt er, der schlechteren Prognose mehr Gewicht zu geben als der besseren. Diese Haltung prägt bis heute das Vorsorgeprinzip.
+
+::: {.callout-tip collapse="true"}
+## Kurz innehalten
+
+Denken Sie an eine aktuelle Debatte in Ihrem Arbeitsfeld. Welche Argumente beziehen sich auf Folgen, welche auf Pflichten oder Rechte? Wessen Interessen kommen darin vor, und wessen nicht?
+:::

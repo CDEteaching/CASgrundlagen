@@ -1,0 +1,57 @@
+## 5.2 Drei Gesichter der Macht
+
+### Der Machtwürfel
+
+Macht ist schwer zu fassen, weil sie in vielen Formen auftritt. Ein in der Praxis bewährtes Werkzeug ist der **Machtwürfel** (*Powercube*) von @gaventaFindingSpacesChange2006. Er betrachtet Macht entlang von drei Dimensionen: in welcher *Form* sie auftritt, in welchen *Räumen* sie ausgeübt wird und auf welcher *Ebene*.
+
+### Formen: sichtbar, verdeckt, unsichtbar
+
+- **Sichtbare Macht** zeigt sich in offiziellen Entscheidungen: Wer gewinnt eine Abstimmung, wer setzt sich im Parlament durch, wer erlässt eine Verordnung? Sie ist am leichtesten zu erkennen und zu kritisieren.
+- **Verdeckte Macht** bestimmt, was überhaupt zur Entscheidung kommt. Wer setzt die Traktanden? Wer wird angehört, bevor eine Vorlage geschrieben wird? Welche Themen werden gar nie aufgegriffen, weil sie als aussichtslos gelten?
+- **Unsichtbare Macht** wirkt über Normen, Werte und Selbstverständlichkeiten. Sie bestimmt, was Menschen für normal, möglich oder wünschbar halten, oft ohne dass sie es merken. Wer davon überzeugt ist, dass "es halt so ist", stellt keine Forderungen.
+
+Die drei Formen entsprechen den drei Fragen aus dem Gedankenexperiment zu Beginn des Kapitels: Wer war im Raum? Wer hat die Traktanden bestimmt? Was wurde gar nie diskutiert?
+
+### Räume: geschlossen, eingeladen, erkämpft
+
+Entscheidungen fallen in unterschiedlichen Räumen:
+
+- **Geschlossene Räume:** Entscheidungen fallen hinter verschlossenen Türen, unter Expert:innen, in Verwaltungen, Verwaltungsräten oder Anlagekomitees.
+- **Eingeladene Räume:** Behörden laden Betroffene zur Mitwirkung ein, etwa in Vernehmlassungen, Mitwirkungsverfahren oder Workshops. Wer einlädt, bestimmt aber meist auch Thema, Rahmen und Spielregeln.
+- **Erkämpfte Räume:** Gruppen schaffen sich eigene Räume, etwa durch Bewegungen, Vereine, Demonstrationen oder Initiativen.
+
+### Ebenen: lokal, national, global
+
+Schliesslich wird Macht auf verschiedenen Ebenen ausgeübt. Ein lokaler Konflikt kann von Entscheidungen auf kantonaler, nationaler oder globaler Ebene abhängen, wie schon in Kapitel 3 deutlich wurde.
+
+### Der Machtwürfel in Rebmatt
+
+| | Rebmatt |
+|---|---|
+| **Sichtbare Macht** | Referendum des Gewerbevereins, Abstimmungsresultat, Entscheid des Kantons über die Hauptstrasse |
+| **Verdeckte Macht** | Der Gewerbeverein wurde früh zu Gesprächen beigezogen, der Jugendklimarat erst nach dem Gemeinderatsbeschluss. Der Abbau von Parkplätzen kam als Option in der Vorlage gar nicht vor. |
+| **Unsichtbare Macht** | "Ohne Parkplätze stirbt das Gewerbe." "Auto heisst Freiheit." "Die Strasse gehört den Autos." |
+| **Geschlossene Räume** | Kantonales Tiefbauamt, Anlagekomitee der Pensionskasse |
+| **Eingeladene Räume** | Informationsabend der Gemeinde, Mitwirkungsverfahren zur Ortsplanung |
+| **Erkämpfte Räume** | Jugendklimarat, Petition für einen Pilotsommer |
+
+Wer nur auf sichtbare Macht schaut, sieht in Rebmatt einen demokratischen Entscheid, den man akzeptieren muss. Wer auch verdeckte und unsichtbare Macht betrachtet, sieht, wie der Entscheid zustande kam und warum er absehbar war.
+
+### Wer repräsentiert den Staat?
+
+Oft liegt die Hoffnung auf dem Staat: Er soll Regeln setzen und durchsetzen, was freiwillig nicht geschieht. Doch auch der Staat ist kein neutrales Gegenüber. Wer ihn repräsentiert und wer über ihn entscheidet, ist selbst eine Machtfrage (1:50 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k5_staat.mp4" type="video/mp4">
+  <track kind="captions" src="media/k5_staat.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+<!-- Später ergänzen: H5P Drag and Drop "Machtwürfel Rebmatt", Kurzname ch5-machtwuerfel, Drehbuch: h5p/drehbuecher/ch5-machtwuerfel.md -->
+
+::: {.callout-warning collapse="true"}
+## Grenzen des Machtwürfels
+
+Der Machtwürfel ist ein Suchraster, keine Theorie darüber, wie Macht entsteht. Die Zuordnungen sind selten eindeutig: Ein Mitwirkungsverfahren kann ein echter eingeladener Raum sein oder eine Alibiübung, die bereits getroffene Entscheide absegnet. Und wer überall unsichtbare Macht vermutet, läuft Gefahr, andere Meinungen nur noch als "falsches Bewusstsein" zu deuten. Der Würfel hilft vor allem, die eigene Analyse zu erweitern: Habe ich nur auf die sichtbare Macht geschaut?
+:::

@@ -1,0 +1,28 @@
+Question
+========
+Warum gelten Krisen in der Transformationsforschung als "umkämpftes Terrain"?
+
+Answerlist
+----------
+* Weil erst ihre Deutung bestimmt, welche Massnahmen als angemessen gelten, und verschiedene Akteur:innen sie unterschiedlich deuten
+* Weil Krisen immer zu gewaltsamen Konflikten führen
+* Weil sich die Wissenschaft über die Ursachen des Klimawandels uneinig ist
+* Weil Krisen nur Menschen mit geringem Einkommen betreffen
+
+Solution
+========
+Krisen sprechen nicht für sich selbst. Wer ihre Deutung prägt, prägt mit, was dagegen getan wird.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Gemeint sind Deutungs- und Interessenkonflikte.
+* Falsch: Der wissenschaftliche Befund ist eindeutig; umstritten sind Deutung und Konsequenzen.
+* Falsch
+
+Meta-information
+================
+exname: Krise als Terrain
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

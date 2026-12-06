@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussagen zu Experimenten und Reallaboren treffen zu?
+
+Answerlist
+----------
+* Wer festlegt, was gemessen wird, beeinflusst, was als Erfolg gilt
+* Gute Experimente vereinbaren vorher, was nach dem Versuch geschieht
+* Ein kurzer Versuch zeigt zuverlässig, wie sich Gewohnheiten langfristig verändern
+* Endlose Pilotprojekte können auch dazu dienen, Entscheidungen zu vermeiden
+
+Solution
+========
+Experimente sind nicht unpolitisch. Erfolgskriterien, die Verteilung der Risiken und der Umgang mit den Ergebnissen sind Fragen von Macht und Werten.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Gewohnheiten ändern sich langsam, ein kurzer Versuch zeigt vor allem erste Reaktionen.
+* Richtig
+
+Meta-information
+================
+exname: Experimente
+extype: mchoice
+exsolution: 1101
+exshuffle: TRUE

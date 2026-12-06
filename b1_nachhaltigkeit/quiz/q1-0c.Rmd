@@ -1,0 +1,28 @@
+Question
+========
+Was ist der Kern von **starker** Nachhaltigkeit?
+
+Answerlist
+----------
+* Naturkapital ist nur begrenzt durch Sach- oder Humankapital ersetzbar und soll erhalten bleiben
+* Die drei Dimensionen Wirtschaft, Gesellschaft und Umwelt sind gleichwertig
+* Solange die Gesamtwohlfahrt nicht sinkt, ist der Verlust von Naturkapital vertretbar
+* Nachhaltig ist, was sich wirtschaftlich langfristig lohnt
+
+Solution
+========
+Starke Nachhaltigkeit folgt der 'constant natural capital rule': Naturkapital soll über die Zeit erhalten bleiben, weil es nur begrenzt ersetzbar ist.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das entspricht eher dem Drei-Säulen-Modell.
+* Falsch: Das ist die Position schwacher Nachhaltigkeit.
+* Falsch
+
+Meta-information
+================
+exname: Starke Nachhaltigkeit
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

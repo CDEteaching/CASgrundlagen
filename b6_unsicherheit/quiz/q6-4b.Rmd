@@ -1,0 +1,28 @@
+Question
+========
+Eine Region will Szenarien für ihre Zukunft entwickeln. Was empfehlen Daheim und Störmer (2024)?
+
+Answerlist
+----------
+* Statt eines einzigen Leitbilds ein Mosaik verschiedener, teils gegensätzlicher Zukunftsvorstellungen erarbeiten und nach Schnittmengen suchen
+* Eine einzige, möglichst genaue Prognose erstellen
+* Die Szenarien ausschliesslich von Fachleuten entwickeln lassen
+* Nur ein positives Zukunftsbild zulassen, damit alle in die gleiche Richtung arbeiten
+
+Solution
+========
+Angesichts der heutigen Konfliktlinien ist ein Leitbild, das alle teilen, kaum realistisch. Ein Mosaik lässt unterschiedliche Vorstellungen nebeneinander stehen und macht gemeinsame Ziele sichtbar.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Szenarien sind gerade keine Prognosen.
+* Falsch: Sie empfehlen eine stärkere Beteiligung, auch bisher marginalisierter Gruppen.
+* Falsch
+
+Meta-information
+================
+exname: Szenarien Mosaik
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+Die Studie des kantonalen Gewerbeverbands "Parkplätze sichern den Detailhandel": Welche Fragen sind für die Beurteilung besonders wichtig?
+
+Answerlist
+----------
+* Wer hat die Studie finanziert, und welches Interesse hat der Verband am Ergebnis?
+* Mit welcher Methode und welchen Daten wurde der Zusammenhang untersucht?
+* Wie viele Seiten hat die Studie?
+* Ist das Layout professionell gestaltet?
+
+Solution
+========
+Policy-Papiere und Studien von Interessenverbänden sind nicht wertlos, aber interessengeleitet. Prüfen Sie Auftraggeber, Methode und Datenbasis und fragen Sie, was weggelassen wurde.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Der Umfang sagt wenig über die Qualität.
+* Falsch
+
+Meta-information
+================
+exname: Quellen-Check Gewerbeverband
+extype: mchoice
+exsolution: 1100
+exshuffle: TRUE

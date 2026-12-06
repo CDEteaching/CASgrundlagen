@@ -1,0 +1,28 @@
+Question
+========
+Ein Kanton hat eine Strategie für die Mobilitätswende fertig ausgearbeitet und lanciert nun eine Kampagne, um die "Akzeptanz" in der Bevölkerung zu erhöhen. Wie lässt sich das mit Stirling beschreiben?
+
+Answerlist
+----------
+* Als Schliessen (closing down): Die Optionen sind bereits auf eine Lösung verengt, die Bevölkerung soll nur noch zustimmen
+* Als Öffnen (opening up): Die Bevölkerung wird umfassend informiert
+* Als transformative Macht der Bevölkerung
+* Als Bürger:innenrat
+
+Solution
+========
+Wer nach Akzeptanz fragt, weiss schon, was die Leute akzeptieren sollen. Öffnende Prozesse machen dagegen unterschiedliche Optionen, Annahmen und Unsicherheiten sichtbar, bevor entschieden wird.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Information über eine fertige Lösung öffnet die Entscheidung nicht.
+* Falsch
+* Falsch: Ein Bürger:innenrat würde über Optionen beraten, nicht für eine fertige Lösung werben.
+
+Meta-information
+================
+exname: Opening up closing down
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

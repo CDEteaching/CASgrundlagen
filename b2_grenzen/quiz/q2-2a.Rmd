@@ -1,0 +1,28 @@
+Question
+========
+Nach der IPAT-Gleichung (I = P × A × T): Woran muss die Strategie des grünen Wachstums glauben, damit die Umweltwirkung sinkt?
+
+Answerlist
+----------
+* Die Umweltwirkung pro Konsumeinheit (T) sinkt schneller, als Bevölkerung und Konsum pro Person (P × A) wachsen
+* Die Bevölkerung (P) sinkt
+* Der Konsum pro Person (A) sinkt
+* Alle drei Faktoren bleiben konstant
+
+Solution
+========
+Grünes Wachstum setzt fast ausschliesslich auf Technik (T). Die Wette lautet, dass der technische Fortschritt das Wachstum von Bevölkerung und Konsum überholt.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Bevölkerungspolitik ist nicht Teil des grünen Wachstums.
+* Falsch: Das wäre Suffizienz. Grünes Wachstum geht von steigendem Konsum aus.
+* Falsch
+
+Meta-information
+================
+exname: IPAT
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

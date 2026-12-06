@@ -1,0 +1,28 @@
+Question
+========
+Was beschreibt eine verstärkende Rückkopplung?
+
+Answerlist
+----------
+* Eine Wirkung verstärkt ihre eigene Ursache, sodass sich eine Entwicklung aufschaukelt
+* Eine Wirkung schwächt ihre Ursache ab, sodass sich ein Gleichgewicht einstellt
+* Zwei Ursachen wirken unabhängig voneinander in dieselbe Richtung
+* Eine Massnahme wird nachträglich verstärkt, weil sie zu wenig wirkte
+
+Solution
+========
+Bei einer verstärkenden Rückkopplung wirkt das Ergebnis auf die Ursache zurück und verstärkt sie, zum Beispiel: mehr Strassen, mehr Verkehr, mehr Druck auf neue Strassen.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das ist eine ausgleichende Rückkopplung.
+* Falsch
+* Falsch
+
+Meta-information
+================
+exname: Verstaerkende Rueckkopplung
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

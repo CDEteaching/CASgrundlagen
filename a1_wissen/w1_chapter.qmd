@@ -1,0 +1,139 @@
+---
+title: "W1 Wissenschaftliches Wissen und Praxiswissen"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+Nach diesem Kapitel können Sie
+
+- erklären, was wissenschaftliches Wissen von Alltags- und Praxiswissen unterscheidet und wie sich die Wissensformen ergänzen,
+- die drei klassischen Gütekriterien (Objektivität, Reliabilität, Validität) nennen und sagen, wie sie in quantitativer und qualitativer Forschung verstanden werden,
+- mit den vier Qualitätskriterien transdisziplinärer Forschung beurteilen, ob Wissen für eine Praxisaufgabe taugt.
+:::
+
+## Einstieg {.unnumbered}
+
+In Rebmatt wissen alle Bescheid. Der Präsident des Gewerbevereins weiss: "Ohne Parkplätze vor der Tür kommen keine Kund:innen." Die Leiterin der Bauverwaltung weiss aus dem Verkehrsgutachten, dass täglich rund 9000 Fahrzeuge durch das Zentrum fahren, die meisten ohne anzuhalten. Der Jugendklimarat weiss aus Studien zu anderen Städten, dass Begegnungszonen dem Detailhandel eher nützen. Und die Ladenbesitzerin an der Hauptstrasse weiss, welche Kund:innen wann kommen und wie sie anreisen.
+
+Wer hat recht? Vermutlich alle ein bisschen, und niemand ganz. Dieses Kapitel klärt, was Wissen "wissenschaftlich" macht, woran Sie seine Qualität erkennen und warum gerade in der Nachhaltigkeitstransformation das Wissen aus der Praxis unverzichtbar ist.
+
+::: {.callout-tip}
+## Kurz innehalten
+
+Müssen wissenschaftliche Aussagen "wahr" sein? Wenn ja, warum? Wenn nein, warum nicht? Notieren Sie sich Ihre Antwort und vergleichen Sie sie am Ende des Kapitels.
+:::
+
+::: {.callout-note collapse="true"}
+## Was wissen Sie schon? Kurzer Check zum Einstieg
+
+Wenn Sie beide Fragen richtig beantworten, können Sie W1.1 und W1.2 überfliegen und bei W1.3 einsteigen.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw1-0a.Rmd", "quiz/qw1-0b.Rmd"), n = 1)
+```
+:::
+
+## W1.1 Was Wissenschaft auszeichnet
+
+> "Verkürzt gesagt bedeutet wissenschaftliches Arbeiten, zunächst einmal Fragen zu stellen und durch systematisches Arbeiten Antworten zu generieren." [@badockEinfuehrung2018, S. 2]
+
+Wissenschaft ist wie Politik, Medien, Religion oder Wirtschaft ein **Ordnungssystem**: Sie ordnet Phänomene der sozialen und natürlichen Welt, untersucht ihre Ursachen und Folgen und deutet ihre Bedeutung für die Gesellschaft. Anders als Politiker:innen oder Journalist:innen dürfen Wissenschaftler:innen aber nicht einfach behaupten. Sie müssen offenlegen, mit welchen Theorien und Methoden sie zu ihren Schlüssen gekommen sind, damit andere sie prüfen können.
+
+Wir folgen dabei drei Begriffen nach @bhattacherjeeSocialScienceResearch2019 [S. 5-9]:
+
+- **Wissenschaft** ist ein strukturierter, systematischer Wissensbestand, der mit der wissenschaftlichen Methode erarbeitet wird.
+- **Wissenschaftliches Wissen** besteht aus Gesetzmässigkeiten (beobachteten Mustern) und Theorien (Erklärungen für diese Muster). Es entsteht aus dem Zusammenspiel von Logik (Theorie) und Evidenz (Beobachtung). Es ist nie endgültig: Theorien können sich als lückenhaft oder falsch erweisen und werden weiterentwickelt.
+- **Die wissenschaftliche Methode** ist ein Bündel von Verfahren, mit denen Wissen erzeugt wird, etwa Regeln für gültige Beobachtungen oder für die Verallgemeinerung von Ergebnissen. Weil die Verfahren offengelegt sind, können andere Forschende Ergebnisse unabhängig überprüfen, kritisieren und verbessern.
+
+Zur Frage vom Anfang: Wissenschaftliche Aussagen müssen nicht "wahr" im Sinne einer endgültigen Wahrheit sein. Sie müssen **nachvollziehbar und überprüfbar** sein. Ihre Stärke liegt nicht in der Gewissheit, sondern darin, dass man sie begründet widerlegen kann.
+
+## W1.2 Alltagswissen, Praxiswissen, wissenschaftliches Wissen
+
+Alltagswissen hilft uns, den Alltag zu bewältigen. Für komplexe Probleme reicht es oft nicht aus, weil es an eine Person und ihre Erfahrungen gebunden ist. Wissenschaftliches Wissen löst sich von der Person, die es erzeugt hat (@tbl-wissensformen).
+
+| | Alltagswissen | Wissenschaftliches Wissen |
+|:--|:--|:--|
+| **Entstehung** | durch Erfahrung | mit wissenschaftlichen Methoden, überprüfbar, Ergebnisse transparent |
+| **Objektivität** | direkt an die Person gebunden, subjektiv geprägt | von der Person getrennt, intersubjektiv nachvollziehbar |
+| **Weitergabe** | Alltagssprache, Routinen, Zeitungen, soziale Medien | Fachsprache, Fachbücher, begutachtete Fachzeitschriften |
+
+: Alltagswissen und wissenschaftliches Wissen. Quelle: Eigene Darstellung nach @vossWissenschaftlichesArbeitenLeicht2020 und @bhattacherjeeSocialScienceResearch2019. {#tbl-wissensformen}
+
+Die beiden Pole sind allerdings keine Gegensätze. Alltagssprache ist die Basis der Fachsprache, und wissenschaftliche Erkenntnisse wandern in den Alltag. Für das CAS ist eine dritte Form besonders wichtig: das **Praxiswissen**, das Sie in Ihrer Organisation über Jahre aufgebaut haben. Sie wissen, wie Entscheidungen tatsächlich fallen, welche Abläufe stocken, wer mit wem kann und welche Lösung schon zweimal gescheitert ist. Dieses Wissen ist oft nicht aufgeschrieben, und es ist an Ihre Rolle gebunden. Es ist deshalb nicht weniger wert, aber es muss anders geprüft werden: im Austausch mit anderen Perspektiven und im Abgleich mit dem, was Forschung dazu weiss.
+
+In Rebmatt ergänzen sich die Wissensformen. Die Studien, die der Jugendklimarat zitiert, zeigen, was Begegnungszonen in anderen Städten bewirkt haben. Ob das auf Rebmatt übertragbar ist, weiss erst, wer die Kundschaft, die Lieferzeiten und den Durchgangsverkehr vor Ort kennt. Genau diese Verbindung macht inter- und transdisziplinäres Arbeiten aus (Kapitel W4).
+
+## W1.3 Gütekriterien: Woran erkennt man gute Forschung?
+
+Ob Wissen wissenschaftlich ist, hängt davon ab, *wie* es erzeugt wurde. Dafür gibt es **Gütekriterien**. Sie unterscheiden sich zwischen Disziplinen: In den Naturwissenschaften zählen etwa Reproduzierbarkeit und Falsifizierbarkeit, in der qualitativen Sozialforschung Glaubwürdigkeit und Übertragbarkeit, in den Geisteswissenschaften Kohärenz und historische Einordnung. Drei klassische Kriterien begegnen Ihnen aber fast überall (@tbl-guete).
+
+| Kriterium | Frage | Quantitative Forschung | Qualitative Forschung |
+|:--|:--|:--|:--|
+| **Objektivität** (Intersubjektivität) | Hängt das Ergebnis von der forschenden Person ab? | Standardisierte Durchführung, Auswertung und Interpretation | Kontrolliertes Vorgehen und offengelegte Reflexion der eigenen Rolle |
+| **Reliabilität** (Zuverlässigkeit) | Kommt bei Wiederholung dasselbe heraus? | Wiederholte Messung oder Paralleltest, über Korrelationen bestimmt | Sorgfältige Wahl und Anwendung der Methode, nachvollziehbar dokumentiert |
+| **Validität** (Gültigkeit) | Misst die Untersuchung, was sie messen soll? | Intern: Ergebnis ist glaubwürdig; extern: Ergebnis lässt sich verallgemeinern | Angemessenheit der Methoden und Plausibilität der Deutung |
+
+: Die drei klassischen Gütekriterien. Quelle: Eigene Darstellung nach @vossWissenschaftlichesArbeitenLeicht2020 und dem [Methodenportal der Universität Leipzig](https://home.uni-leipzig.de/methodenportal/guetekriterien/). {#tbl-guete}
+
+Viele Lehrbücher sprechen noch von **Objektivität**. Neuere Ansätze ziehen den Begriff **Intersubjektivität** vor: Menschen können nicht "objektiv" sein. Ziel ist, die eigene Subjektivität offenzulegen und das Vorgehen so zu gestalten, dass andere es nachvollziehen und wiederholen können.
+
+::: {.callout-caution collapse="true"}
+## Vertiefung: Gütekriterien im Detail
+
+**Quantitative Forschung** misst standardisiert und strukturiert, um Hypothesen oder Theorien zu prüfen. Einen Überblick gibt dieses Video:
+
+{{< video https://youtu.be/Nk2OmH6yeLI >}}
+
+- **Objektivität** umfasst drei Dimensionen. *Durchführungsobjektivität*: Die Messung verläuft für alle Teilnehmenden möglichst gleich. *Auswertungsobjektivität*: Die Auswertung folgt klaren Regeln und lässt keinen Raum für subjektive Entscheidungen. *Interpretationsobjektivität*: Verschiedene Personen deuten dieselben Werte gleich. Beispiel: Eine Studie zum CO₂-Fussabdruck von Lebensmitteln ist objektiv, wenn Messgeräte, Messung und Interpretation standardisiert sind und andere Teams zum gleichen Ergebnis kämen.
+- **Reliabilität** ist gegeben, wenn ein Instrument bei wiederholtem Einsatz unter gleichen Bedingungen gleiche Ergebnisse liefert. Beispiel: Eine Umfrage zum Umweltbewusstsein in einer Gemeinde ist reliabel, wenn sie zu zwei Zeitpunkten unter ähnlichen Bedingungen ähnliche Werte liefert.
+- **Validität** betrifft die Konstruktion des Instruments: Deckt es ab, was gemessen werden soll? *Interne Validität*: Eine Studie zu Elektroautos und CO₂-Emissionen in einer Stadt misst tatsächlich den Effekt der Elektroautos und nicht saisonale Schwankungen im Verkehr. *Externe Validität*: Die Ergebnisse einer Studie zu regenerativer Landwirtschaft in einer Region lassen sich auf vergleichbare Regionen übertragen.
+
+**Qualitative Forschung** will komplexe soziale Phänomene, Erfahrungen und Bedeutungen verstehen. Forschende sind Teil der Untersuchung, etwa im Interview. Eine Standardisierung ist weder möglich noch erwünscht. Die Kriterien werden deshalb anders gefasst:
+
+- **Objektivität** heisst hier kontrolliertes Vorgehen und Reflexion der eigenen Rolle, vorab und im Nachgang. Hilfreiche Fragen: Wie lässt sich die Interaktion mit den Befragten beschreiben? Wie hängt das, was sie sagen, mit dem zusammen, was ich frage oder tue?
+- **Reliabilität** lässt sich nicht mit Wiederholungstests prüfen, weil jede Gesprächssituation einmalig ist. Sie bezieht sich auf die korrekte Wahl und Anwendung der Methode.
+- **Validität** ist eine Frage der **Angemessenheit** (passen Erhebung, Auswertung und Interpretation zur Frage?) und der **Plausibilität** (ist das Verstehen methodisch kontrolliert und für andere nachvollziehbar?).
+
+Manche Autor:innen verwenden für qualitative Forschung eigene Kriterien wie Transparenz, Intersubjektivität und Reichweite. Weiterführend: Flick, U. (2022). Gütekriterien qualitativer Sozialforschung. In N. Baur & J. Blasius (Hrsg.), *Handbuch Methoden der empirischen Sozialforschung*. Springer VS, [doi:10.1007/978-3-658-37985-8_34](https://doi.org/10.1007/978-3-658-37985-8_34).
+:::
+
+## W1.4 Qualität von Wissen für die Praxis
+
+Nachhaltigkeitsprobleme sind vertrackt (Kapitel 6). Forschung, die zu ihrer Lösung beitragen will, arbeitet deshalb oft **transdisziplinär**: über Disziplinen und Institutionen hinweg, kontextbezogen und mit Beteiligten aus der Praxis. Dafür reichen die klassischen Kriterien allein nicht. @belcherDefiningAssessingResearch2016 schlagen auf Basis einer systematischen Literaturübersicht vier Prinzipien vor:
+
+- **Relevanz:** Sind Problem, Ziele, Vorgehen und Ergebnisse für den Kontext bedeutsam und nützlich?
+- **Glaubwürdigkeit:** Sind die Ergebnisse robust, die Daten und Methoden angemessen und die Deutungen logisch nachvollziehbar? Hier gelten die klassischen Gütekriterien weiter.
+- **Legitimität:** Wird der Prozess als fair und ethisch wahrgenommen? Sind die Beteiligten mit ihren Werten, Interessen und Perspektiven angemessen einbezogen?
+- **Wirksamkeit:** Erzeugt die Arbeit Wissen und Handlungen, die zur Lösung des Problems beitragen?
+
+Diese vier Fragen eignen sich nicht nur für Forschungsprojekte. Sie helfen auch, wenn Sie in Ihrer Organisation eine Analyse, eine Evaluation oder einen Bericht beurteilen, ob von Dritten oder aus dem eigenen Team. Wichtig ist: Methodische Offenheit heisst nicht, dass alles erlaubt ist. Transparente Quellen, offengelegte Entscheidungen und nachvollziehbare Deutungen bleiben der Kern. Wie Sie das bei einzelnen Quellen prüfen, zeigt Kapitel W2.
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Ihre eigene Challenge
+
+1. Auf welches Wissen stützen Sie sich bei Ihrer Challenge vor allem: Erfahrung, Praxiswissen Ihrer Kolleg:innen, Studien, Daten?
+2. Wo würde eine wissenschaftliche Quelle Ihre Einschätzung ergänzen oder herausfordern?
+3. Welches Praxiswissen fehlt in den Studien, die Sie kennen?
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw1-1a.Rmd", "quiz/qw1-3a.Rmd", "quiz/qw1-4a.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- Bhattacherjee, A. et al. (2019). *Social Science Research: Principles, Methods and Practices*. Frei zugängliches Lehrbuch, englisch. Kapitel 1 zu Wissenschaft und wissenschaftlicher Methode.
+- Belcher, B. M. et al. (2016). Defining and assessing research quality in a transdisciplinary context. *Research Evaluation* 25(1), 1-17. Tabelle 3 enthält eine ausführliche Bewertungsmatrix.
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Kapitel W2 zeigt, wie Sie Quellen finden, lesen und beurteilen, von der Fachstudie bis zur Antwort eines KI-Chatbots.
+:::

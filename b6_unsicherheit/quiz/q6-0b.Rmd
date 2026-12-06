@@ -1,0 +1,28 @@
+Question
+========
+Was besagt das **Vorsorgeprinzip**?
+
+Answerlist
+----------
+* Drohen schwere oder nicht umkehrbare Schäden, ist fehlende wissenschaftliche Gewissheit kein Grund, Massnahmen aufzuschieben
+* Man soll erst handeln, wenn ein Schaden wissenschaftlich bewiesen ist
+* Jede neue Technologie ist zu verbieten, solange ihre Folgen nicht vollständig bekannt sind
+* Vorsorge bedeutet, finanzielle Reserven für Schäden anzulegen
+
+Solution
+========
+Das Vorsorgeprinzip verschiebt die Beweislast: Nicht wer warnt, muss den Schaden beweisen. In der Schweiz ist es im Umweltschutzgesetz (Art. 1 Abs. 2) verankert.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das ist gerade die Haltung, die das Vorsorgeprinzip korrigieren will.
+* Falsch: Das wäre eine sehr strenge Auslegung, die auch kritisiert wird. Das Prinzip verlangt Verhältnismässigkeit.
+* Falsch
+
+Meta-information
+================
+exname: Vorsorgeprinzip Vorwissen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

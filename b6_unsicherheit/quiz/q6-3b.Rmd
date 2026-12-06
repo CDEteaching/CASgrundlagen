@@ -1,0 +1,28 @@
+Question
+========
+Warum entscheidet das Vorsorgeprinzip den Streit um die Begegnungszone in Rebmatt **nicht**?
+
+Answerlist
+----------
+* Weil sich beide Seiten auf Vorsorge berufen können: für die Läden und für das Klima
+* Weil das Vorsorgeprinzip in der Schweiz nicht gilt
+* Weil Verkehrsfragen nichts mit Vorsorge zu tun haben
+* Weil die Folgen der Begegnungszone bereits sicher bekannt sind
+
+Solution
+========
+Das Vorsorgeprinzip sagt, dass Nichtwissen kein Grund zum Warten ist. Welche Massnahme angemessen ist und welches Risiko schwerer wiegt, muss trotzdem ausgehandelt werden.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Es ist im Umweltschutzgesetz verankert.
+* Falsch
+* Falsch: Gerade das ist nicht der Fall.
+
+Meta-information
+================
+exname: Vorsorge für wen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

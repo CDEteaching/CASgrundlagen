@@ -1,0 +1,94 @@
+## Fallschritt: Den Bericht von Rebmatt lesen {.unnumbered}
+
+Die Geschäftsprüfungskommission bittet Sie als Gemeinderätin, den Nachhaltigkeitsbericht 2025 kritisch zu kommentieren. Hier ein Auszug:
+
+| Indikator | 2019 | 2025 | Ampel |
+|---|---|---|---|
+| Stromverbrauch Gemeindeverwaltung pro Arbeitsplatz | 100 % | 82 % | 🟢 |
+| Anteil erneuerbare Wärme auf dem Gemeindegebiet | 21 % | 43 % | 🟢 |
+| Strassenbeleuchtung LED | 15 % | 100 % | 🟢 |
+| Recyclingquote Siedlungsabfälle | 52 % | 58 % | 🟢 |
+| Gefahrene Kilometer Gemeindefahrzeuge | 100 % | 97 % | 🟢 |
+| Treibhausgasemissionen Gemeindegebiet (territorial) | 100 % | 94 % | 🟡 |
+| Personenwagen pro 1000 Einwohnende | 540 | 561 | 🟡 |
+| Wohnfläche pro Person | 47 m² | 49 m² | *nicht bewertet* |
+
+Lesen Sie den Bericht mit der Brille dieses Kapitels:
+
+1. Der Gemeindepräsident sagt: "Wir sind auf gutem Weg." Stimmen Sie zu? Begründen Sie Ihre Antwort mit den Zahlen.
+2. Welche Ampeln würden Sie anders setzen, und warum?
+3. Was müsste der Bericht zusätzlich zeigen, damit man beurteilen kann, ob Rebmatt sein Ziel netto null 2040 erreicht?
+4. Welche Begriffe aus diesem Kapitel helfen Ihnen, Ihre Kritik zu formulieren?
+
+::: {.callout-important collapse="true"}
+## Lösungsvorschlag
+
+Hilfreich sind vier Brillen aus diesem Kapitel:
+
+- **Relativ:** Strom pro Arbeitsplatz, Anteile, Quoten, Autos und Wohnfläche pro Person. Nur die Emissionen sind absolut angegeben, und gerade sie sinken kaum. Hat die Verwaltung Stellen aufgebaut, kann ihr Gesamtverbrauch trotz grüner Ampel gestiegen sein.
+- **Nicht gemessen:** Emissionen aus Konsum (Ernährung, Güter, Flugreisen), aus dem Pendelverkehr ausserhalb der Gemeinde, graue Emissionen bei Neubauten und der gesamte Fussabdruck im Ausland. Der Bericht misst, was die Verwaltung beeinflussen kann, nicht was für das Klima zählt.
+- **Rebound:** Die Wohnfläche pro Person wächst, also wird die eingesparte Heizenergie zum Teil durch mehr beheizte Fläche aufgezehrt. Bei der LED-Beleuchtung lohnt sich die Frage, ob nun mehr oder länger beleuchtet wird.
+- **Strategien:** Fast alle Indikatoren messen Effizienz (Strom pro Arbeitsplatz, LED) oder Konsistenz (erneuerbare Wärme, Recycling). Die beiden Indikatoren, die Suffizienz betreffen (Autos und Wohnfläche pro Person), sind gelb oder gar nicht bewertet, und beide entwickeln sich in die falsche Richtung.
+
+Das Muster: Der Bericht zeigt Fortschritt dort, wo Optimierung möglich ist, und schweigt dort, wo es um Mengen und Lebensweisen geht.
+:::
+
+### Optimierung oder Transformation? {.unnumbered}
+
+Der Gemeinderat diskutiert mögliche Massnahmen für die nächste Legislatur. Ordnen Sie jede Massnahme ein: Optimiert sie das Bestehende, oder öffnet sie Spielraum für strukturelle Veränderung?
+
+<!-- Später ersetzen durch das H5P Drag & Drop (Kurzname ch2-sortieren), Drehbuch: h5p/drehbuecher/ch2-sortieren.md -->
+
+a. Alle Gemeindefahrzeuge werden durch Elektrofahrzeuge ersetzt.
+b. Das Parkplatzreglement wird geändert: Statt einer Mindestzahl gilt bei Neubauten eine Höchstzahl.
+c. Der Nachhaltigkeitsbericht erhält zehn zusätzliche Indikatoren.
+d. Die Gemeinde fördert gemeinschaftliche Wohnformen mit geteilten Räumen und weniger Wohnfläche pro Person.
+e. Die Gemeinde unterstützt den Ersatz von Ölheizungen durch Wärmepumpen.
+f. Ein Teil der Hauptstrasse wird probeweise für einen Sommer zur Begegnungszone, mit Messungen zu Verkehr und Umsatz.
+g. Die Gemeindeverwaltung führt Homeoffice ein und verkleinert ihre Büroflächen.
+h. In den Schulhäusern wird die Beleuchtung mit Bewegungsmeldern ausgerüstet.
+
+::: {.callout-important collapse="true"}
+## Lösungsvorschlag
+
+- **Eher Optimierung:** a, c, e, h. Sie verbessern Technik oder Daten innerhalb des bestehenden Rahmens. Das ist wichtig (e ist sogar der Hauptgrund für die bisherigen Einsparungen), verändert aber weder Mengen noch Strukturen.
+- **Eher strukturell:** b (verändert eine Regel, die einen Pfad stabilisiert), d (setzt bei der Wohnfläche und damit bei Suffizienz an), f (schafft neue Erfahrungen und kann Denkmodelle verschieben).
+- **Je nach Ausgestaltung:** g. Weniger Bürofläche ist Suffizienz. Wenn die Mitarbeitenden aber zu Hause mehr heizen oder weiter weg ziehen, kann ein Rebound entstehen.
+
+Die Grenze ist nicht scharf. Entscheidend ist, ob eine Massnahme nur den Verbrauch pro Einheit senkt oder ob sie Regeln, Mengen, Gewohnheiten oder Vorstellungen davon verändert, was normal ist.
+:::
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Ihre eigene Challenge
+
+Nehmen Sie die Challenge, die Sie an der Kick-off Retraite formuliert haben.
+
+1. Mit welchen Instrumenten wird in Ihrem Feld Nachhaltigkeit gemessen? Was machen sie sichtbar, was blenden sie aus?
+2. Setzen die bisherigen Massnahmen in Ihrer Challenge eher bei Effizienz, Konsistenz oder Suffizienz an? Wo könnte ein Rebound auftreten?
+3. Welches der vier Leitbilder prägt Ihre Organisation am stärksten? Und welches liegt Ihnen persönlich am nächsten?
+
+Bringen Sie Ihre Notizen an die Präsenztage mit. Dort arbeiten wir mit Ihren Challenges weiter.
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q2-1a.Rmd", "quiz/q2-1b.Rmd", "quiz/q2-1c.Rmd", "quiz/q2-2a.Rmd", "quiz/q2-3a.Rmd", "quiz/q2-3b.Rmd", "quiz/q2-4a.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- Brand, K.-W. & Bornemann, B. (2026). Sozial-ökologische Transformation in Krisenzeiten. In K.-W. Brand (Hrsg.), *Die sozial-ökologische Transformation der Welt. Ein Handbuch*, S. 20-25: Nachhaltigkeit und Transformation im Vergleich, konkurrierende Leitbilder.
+- Göpel, M. (2016). *The Great Mindshift. How a New Economic Paradigm and Sustainability Transformations go Hand in Hand.* Springer, Open Access. Englisch, Kapitel 1 und 2 zur radikal inkrementellen Transformation.
+- Schneidewind, U. (2018). *Die Grosse Transformation. Eine Einführung in die Kunst gesellschaftlichen Wandels.* Fischer. Kapitel zu Effizienz, Konsistenz, Suffizienz und Suffizienzpolitik.
+- Parrique, T. et al. (2019). *Decoupling Debunked.* European Environmental Bureau. Englisch, kompakte Übersicht zur Entkopplungsdebatte.
+- Zum Nachschlagen: CDE-Lehrbuch [Nachhaltig Wirtschaften](https://cdeteaching.github.io/Nachhaltig-Wirtschaften/) zu Wachstum, Entkopplung und Suffizienz.
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Wenn Optimierung nicht reicht, was heisst dann Transformation? Kapitel 3 fragt, ob Transformation ein Prozess oder ein Ergebnis ist, ob sie sich gestalten lässt oder von selbst geschieht, und warum sie immer auch umkämpft ist. In Modul 6 bauen Sie darauf auf, wenn Sie Hebel priorisieren und Pfade entwerfen.
+:::

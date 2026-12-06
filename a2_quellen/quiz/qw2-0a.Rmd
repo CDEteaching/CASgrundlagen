@@ -1,0 +1,28 @@
+Question
+========
+Was versteht man unter grauer Literatur?
+
+Answerlist
+----------
+* Berichte und Studien, die ausserhalb von Fachverlagen und ohne Begutachtung erscheinen, etwa von Behörden oder NGOs
+* Veraltete Fachliteratur, die nicht mehr zitiert werden sollte
+* Texte, deren Autor:innen unbekannt sind
+* Fachartikel, die nur auf Papier erhältlich sind
+
+Solution
+========
+Graue Literatur umfasst Berichte von Bundesämtern, Kantonen, Forschungsbüros, Verbänden und NGOs. Sie ist oft aktuell und praxisnah, durchläuft aber keine Begutachtung.
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch
+* Falsch
+
+Meta-information
+================
+exname: Graue Literatur
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+Welche Kommission prägte 1987 die bis heute meistzitierte Definition der nachhaltigen Entwicklung?
+
+Answerlist
+----------
+* Die Brundtland-Kommission (Weltkommission für Umwelt und Entwicklung)
+* Der Club of Rome
+* Der Weltklimarat IPCC
+* Die Rio-Konferenz
+
+Solution
+========
+Der Bericht 'Our Common Future' (1987) definiert nachhaltige Entwicklung als Entwicklung, die die Bedürfnisse der Gegenwart befriedigt, ohne die Möglichkeiten künftiger Generationen zu gefährden.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Der Club of Rome gab 1972 den Bericht 'The Limits to Growth' in Auftrag.
+* Falsch: Der IPCC wurde 1988 gegründet und bewertet den Wissensstand zum Klimawandel.
+* Falsch: Die Rio-Konferenz von 1992 baute auf dem Brundtland-Bericht auf.
+
+Meta-information
+================
+exname: Brundtland
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

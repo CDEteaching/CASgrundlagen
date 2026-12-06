@@ -1,0 +1,28 @@
+Question
+========
+Karl Polanyi beschrieb 1944 eine "Great Transformation". Was meinte er damit?
+
+Answerlist
+----------
+* Die Entstehung der Marktgesellschaft im 19. Jahrhundert
+* Den Übergang von fossilen zu erneuerbaren Energien
+* Den Zusammenbruch des Staatssozialismus in Osteuropa
+* Die Gründung der Vereinten Nationen nach dem Zweiten Weltkrieg
+
+Solution
+========
+Polanyi beschrieb, wie im 19. Jahrhundert Boden, Arbeit und Geld zu Waren wurden und die Marktgesellschaft entstand. Der WBGU knüpfte 2011 mit dem Begriff "Grosse Transformation" bewusst daran an.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das ist das Anliegen des WBGU (2011).
+* Falsch: Das war Gegenstand der Transformationsforschung der 1990er-Jahre.
+* Falsch
+
+Meta-information
+================
+exname: Polanyi
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

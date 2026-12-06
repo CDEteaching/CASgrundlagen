@@ -1,0 +1,28 @@
+Question
+========
+Die Wirtschaft eines Landes wächst um 2 % pro Jahr, sein Materialverbrauch um 1 %. Was liegt vor?
+
+Answerlist
+----------
+* Relative Entkopplung
+* Absolute Entkopplung
+* Keine Entkopplung
+* Ein Rebound-Effekt
+
+Solution
+========
+Der Verbrauch pro Einheit Wirtschaftsleistung sinkt, der Gesamtverbrauch steigt aber weiter. Für Nachhaltigkeit braucht es absolute Entkopplung.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Bei absoluter Entkopplung müsste der Materialverbrauch sinken.
+* Falsch: Der Verbrauch wächst langsamer als die Wirtschaft, es liegt also eine relative Entkopplung vor.
+* Falsch
+
+Meta-information
+================
+exname: Absolute Entkopplung
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

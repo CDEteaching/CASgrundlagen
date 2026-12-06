@@ -1,0 +1,47 @@
+---
+title: '2 Warum "besser" nicht reicht'
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+**Zeitbedarf:** ca. 75 Minuten, plus optionale Vertiefung
+
+Nach diesem Kapitel können Sie
+
+- erklären, was gängige Instrumente wie Nachhaltigkeitsbericht, CO₂-Bilanz und Wesentlichkeitsanalyse leisten und was sie systematisch ausblenden,
+- die Strategien Effizienz, Konsistenz und Suffizienz unterscheiden und ihre Stärken und Schwächen benennen,
+- Rebound-Effekte erkennen und relative von absoluter Entkopplung unterscheiden,
+- konkurrierende Leitbilder (grünes Wachstum, grosse Transformation, Postwachstum, politische Ökologie) einordnen und begründen, warum inkrementelle Verbesserung allein nicht reicht.
+:::
+
+## Einstieg {.unnumbered}
+
+Der Nachhaltigkeitsbericht 2025 der Gemeinde Rebmatt umfasst 64 Seiten und 42 Indikatoren. 31 davon stehen auf Grün. Die Gemeindeverwaltung hat den Stromverbrauch pro Arbeitsplatz um 18 % gesenkt, das Schulhaus hat Solarpanels, die Strassenbeleuchtung ist auf LED umgestellt, und der Anteil erneuerbarer Wärme hat sich verdoppelt.
+
+Und doch: Die Treibhausgasemissionen auf dem Gemeindegebiet sind seit 2019 nur um 6 % gesunken. Der Autoverkehr hat zugenommen. Und die Emissionen, die durch den Konsum der Rebmatter Bevölkerung anderswo entstehen, kommen im Bericht gar nicht vor.
+
+**Wie kann es sein, dass fast alle Ampeln grün sind und das Ergebnis trotzdem so mager ausfällt?** Dieses Kapitel zeigt, dass das kein Versagen Einzelner ist. Viele etablierte Instrumente und Strategien sind darauf ausgelegt, das Bestehende zu verbessern, nicht es zu verändern.
+
+Dazu kommt ein zweites Muster: Jede Stelle optimiert in ihrem eigenen, kleinen Bereich. Die Verwaltung senkt ihren Stromverbrauch, die Schule baut Solarpanels, das Bauamt stellt die Beleuchtung um. Jede Massnahme ist für sich effizient. Ob sie zusammen wirksam sind, fragt kaum jemand. Um netto null bis 2040 zu erreichen, müssten die Emissionen von Rebmatt jedes Jahr um rund 5 % des Niveaus von 2019 sinken. Erreicht wurden in sechs Jahren insgesamt 6 %. Gemessen am eigenen Ziel und am Pariser Klimaabkommen, das die Erwärmung auf deutlich unter 2 °C begrenzen will, ist das zu wenig. **Effizienz im Einzelnen garantiert keine Effektivität im Ganzen.** Dafür braucht es einen Blick auf das ganze System, den Kapitel 4 vertieft.
+
+::: {.callout-note collapse="true"}
+## Was wissen Sie schon? Kurzer Check zum Einstieg
+
+Beantworten Sie die drei Fragen. Wenn alle richtig sind, können Sie die Abschnitte 2.2 und 2.3 überfliegen. Abschnitt 2.1 sollten Sie in jedem Fall lesen.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q2-0a.Rmd", "quiz/q2-0b.Rmd", "quiz/q2-0c.Rmd"), n = 1)
+```
+:::
+
+{{< include "2-1_instrumente.qmd" >}}
+
+{{< include "2-2_strategien.qmd" >}}
+
+{{< include "2-3_rebound.qmd" >}}
+
+{{< include "2-4_leitbilder.qmd" >}}
+
+{{< include "2-5_fall.qmd" >}}

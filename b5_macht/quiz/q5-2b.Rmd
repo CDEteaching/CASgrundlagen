@@ -1,0 +1,28 @@
+Question
+========
+Eine Gemeinde lädt nach dem Gemeinderatsbeschluss zu einem Informations- und Mitwirkungsabend ein. Wie lässt sich dieser Raum mit dem Machtwürfel beschreiben?
+
+Answerlist
+----------
+* Als eingeladener Raum, dessen Thema und Rahmen die Gemeinde setzt und der hier wenig Einfluss auf den Entscheid hat
+* Als erkämpfter Raum, weil die Bevölkerung teilnehmen darf
+* Als geschlossener Raum, weil nicht alle kommen
+* Als Raum ohne Machtbezug, weil dort nichts entschieden wird
+
+Solution
+========
+Eingeladene Räume können echte Mitwirkung ermöglichen. Wer einlädt, bestimmt aber Thema, Zeitpunkt und Spielregeln. Nach dem Entscheid ist der Spielraum gering.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Erkämpfte Räume schaffen sich Gruppen selbst.
+* Falsch: Geschlossene Räume sind für Betroffene nicht zugänglich.
+* Falsch: Auch das Setzen des Rahmens ist Macht.
+
+Meta-information
+================
+exname: Räume der Macht
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

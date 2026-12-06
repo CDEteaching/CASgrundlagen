@@ -1,0 +1,28 @@
+Question
+========
+Eine Fachperson sagt: "Es gibt keine Hinweise darauf, dass der neue Stoff schädlich ist." Welche Schlussfolgerung ist zulässig?
+
+Answerlist
+----------
+* Es wurde bisher kein Schaden nachgewiesen. Das heisst nicht, dass es keinen gibt
+* Der Stoff ist nachweislich unschädlich
+* Der Stoff ist wahrscheinlich schädlich
+* Weitere Untersuchungen sind überflüssig
+
+Solution
+========
+"Absence of evidence of harm is not the same as evidence of absence of harm" (Stirling 2010). Ob weiter geforscht oder vorgesorgt werden soll, hängt davon ab, wie gross und wie umkehrbar ein möglicher Schaden wäre.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Fehlende Belege für einen Schaden sind kein Beleg für Unschädlichkeit.
+* Falsch: Auch das lässt sich aus der Aussage nicht ableiten.
+* Falsch
+
+Meta-information
+================
+exname: Fehlende Belege
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

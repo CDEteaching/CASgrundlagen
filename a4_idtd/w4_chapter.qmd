@@ -1,0 +1,99 @@
+---
+title: "W4 Ausblick: inter- und transdisziplinär arbeiten"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+Nach diesem Kapitel können Sie
+
+- in wenigen Sätzen erklären, was Nachhaltigkeitswissenschaft von klassischer Forschung unterscheidet,
+- multi-, inter- und transdisziplinäres Arbeiten voneinander abgrenzen,
+- für Ihre eigene Challenge bestimmen, wessen Wissen Sie brauchen.
+:::
+
+## Einstieg {.unnumbered}
+
+Wer müsste in Rebmatt am Tisch sitzen, damit der Pilotsommer gelingt? Die Verkehrsplanerin, die Verkehrsflüsse modelliert. Ein Ökonom, der Umsätze im Detailhandel auswertet. Eine Soziologin, die versteht, warum "Parkplatz vor der Tür" für viele mehr ist als ein Parkplatz. Aber auch die Ladenbesitzerin, die weiss, wann ihre Kundschaft kommt, der Busfahrer, die Mieter:innen im Zentrum und der Jugendklimarat.
+
+Kapitel W1 hat gezeigt, dass sich wissenschaftliches Wissen und Praxiswissen ergänzen. Dieses letzte Kapitel fragt: Wie lässt sich diese Ergänzung organisieren? **Wen brauchen Sie, um Ihre Challenge zu bearbeiten?**
+
+## W4.1 Nachhaltigkeitswissenschaft in Kürze
+
+> "A new field of sustainability science is emerging that seeks to understand the fundamental character of interactions between nature and society." [@katesSustainabilityScience2001, S. 641]
+
+Um die Jahrtausendwende etablierte sich die **Nachhaltigkeitswissenschaft** (*sustainability science*) als eigenes Forschungsfeld. Sie ist keine Disziplin mit eigenen Theorien und Methoden, sondern eher eine Arena, in der sich "Wissenschaft, Praxis und Visionen" mit Beiträgen aus Natur-, Wirtschafts- und Sozialwissenschaften treffen [@martensSustainabilityScienceFiction2006, S. 38, übersetzt]. Sie unterscheidet sich in zweifacher Hinsicht von traditioneller Forschung.
+
+Erstens folgt sie keinem rein innerwissenschaftlichen Programm, sondern der normativen Idee der Nachhaltigkeit. @gibbonsNewProductionKnowledge2010 haben diesen Wandel (erstmals 1994) als Übergang von "Mode 1" zu "Mode 2" der Wissensproduktion beschrieben (@tbl-mode).
+
+| Mode 1 | Mode 2 |
+|:--|:--|
+| akademisch | akademisch und gesellschaftlich |
+| disziplinär | inter- und transdisziplinär |
+| technokratisch | partizipativ |
+| gewiss | unsicher |
+| vorhersagend | erkundend |
+
+: Merkmale von Mode-1- und Mode-2-Wissensproduktion. Quelle: Eigene Darstellung nach @gibbonsNewProductionKnowledge2010. {#tbl-mode}
+
+Zweitens ist sie weder reine Grundlagenforschung noch reine angewandte Forschung. @clarkSustainabilityScienceRoom2007 spricht von anwendungsinspirierter Grundlagenforschung (*use-inspired basic research*): Sie will Neues verstehen und zugleich zur Lösung von Problemen beitragen.
+
+Dafür braucht es verschiedene Arten von Wissen: Wissen darüber, wie ein System funktioniert, wohin es sich entwickeln soll und wie der Wandel gestaltet werden kann. Kapitel 3 hat das Zielwissen bereits angesprochen. Mit den drei Wissensarten arbeiten wir an den Präsenztagen weiter.
+
+## W4.2 Multi-, inter- und transdisziplinär
+
+"Sustainability is \[...\] inherently transdisciplinary", halten @stockDefiningTermsIntegrated2011 [S. 1091] fest. Was heisst das? Die Begriffe beschreiben Stufen der Zusammenarbeit. Das folgende Video erklärt sie mit Bildern aus der Küche (englisch):
+
+{{< video https://youtu.be/KnVWoymu4kI >}}
+
+- **Multidisziplinär** (ein Teller mit verschiedenen Speisen): Mehrere Disziplinen untersuchen denselben Gegenstand, jede mit ihren eigenen Theorien und Methoden. Es entsteht ein vielschichtiges Bild, aber keine gemeinsame Synthese.
+- **Interdisziplinär** (eine Suppe): Die Disziplinen tauschen sich aus, entwickeln ein gemeinsames Problemverständnis und einen gemeinsamen Ansatz. Ihre Grenzen werden überschritten, aber nicht aufgehoben.
+- **Transdisziplinär** (ein Kuchen): Zusätzlich wirken Akteur:innen aus der Praxis mit, und zwar von der Problemdefinition bis zur Lösung. Ihr Wissen ist kein Zusatz, sondern Teil der Wissensproduktion. Fragen entstehen aus gesellschaftlicher Relevanz, nicht nur aus der wissenschaftlichen Tradition, und die Arbeit will reale Systeme mitgestalten.
+
+Warum der Aufwand? Forschung ohne Einbettung in ihr Umfeld kann gute Ergebnisse liefern und trotzdem nichts verändern. Umgekehrt bleibt Praxis ohne Abstand und Methode leicht in ihren Routinen gefangen. In der transdisziplinären Zusammenarbeit treffen beide aufeinander, mit allen Reibungen, die das mit sich bringt: unterschiedliche Sprachen, Zeithorizonte, Interessen und Vorstellungen davon, was als gutes Wissen gilt (Kapitel W1).
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw4-2a.Rmd", "quiz/qw4-2b.Rmd"), n = 1)
+```
+
+## W4.3 Beispiel: Wie wird eine Region klimaneutral?
+
+2019 setzte sich die Regionalkonferenz Oberland-Ost das Ziel, die Region in Richtung Klimaneutralität zu entwickeln. Um es umzusetzen, startete ein partizipativer [Strategieprozess](https://www.cde.unibe.ch/forschung/projekte/lokale_energie_transitions_experimente_fuer_eine_klimaneutrale_gesellschaft/index_ger.html). Vertreter:innen der öffentlichen Hand, von Vereinen und Verbänden, aus Tourismus, Mobilität, Energieversorgung, Privatwirtschaft sowie Land- und Forstwirtschaft erarbeiteten eine gemeinsame Vision und Transitionspfade, also die Schritte, die zur Vision führen. Dazu skizzierten sie erste Transitionsexperimente, zum Beispiel die Unterstützung von Biogasanlagen bei Landwirt:innen. Das Ergebnis ist eine [Transitions-Agenda](https://www.cde.unibe.ch/unibe/portal/fak_naturwis/g_dept_kzen/b_cde/content/e65013/e542846/e1024667/e1385713/e1385714/BroschureKlimaneutraleRegionOberland-Ost_ger.pdf).
+
+Initiiert, begleitet und erforscht wurde der Prozess von einem CDE-Team aus Psychologie, Geografie und Kommunikationswissenschaft, zusammen mit regionalen Behörden. Die Forschenden identifizierten die wichtigen Akteure, moderierten die Workshops und befragten die Bevölkerung, ob sie die Vision unterstützt. Die Ergebnisse der Befragung flossen in den Strategieprozess zurück. Das Projekt wurde vom Bundesamt für Energie finanziert und von der Wyss Academy for Nature sowie dem Kanton Bern mitfinanziert.
+
+![Vision einer klimaneutralen Region Oberland-Ost. Illustration: Samuel Bucheli, CDE.](images/oberland_ost_vision.png){#fig-oberland-ost}
+
+Achten Sie auf die Rollen: Die Forschenden haben nicht die Lösung geliefert. Sie haben einen Prozess gestaltet, in dem regionales Praxiswissen und wissenschaftliches Wissen zusammenkamen, und diesen Prozess zugleich untersucht.
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Wen brauche ich für meine Challenge?
+
+1. Listen Sie alle Akteur:innen auf, die zur Analyse Ihrer Challenge oder zu Lösungen beitragen könnten: in Ihrer Organisation, bei Partnern, in der Verwaltung, in der Zivilgesellschaft.
+2. Welche wissenschaftlichen Disziplinen hätten etwas beizutragen?
+3. Was bringt jede dieser Gruppen ein: Wissen darüber, wie das System funktioniert, wohin es gehen soll, oder wie der Wandel gelingen kann?
+4. Wer fehlt bisher in Ihren Überlegungen, und warum?
+
+Der Text von @vilsmaierTransdisziplinaereForschung2014 hilft bei der Bearbeitung. Bringen Sie Ihre Liste an die Präsenztage mit.
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/qw4-1a.Rmd", "quiz/qw4-3a.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- Vilsmaier, U. & Lang, D. J. (2014). Transdisziplinäre Forschung. In H. Heinrichs & G. Michelsen (Hrsg.), *Nachhaltigkeitswissenschaften* (S. 87-113). Springer. Gut lesbare Einführung auf Deutsch.
+- Die [td-net toolbox](https://naturwissenschaften.ch/co-producing-knowledge-explained/methods/td-net_toolbox) der Akademien der Wissenschaften Schweiz stellt Methoden für die Zusammenarbeit von Wissenschaft und Praxis vor, mit Anleitungen zum Ausprobieren.
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Damit haben Sie das e-Skript zum wissenschaftlichen Arbeiten abgeschlossen. An den Präsenztagen arbeiten wir mit Ihren Challenges weiter, auch mit den Wissensarten und mit Methoden, um verschiedene Perspektiven an einen Tisch zu bringen.
+:::

@@ -1,0 +1,115 @@
+---
+title: "0 Orientierung"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+**Zeitbedarf:** ca. 15 Minuten
+
+Nach diesem Kapitel
+
+- wissen Sie, was Sie in den Kapiteln 1 bis 6 erwartet und wie die Kapitel aufgebaut sind,
+- wissen Sie, wie Sie Ihre Zeit je nach Vorwissen einteilen können,
+- kennen Sie die Gemeinde Rebmatt, die Sie durch das e-Learning begleitet.
+:::
+
+## Warum dieses e-Learning? {.unnumbered}
+
+An der Kick-off Retraite haben Sie eine Challenge aus Ihrer Praxis formuliert: eine Situation, in der Sie etwas in Richtung Nachhaltigkeit bewegen wollen und an Grenzen stossen. Im Verlauf des CAS werden Sie diese Challenge analysieren, Handlungsoptionen entwickeln und Ihre eigene Rolle klären.
+
+Dafür braucht es eine gemeinsame Sprache. Was meinen wir, wenn wir von Nachhaltigkeit sprechen? Warum reichen Effizienz und gute Berichte nicht aus? Was unterscheidet Transformation von Veränderung? Wie hängen Systeme, Macht und Unsicherheit damit zusammen? Das e-Learning baut diese Begriffe auf, damit wir an den Präsenztagen vom 28. bis 30. April 2027 nicht mehr erklären müssen, sondern diskutieren und anwenden können.
+
+## Was Sie erwartet {.unnumbered}
+
+| Kapitel | Leitfrage |
+|---|---|
+| **1 Nachhaltigkeit: Herkunft und Debatten** | Woher kommt der Begriff, und warum können sich alle auf ihn berufen? |
+| **2 Warum "besser" nicht reicht** | Warum führen Effizienz und Kreislaufwirtschaft allein nicht ans Ziel? |
+| **3 Transformation als Bezugsrahmen** | Was ist Transformation, und wie lässt sich grundlegender Wandel erklären? |
+| **4 Systeme, Pfade, Zielkonflikte** | Warum verpuffen gut gemeinte Massnahmen, und warum lässt sich nicht alles gleichzeitig haben? |
+| **5 Macht, Politik, Konflikt** | Wer setzt sich durch, und warum ist die sichtbarste Macht selten die wichtigste? |
+| **6 Unsicherheit als Normalfall** | Wie handelt man verantwortungsvoll, wenn niemand sicher weiss, was passiert? |
+
+Die Kapitel bauen aufeinander auf. Wir empfehlen, sie in dieser Reihenfolge zu bearbeiten.
+
+### So sind die Kapitel aufgebaut
+
+Jedes Kapitel hat dieselben Bausteine:
+
+- **Einstieg:** eine Szene aus Rebmatt, oft mit einer Frage zum Nachdenken.
+- **Was wissen Sie schon?** Drei Fragen zum Vorwissen, eingeklappt. Öffnen Sie sie, wenn Sie prüfen möchten, welche Abschnitte Sie überfliegen können.
+- **Kerntext** mit kurzen Videoclips aus Vorlesungen des CDE. Alle Clips haben Untertitel, die Sie im Player einschalten können.
+- **Fallschritt Rebmatt:** eine Aufgabe zum Fall. Ein Lösungsvorschlag ist eingeklappt. Versuchen Sie es zuerst selbst.
+- **Reflexion:** Fragen zu Ihrer eigenen Challenge.
+- **Selbsttest:** einige Fragen zur Kontrolle. Die Antworten werden nicht gespeichert und nicht bewertet.
+- **Weiterlesen:** Texte für alle, die ein Thema vertiefen möchten.
+
+### Die farbigen Kästen
+
+Farbe und Symbol eines Kastens zeigen, wofür er steht. Kästen mit einem Pfeil rechts sind eingeklappt: Ein Klick auf den Titel öffnet sie.
+
+::: {.callout-legend}
+| | Kasten | Wofür | Beispiele |
+|:-:|:--|:--|:--|
+| <i class="bi bi-compass" style="color:#003A70"></i> | **Orientierung** (blau) | Wo Sie stehen und wie es weitergeht | In diesem Kapitel, Was wissen Sie schon?, Wie es weitergeht |
+| <i class="bi bi-lightbulb" style="color:#869E2F"></i> | **Mitdenken** (grün) | Hier sind Sie gefragt | Gedankenexperiment, Kurz innehalten, Übung, Ihre eigene Challenge |
+| <i class="bi bi-check2-circle" style="color:#3F8585"></i> | **Lösungsvorschlag** (petrol, eingeklappt) | Eine mögliche Antwort zum Vergleich, erst nach dem eigenen Versuch öffnen | Lösungsvorschlag zum Fallschritt |
+| <i class="bi bi-book" style="color:#6B685F"></i> | **Vertiefung und Beispiel** (grau) | Ergänzt den Kerntext; eingeklappte Kästen sind freiwillig | Beispiel, Exkurs, Rebmatt, Aus der Forschung am CDE |
+| <i class="bi bi-search" style="color:#E54D23"></i> | **Kritisch betrachtet** (orange) | Grenzen eines Modells und Gegenpositionen | Grenzen des Modells, Eine Perspektive unter mehreren |
+:::
+
+::: {.callout-note}
+## Ihr Lernpfad
+
+Die Teilnehmenden des CAS kommen aus Verwaltung, Unternehmen, NGOs und Bildung, mit ganz unterschiedlichem Vorwissen. Rechnen Sie mit ein bis drei Tagen, je nachdem, wie vertraut Ihnen die Themen sind. Die Fragen unter **"Was wissen Sie schon?"** zu Beginn jedes Kapitels helfen Ihnen, Ihre Zeit gut einzuteilen:
+
+- **Alle drei Antworten richtig:** Die Grundlagen kennen Sie. Überfliegen Sie die Abschnitte, die im Kapitel genannt werden, und investieren Sie die gewonnene Zeit in Kapitel, die für Sie neu sind.
+- **Eine oder mehrere Antworten falsch:** Arbeiten Sie das Kapitel sorgfältig durch.
+- **In jedem Fall:** Bearbeiten Sie den Fallschritt und die Reflexionsfragen. Darauf bauen die Präsenztage auf.
+
+Wenn ein Thema für Ihre Challenge besonders wichtig ist, lesen Sie zusätzlich einen der Texte unter "Weiterlesen".
+:::
+
+## Willkommen in Rebmatt {.unnumbered}
+
+Rebmatt ist erfunden, aber nicht unrealistisch. Viele Schweizer Gemeinden, Unternehmen und Organisationen werden sich darin wiedererkennen.
+
+::: {.callout-note}
+## Steckbrief Rebmatt
+
+- **Einwohner:innen:** rund 12'000, davon rund ein Viertel ohne Schweizer Pass
+- **Lage:** Mittelland, Autobahnanschluss seit den 1970er-Jahren, Einkaufszentrum am Ortsrand
+- **Zentrum:** Die Hauptstrasse ist eine Kantonsstrasse mit viel Durchgangsverkehr. Viele Läden sind in den letzten Jahrzehnten verschwunden. Der Bus fährt im Halbstundentakt.
+- **Nachhaltigkeit:** Seit 2019 eine Klimastrategie mit dem Ziel netto null bis 2040, das Label Energiestadt, eine jährliche CO₂-Bilanz und ein Nachhaltigkeitsbericht mit 42 Indikatoren
+- **Zivilgesellschaft:** ein aktiver Gewerbeverein, ein Jugendklimarat, ein Repair-Café im alten Feuerwehrmagazin
+:::
+
+![Rebmatt 2026: eine schematische Übersicht.](figures/rebmatt_2026.png){#fig-rebmatt-2026 fig-alt="Schematische Karte der fiktiven Gemeinde Rebmatt. Oben eine Autobahn mit Anschluss, daneben ein Einkaufszentrum mit grossem Parkplatz. Die Hauptstrasse, eine Kantonsstrasse mit vielen Autos, führt vom Anschluss quer durch das Zentrum. Im Zentrum Läden, von denen einige leer stehen, Wohnblöcke einer Pensionskasse, das Gemeindehaus und eine Bushaltestelle mit Halbstundentakt. Ausserhalb ein Schulhaus mit Solarpanels, ein Wohnquartier, ein Repair-Café im alten Feuerwehrmagazin, ein Bach, Hochstammobstgärten und ein Rebberg. Ein Pfeil zeigt Pendel- und Durchgangsverkehr."}
+
+Rebmatt macht vieles richtig und kommt trotzdem kaum voran. Warum das so ist, werden Sie Kapitel für Kapitel genauer verstehen. Im Fall übernehmen Sie die Rolle der **Gemeinderätin für Umwelt und Verkehr**. Ihnen begegnen unter anderem diese Figuren. Die Icons tauchen in den Kapiteln wieder auf:
+
+| | Wer | Worum es ihnen geht |
+|:-:|---|---|
+| ![](figures/figur_sie.png){width=44px fig-alt="Icon: Person mit Blatt"} | **Sie: Gemeinderätin für Umwelt und Verkehr** | Wollen Rebmatt auf Kurs netto null bringen und brauchen dafür Mehrheiten. |
+| ![](figures/figur_praesident.png){width=44px fig-alt="Icon Der Gemeindepräsident"} | **Der Gemeindepräsident** | Will Rebmatt als fortschrittliche Gemeinde zeigen, aber keine Abstimmung verlieren. |
+| ![](figures/figur_bauverwaltung.png){width=44px fig-alt="Icon Die Leiterin der Bauverwaltung"} | **Die Leiterin der Bauverwaltung** | Kennt die Pläne, Reglemente und Gutachten, und deren Grenzen. |
+| ![](figures/figur_gewerbe.png){width=44px fig-alt="Icon Der Präsident des Gewerbevereins"} | **Der Präsident des Gewerbevereins** | Sorgt sich um die Läden im Zentrum und um Parkplätze für die Kundschaft. |
+| ![](figures/figur_jugend.png){width=44px fig-alt="Icon Der Jugendklimarat"} | **Der Jugendklimarat** | Will, dass Rebmatt schneller handelt. Die meisten Mitglieder dürfen noch nicht abstimmen. |
+| ![](figures/figur_tiefbau.png){width=44px fig-alt="Icon Das kantonale Tiefbauamt"} | **Das kantonale Tiefbauamt** | Ist für die Hauptstrasse zuständig, nicht die Gemeinde. |
+| ![](figures/figur_pk.png){width=44px fig-alt="Icon Eine Pensionskasse"} | **Eine Pensionskasse** | Besitzt viele Wohnungen im Zentrum und muss Rendite für ihre Versicherten erwirtschaften. |
+| ![](figures/figur_pendler.png){width=44px fig-alt="Icon Die Pendler:innen"} | **Die Pendler:innen** | Fahren täglich durch das Zentrum, wohnen aber meist anderswo. |
+
+::: {.callout-warning}
+## Eine Bemerkung zur Haltung
+
+Nachhaltigkeit und Transformation sind keine neutralen Begriffe. Was als Problem gilt und welche Lösung als gut, hängt von Werten und Interessen ab. Dieses e-Learning stellt verschiedene Positionen vor und kennzeichnet, wo eine Darstellung eine Perspektive unter mehreren ist. Sie müssen nicht allem zustimmen. Wichtig ist, dass Sie Ihre eigene Position begründen können.
+:::
+
+## Und dann? {.unnumbered}
+
+Am Ende jedes Kapitels finden Sie Reflexionsfragen zu Ihrer Challenge. Notieren Sie Ihre Antworten in Stichworten, wo und wie Sie möchten. Abgegeben wird nichts, aber die Notizen sind Ihr Material für die Präsenztage.
+
+Wenn Sie die Kapitel 1 bis 6 bearbeitet haben, lösen Sie den kurzen Abschlusstest auf ILIAS. Damit ist das e-Learning abgeschlossen. Daneben gibt es ein kurzes e-Skript zum wissenschaftlichen Arbeiten (Kapitel W1 bis W4). Es frischt Grundlagen auf und zeigt, wie wir im CAS mit Wissen und Quellen arbeiten.
+
+Beginnen Sie mit Kapitel 1. Dort beruft sich ganz Rebmatt auf einen Satz, dem niemand widersprechen würde.

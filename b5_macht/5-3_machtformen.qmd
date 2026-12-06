@@ -1,0 +1,38 @@
+## 5.3 Macht in Transformationen
+
+### Macht bewahrt, Macht erneuert
+
+Im Alltag denken wir Macht oft als etwas, das man *hat* und für beliebige Zwecke einsetzen kann. Flor Avelino schlägt eine andere Sicht vor. Macht ist die Fähigkeit (oder Unfähigkeit) von Akteur:innen, Ressourcen und Institutionen zu mobilisieren, um ein Ziel zu erreichen. Und die Fähigkeit, Bestehendes zu erhalten, ist etwas anderes als die Fähigkeit, Neues zu schaffen [@avelinoPowerSustainabilityTransitions2017]. Sie unterscheidet drei Arten:
+
+| Macht | Was sie leistet | Beispiel |
+|---|---|---|
+| **Bewahrende Macht** (*reinforcive*) | Bestehende Strukturen und Institutionen erhalten und reproduzieren | Ein Baureglement mit Mindestzahl an Parkplätzen wird bei jedem Neubau angewendet. |
+| **Innovative Macht** (*innovative*) | Neue Ressourcen schaffen: Technologien, Angebote, Ideen, Erzählungen | Ein Carsharing-Verein macht das eigene Auto für einige Haushalte überflüssig. |
+| **Transformative Macht** (*transformative*) | Neue Strukturen und Institutionen schaffen: Gesetze, Infrastrukturen, Leitbilder | Eine Gemeinde führt Höchstzahlen statt Mindestzahlen für Parkplätze ein. |
+
+Diese Unterscheidung lässt sich direkt mit der Multi-Level-Perspektive aus Kapitel 3 verbinden. Avelino beschreibt das **Regime** als den Ort, an dem kollektiv bewahrende Macht ausgeübt wird, und die **Nische** als den Ort innovativer Macht. Transformative Macht entsteht dort, wo Nischen stark genug werden, um Strukturen umzubauen. Damit wird sichtbar, was in der MLP leicht verschwindet: Auch die Stabilität des Regimes wird von Menschen hergestellt, jeden Tag.
+
+### Vereinnahmung
+
+Innovative Macht kann ungewollt bewahrende Macht stärken. Avelinos Beispiel ist das Elektroauto. Es weicht vom Benzinauto ab und ist insofern eine Nischeninnovation. Zugleich kann es das bestehende Regime stabilisieren: Der individuelle Autoverkehr mit seinen Strassen, Parkplätzen und Siedlungsmustern bleibt, nur der Antrieb ändert sich [@avelinoPowerSustainabilityTransitions2017]. Man spricht von **Vereinnahmung**: Das Regime übernimmt die Teile einer Innovation, die zu ihm passen, und lässt den Rest in der Nische.
+
+### Ermächtigung und Entmachtung
+
+Wer Transformation fördern will, spricht gern von *Empowerment*: Bürger:innen, Initiativen oder Gemeinden sollen befähigt werden, selbst etwas zu bewegen. @avelinoTransformativeSocialInnovation2019 untersuchen, was solche Ermächtigung ausmacht, und nennen vier Elemente. Menschen fühlen sich ermächtigt, wenn sie den Eindruck haben,
+
+- etwas bewirken zu können (*impact*),
+- etwas gut zu können (*competence*),
+- etwas Sinnvolles zu tun (*meaning*),
+- selbst entscheiden zu können (*choice*).
+
+Zugleich warnen sie: Ermächtigung hat immer eine Schattenseite. Wer die einen ermächtigt, entmachtet oft andere. Programme, die Menschen ermächtigen sollen, setzen häufig voraus, dass diese schon über Zeit, Wissen und Netzwerke verfügen. Und in ihren Fallstudien zu Zeitbanken, Genossenschaftsbanken und Netzwerken sozialer Unternehmer:innen zeigt sich eine wiederkehrende Sorge: Soziale Innovation wird von der Politik vereinnahmt, um den Abbau öffentlicher Leistungen zu rechtfertigen. Die Freiwilligen sollen übernehmen, was der Staat nicht mehr finanziert.
+
+Für die Praxis heisst das: Wer eine Initiative fördert, sollte fragen, wer dadurch an Einfluss gewinnt, wer verliert, und ob die Förderung Verantwortung teilt oder abschiebt.
+
+::: {.callout-caution collapse="true"}
+## Aus der Forschung am CDE: Macht im Rohstoffabbau
+
+Das Projekt [Gouvernanz-Prozesse und Auswirkungen der Rohstoffindustrie in Madagaskar](https://www.cde.unibe.ch/forschung/projekte/gouvernanz_prozesse_und_auswirkungen_der_rohstoffindustrie_in_madagaskar/index_ger.html) (2020-2023) untersuchte die Machtverhältnisse rund um den Bergbau: wer Umwelt- und Sozialverträglichkeitsprüfungen prägt und welche Folgen die Projekte für ländliche und städtische Gemeinschaften haben. Dafür kombinierte das Team Satellitenbilder, Analysen sozialer Netzwerke und Interviews mit Landnutzenden und lokalen Akteuren.
+
+Mit dem Machtwürfel aus Abschnitt 5.2 gelesen: Viele Entscheidungen fallen in geschlossenen Räumen und auf der globalen Ebene, die Folgen tragen Menschen auf der lokalen Ebene, die selten eingeladen werden.
+:::

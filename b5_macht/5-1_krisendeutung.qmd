@@ -1,0 +1,26 @@
+## 5.1 Wer deutet die Krise?
+
+### Krisen sprechen nicht für sich selbst
+
+Eine Hitzewelle, ein Hochwasser oder ein neuer Bericht des Weltklimarats lösen nicht von selbst bestimmte Reaktionen aus. Zum politischen Thema werden sie erst, wenn sie als Symptome tiefer liegender Ursachen *gedeutet* werden. Und wie eine Krise gedeutet wird, entscheidet darüber, welche Massnahmen als angemessen gelten [@niederhauserEinleitungSozialoekologischeKrise2025, S. 16].
+
+Weil Menschen in unterschiedlichen Lagen stehen und unterschiedliche Interessen haben, deuten sie dieselbe Krise unterschiedlich. Die Krise wird so selbst zum "Terrain gesellschaftlicher Kämpfe".
+
+### Drei Deutungen
+
+@niederhauserEinleitungSozialoekologischeKrise2025 [S. 17f.] unterscheiden drei Deutungen. Sie erinnern an die Leitbilder aus Abschnitt 2.4: Die Anthropozän-Erzählung liegt nahe beim grünen Wachstum und bei der Grossen Transformation, die herrschaftskritische Deutung bei der Politischen Ökologie.
+
+| Deutung | Kernaussage | Was folgt daraus? |
+|---|---|---|
+| **Bezweifeln** | Die Krise existiert nicht oder wird übertrieben. | Keine Transformation nötig. Massnahmen gelten als Bevormundung. |
+| **Anthropozän-Erzählung** | Die Krise ist eine unbeabsichtigte Nebenfolge des Fortschritts, die sich innerhalb planetarer Grenzen bändigen lässt. | Vor allem technische Lösungen. Wachstum und Wirtschaftsweise bleiben unangetastet. |
+| **Herrschaftskritische Deutung** | Die Krise hat Verursachende und Profiteure. Sie wurzelt in Machtverhältnissen, etwa zwischen Kapital und Arbeit oder globalem Norden und Süden. | An diesen Ungleichheiten ansetzen. |
+
+Die herrschaftskritische Deutung macht auf etwas aufmerksam, das die Anthropozän-Erzählung leicht verdeckt: "Der Mensch" verursacht die Krise nicht gleichmässig. Das reichste Prozent der Weltbevölkerung war zwischen 1990 und 2019 für 16,9 % der globalen Treibhausgasemissionen verantwortlich, die ärmere Hälfte für 11,5 %. Diejenigen, die am wenigsten zur Krise beitragen, tragen zudem oft die grössten Folgen [@niederhauserEinleitungSozialoekologischeKrise2025, S. 14f.].
+
+::: {.callout-warning collapse="true"}
+## Eine Perspektive unter mehreren
+
+Die Autor:innen verstehen sich ausdrücklich als herrschaftskritisch. Ihre Typologie ist deshalb eine Positionierung, keine neutrale Übersicht. Auch die Anthropozän-Erzählung hat Stärken: Sie ist anschlussfähig an Politik und Wirtschaft und hat viel bewegt. Gemeinsam ist allen Lesarten die Einsicht: Wer bestimmt, wie eine Krise verstanden wird, bestimmt mit, was dagegen getan wird. Deutungsmacht ist Macht.
+:::
+

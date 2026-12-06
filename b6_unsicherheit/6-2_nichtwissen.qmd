@@ -1,0 +1,47 @@
+## 6.2 Was wir wissen und was nicht
+
+### Vier Felder des Wissens
+
+"Wir wissen zu wenig" ist selten eine präzise Diagnose. Es lohnt sich, genauer hinzuschauen, denn je nachdem, welche Art von Nichtwissen vorliegt, braucht es einen anderen Umgang. Ein einfaches Raster unterscheidet, ob wir etwas wissen oder nicht wissen, und ob wir uns dessen bewusst sind oder nicht. Die Vorlesung führt es ein (2:55 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k6_wissen.mp4" type="video/mp4">
+  <track kind="captions" src="media/k6_wissen.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+| | Was es ist | Beispiel Klima | Beispiel Rebmatt | Umgang |
+|---|---|---|---|---|
+| **Gewusstes Wissen** (*known knowns*) | Gesichertes Wissen | Die Erde erwärmt sich, und der Mensch ist die Ursache. | Auf der Hauptstrasse fahren an Werktagen rund 9000 Fahrzeuge. | Handeln. Mehr Wissen ändert hier wenig. |
+| **Gewusstes Nichtwissen** (*known unknowns*) | Wir kennen die Frage, aber nicht die Antwort. | Ob und wann die grosse Atlantikströmung (AMOC) einen Kipppunkt erreicht. | Was eine Begegnungszone mit dem Umsatz der Läden macht. | Forschen, messen, erproben. Bei hohem Schadenspotenzial: vorsorgen (Abschnitt 6.3). |
+| **Ungewusstes Wissen** (*unknown knowns*) | Annahmen und Denkmodelle, die unser Handeln leiten, ohne dass wir sie bemerken. | Die Vorstellung, dass Wachstum selbstverständlich ist. | "Unsere Kundschaft kommt mit dem Auto." Gezählt hat das noch niemand. | Annahmen sichtbar machen und prüfen. Das Eisbergmodell aus Kapitel 4 hilft. |
+| **Ungewusstes Nichtwissen** (*unknown unknowns*) | Wir wissen nicht einmal, welche Fragen wir stellen müssten. | Unerwartete Rückkopplungen, siehe Clip unten. | Wer hätte 2019 vorausgesagt, dass eine Pandemie das Pendeln dauerhaft verändert? | Lässt sich nicht erforschen, nur abfedern: aufmerksam bleiben, umkehrbar entscheiden, Vielfalt erhalten. |
+
+Das dritte Feld wird oft übersehen und ist für die Praxis besonders wichtig. Wir brauchen Vereinfachungen und Gewohnheiten, sonst könnten wir kaum handeln. Problematisch wird es, wenn ungeprüfte Annahmen wichtige Entscheidungen prägen. In Rebmatt ist die Überzeugung, dass die Kundschaft mit dem Auto kommt, ein solches ungewusstes Wissen: Sie fühlt sich wie Wissen an, ist aber eine Annahme.
+
+Das vierte Feld lässt sich per Definition erst im Rückblick füllen. Ein Beispiel aus der Klimaforschung zeigt, wie eine gut gemeinte Regel unerwartete Folgen hatte (2:05 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k6_unbekannt.mp4" type="video/mp4">
+  <track kind="captions" src="media/k6_unbekannt.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+### Risiko ist nur ein Sonderfall
+
+Der Wissenschaftsforscher Andy Stirling, dem Sie in Kapitel 5 begegnet sind, schlägt eine zweite Unterscheidung vor [@stirlingKeepItComplex2010]. Er fragt: Wissen wir, *welche* Folgen möglich sind? Und wissen wir, *wie wahrscheinlich* sie sind? Daraus ergeben sich vier Zustände unvollständigen Wissens:
+
+| | **Mögliche Folgen: klar** | **Mögliche Folgen: unklar oder umstritten** |
+|---|---|---|
+| **Wahrscheinlichkeiten: bekannt** | **Risiko.** Man kann rechnen. *Rebmatt:* Wie sich Tempo 20 auf die Zahl der Unfälle auswirkt, lässt sich aus Erfahrungen anderer Orte recht gut abschätzen. | **Mehrdeutigkeit.** Man ist sich nicht einig, was als Nutzen oder Schaden zählt. *Rebmatt:* Was ist ein "lebendiges Zentrum"? Mehr Umsatz, mehr Aufenthaltsqualität, mehr Ruhe? |
+| **Wahrscheinlichkeiten: unbekannt** | **Unsicherheit.** Die möglichen Folgen sind bekannt, ihre Wahrscheinlichkeit nicht. *Rebmatt:* Der Umsatz kann sinken, gleich bleiben oder steigen. | **Unwissen.** Weder Folgen noch Wahrscheinlichkeiten sind bekannt. *Rebmatt:* Folgen, an die heute niemand denkt. |
+
+Stirlings Pointe: Nur im ersten Feld passt die klassische Risikoanalyse. In der Praxis wird trotzdem fast jedes Problem so behandelt, als liesse es sich berechnen. Stirling spricht vom Versuch, jedes Problem als "risk nail" zu behandeln, "to be reduced by a probabilistic hammer" [@stirlingKeepItComplex2010, S. 1030]. Das erzeugt Scheinsicherheit. Für die anderen drei Felder gibt es passendere Methoden:
+
+- bei **Unsicherheit**: Szenarien, Sensitivitätsanalysen, Entscheidungsregeln (etwa: Welche Option bereuen wir im schlechtesten Fall am wenigsten?),
+- bei **Mehrdeutigkeit**: Beteiligung und Aushandlung, weil unterschiedliche Perspektiven zu unterschiedlichen, gleichermassen begründeten Antworten führen,
+- bei **Unwissen**: Beobachtung, Umkehrbarkeit, Flexibilität und Vielfalt.
+
+Ein Satz von Stirling eignet sich als Merksatz für jede Sitzung, in der jemand sagt, es gebe "keine Hinweise" auf ein Problem: "absence of evidence of harm is not the same as evidence of absence of harm" [@stirlingKeepItComplex2010, S. 1030]. Dass niemand einen Schaden nachgewiesen hat, heisst nicht, dass es keinen gibt.

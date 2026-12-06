@@ -1,0 +1,29 @@
+# Willkommen {.unnumbered}
+
+Das e-Learning ist Teil 1 von **Modul 1 (Grundlagen)** des CAS Nachhaltigkeitstransformation am [Centre for Development and Environment (CDE)](https://www.cde.unibe.ch/) der Universität Bern. Es baut Wissen auf. Die Präsenztage vertiefen, diskutieren und wenden an.
+
+## Lernziele
+
+Nach dem e-Learning können Sie
+
+- erklären, warum inkrementelle Verbesserungen nicht ausreichen, und Transformation als nicht linearen, umkämpften Prozess verstehen,
+- systemische Zusammenhänge, Pfadabhängigkeiten und Zielkonflikte erkennen und benennen,
+- Macht und Politik als festen Bestandteil jeder Transformation einordnen,
+- Unsicherheit und Nichtwissen als Normalfall von Transformationsprozessen verstehen,
+- grundlegende Standards wissenschaftlichen Arbeitens auffrischen und wissen, wie wir im CAS mit Wissen und Quellen arbeiten.
+
+## Zwei e-Skripte und ein roter Faden
+
+**Nachhaltigkeit und Transformation** (Kapitel 0-6) ist das Haupt-e-Skript. Ein durchgehender Fall begleitet Sie: die fiktive Schweizer Gemeinde Rebmatt, die seit Jahren vieles richtig macht und trotzdem kaum vorankommt. In jedem Kapitel betrachten Sie Rebmatt mit einem neuen Blick. Zwischendurch richten Sie denselben Blick auf Ihre eigene Challenge aus der Kick-off Retraite. Ihre Notizen dazu bringen Sie an die Präsenztage mit.
+
+**Wissenschaftliches Arbeiten** (Kapitel W1-W4) ist ein kurzes e-Skript zur Auffrischung. Es zeigt, wie wir im CAS mit wissenschaftlichem Wissen, Praxiswissen und Quellen arbeiten, wenn Sie Lösungen und Ansätze für konkrete Aufgaben in Ihrer Organisation erarbeiten.
+
+## Wie Sie vorgehen
+
+Beginnen Sie mit [Kapitel 0](b0_orientierung/0_chapter.qmd). Dort erfahren Sie, wie die Kapitel aufgebaut sind, wie Sie Ihre Zeit je nach Vorwissen einteilen (ein bis drei Tage) und wer in der Gemeinde Rebmatt lebt. Kapitel 0 erklärt auch, wie das e-Learning mit dem Abschlusstest auf ILIAS endet.
+
+## Lizenz und Zitierhinweis
+
+Dieses e-Learning ist eine offene Bildungsressource unter der Lizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de).
+
+Bader, C., Bieri, S., Müller, B., & Lundsgaard-Hansen, L. (2027). *Grundlagen der Nachhaltigkeitstransformation. e-Learning zu Modul 1 des CAS Nachhaltigkeitstransformation* \[Online-Lehrmittel\]. CDE, Universität Bern. Abgerufen von https://cdeteaching.github.io/CASgrundlagen/

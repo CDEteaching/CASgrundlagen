@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussagen zu Transformation als "moving target" und zu *unmaking* treffen zu?
+
+Answerlist
+----------
+* Jede Analyse einer Transformation erfasst nur einen Ausschnitt, deshalb sollte man Phase und Ebene offenlegen
+* Auch frühe Phasen wie Sichtbarwerden, Organisieren und Wissensaufbau gehören zur Transformation
+* Transformation heisst vor allem, neue Lösungen aufzubauen; Abbau ergibt sich dann von selbst
+* Lokale Veränderungen sind in grössere Strukturen eingebettet, die sie ermöglichen oder ausbremsen
+
+Solution
+========
+Transformation umfasst Aufbau und Abbau. Wer nur Neues schafft, riskiert, dass es zum Alten hinzukommt, statt es zu ersetzen. Abbau erzeugt Verlierer:innen und ist deshalb umkämpft.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Unmaking muss gezielt angegangen werden, etwa beim Abbau umweltschädlicher Subventionen.
+* Richtig
+
+Meta-information
+================
+exname: Moving target und Unmaking
+extype: mchoice
+exsolution: 1101
+exshuffle: TRUE

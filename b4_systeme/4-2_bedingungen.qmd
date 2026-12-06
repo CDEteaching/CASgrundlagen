@@ -1,0 +1,20 @@
+## 4.2 Die sechs Bedingungen von Systemwandel
+
+@kaniaWaterSystemsChange2018 haben das Eisbergdenken für die Praxis von Stiftungen, Verwaltungen und NGOs weiterentwickelt. Sie unterscheiden sechs Bedingungen, die ein soziales oder ökologisches Problem aufrechterhalten. Diese ordnen sie drei Ebenen zu, die von "gut sichtbar" bis "kaum sichtbar" reichen.
+
+| Ebene | Bedingung | Worum es geht | Rebmatt |
+|---|---|---|---|
+| **Strukturell** (explizit) | Politiken | Gesetze, Reglemente, Prioritäten | Parkplatzreglement, Strassenhoheit beim Kanton |
+| | Praktiken | Gewohnte Abläufe und Routinen in Organisationen | Verkehrsplanung rechnet mit Verkehrswachstum, Mitwirkung erst am Schluss |
+| | Ressourcenflüsse | Wohin Geld, Personal, Information fliessen | Strassenunterhalt im Budget fix, Veloweg-Projekte "nach Massgabe der Mittel" |
+| **Relational** (halb explizit) | Beziehungen und Verbindungen | Wer mit wem spricht, wer wem vertraut | Gewerbeverein und Jugendklimarat haben nie an einem Tisch gesessen |
+| | Machtdynamiken | Wer entscheidet, wer den Rahmen setzt | Gewerbeverein ist im Gemeinderat gut vernetzt, Mieter:innen im Zentrum sind kaum organisiert |
+| **Transformativ** (implizit) | Denkmodelle | Tief verankerte Annahmen und Werte | "Erreichbarkeit heisst Erreichbarkeit mit dem Auto" |
+
+Die Autor:innen betonen zwei Punkte. Erstens wirken die Ebenen aufeinander: Ein neues Reglement scheitert, wenn die Beziehungen fehlen, um es mitzutragen, und ein Denkmodell ändert sich leichter, wenn neue Praktiken es erfahrbar machen. Zweitens schauen Organisationen gerne auf die eigene Rolle *im* System, selten aber darauf, wie sie selbst Teil des Problems sind. Systemwandel beginnt daher oft bei der eigenen Organisation.
+
+::: {.callout-tip collapse="true"}
+## Kurz innehalten
+
+Denken Sie an eine Massnahme in Ihrem Arbeitsfeld, die nicht die erhoffte Wirkung hatte. Auf welcher der sechs Bedingungen hat sie angesetzt? Welche Bedingung blieb unberührt?
+:::

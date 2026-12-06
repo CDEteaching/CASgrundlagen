@@ -1,0 +1,28 @@
+Question
+========
+Brand und Bornemann bezeichnen sozial-ökologische Transformation als "kontingenten, offenen Entwicklungsprozess". Was folgt daraus?
+
+Answerlist
+----------
+* Transformation kann gelingen, aber ebenso gut scheitern und in Rückschritte münden
+* Transformation wird sich langfristig von selbst durchsetzen, weil sie notwendig ist
+* Transformation verläuft in klar vorhersehbaren Phasen
+* Transformation hängt allein von den Entscheidungen der nationalen Regierung ab
+
+Solution
+========
+Kontingent heisst: nicht notwendig, abhängig von Kräfteverhältnissen, Strukturen und unplanbaren Ereignissen. Der Ausgang ist offen.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Notwendigkeit garantiert nichts.
+* Falsch: Der Verlauf ist nicht linear und nicht vorhersehbar.
+* Falsch: Viele Ebenen und Akteure wirken zusammen.
+
+Meta-information
+================
+exname: Kontingenz
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

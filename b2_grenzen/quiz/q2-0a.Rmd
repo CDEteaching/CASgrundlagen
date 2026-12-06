@@ -1,0 +1,28 @@
+Question
+========
+Welche Massnahme ist ein Beispiel für die **Suffizienz**strategie?
+
+Answerlist
+----------
+* Eine Genossenschaft baut Wohnungen mit weniger Fläche pro Person und gemeinsam genutzten Räumen
+* Ein Betrieb ersetzt alte Motoren durch sparsamere
+* Eine Gemeinde stellt ihre Fernwärme auf Holz und Abwärme um
+* Ein Hersteller produziert Verpackungen aus vollständig rezyklierbarem Material
+
+Solution
+========
+Suffizienz fragt, wie viel wir für ein gutes Leben brauchen, und setzt bei Mengen, Konsum und Lebensweisen an.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das ist Effizienz.
+* Falsch: Das ist Konsistenz.
+* Falsch: Das ist Konsistenz.
+
+Meta-information
+================
+exname: Suffizienz
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

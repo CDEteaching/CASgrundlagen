@@ -1,0 +1,42 @@
+## 3.4 Transformation als bewegliches Ziel
+
+### Kein klarer Zielpunkt
+
+@decastroTransformationsSustainabilityProcesses2025 werten zahlreiche Fallstudien aus, von Landrechten in Konfliktgebieten bis zur Agrarpolitik in Deutschland. Ihr Fazit: Transformation ist ein *moving target*, ein bewegliches Ziel, das sich kaum festnageln lässt. Jede Analyse erfasst deshalb nur einen Ausschnitt. Umso wichtiger ist es, offenzulegen, welchen Ausschnitt man betrachtet. Die Autor:innen schlagen zwei Fragen vor: in welcher **Phase** und auf welcher **Ebene**?
+
+### In welcher Phase?
+
+Transformation verläuft nicht linear. Manches verändert sich schleichend, etwa Alltagsgewohnheiten, anderes bricht plötzlich ab, etwa wenn eine Technik verboten oder eine Subvention gestrichen wird. Rückkopplungen können Wandel beschleunigen oder bremsen.
+
+Die Forschung hat sich bisher vor allem auf die späten Phasen konzentriert, wenn neue Strukturen und Normen sichtbar werden. Für die Praxis sind die frühen Phasen mindestens so wichtig [@decastroTransformationsSustainabilityProcesses2025]:
+
+- **Vor der Transformation:** Ein Thema wird sichtbar, Menschen organisieren sich, bauen Wissen auf und beginnen zusammenzuarbeiten. Von aussen sieht das oft nach wenig aus.
+- **Keimzellen** (*seeds of transformation*): Neue Praktiken entstehen im Kleinen, zum Beispiel ein Repair-Café, eine Wohnbaugenossenschaft oder ein Pilotversuch.
+- **Widerstand und Durchhalten:** Auch wo sich nichts sichtbar verändert, kann es transformativ sein, wenn Gruppen unter schwierigen Bedingungen an Alternativen festhalten.
+
+Wer nur auf messbare Ergebnisse schaut, unterschätzt deshalb leicht, was in einer Gemeinde oder Organisation bereits in Bewegung ist.
+
+### Auf welcher Ebene?
+
+Transformation spielt sich auf mehreren Ebenen zugleich ab, von lokal bis global. Eine lokale Veränderung ist immer in grössere Strukturen eingebettet, die sie ermöglichen, beschleunigen oder ausbremsen können. Was auf einer Ebene als Fortschritt erscheint, kann auf einer anderen Kosten verursachen. Statt nur auf eine Ebene zu schauen, lohnt es sich, nach Verbindungen zu fragen: Wie kann eine lokale Veränderung auf andere Orte übergreifen? Welche kantonalen, nationalen oder globalen Strukturen setzen ihr Grenzen?
+
+Für eine Gemeinde wie Rebmatt ist das hoch relevant. Die Hauptachse ist eine Kantonsstrasse, die Pensionskasse als grosse Immobilieneigentümerin entscheidet nach eigenen Kriterien, und ein Teil der Emissionen entsteht in anderen Ländern. Der Spielraum der Gemeinde ist real, aber begrenzt.
+
+### Was enden muss
+
+Transformation wird meist als Aufbau von Neuem gedacht: neue Technologien, neue Angebote, neue Projekte. @feolaUnmakingSustainabilityTransformation2021 weisen darauf hin, dass dabei eine zweite Seite übersehen wird. Transformation heisst auch *unmaking*: Bestehendes, das nicht nachhaltig ist, gezielt abzubauen. Gemeint sind Infrastrukturen, Regeln, Subventionen, Routinen und Vorstellungen. In der deutschsprachigen Debatte spricht man auch von *Exnovation* (1:55 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k3_unmaking.mp4" type="video/mp4">
+  <track kind="captions" src="media/k3_unmaking.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+Die Frage "Was können wir abbauen?" ist unbequemer als die Frage "Was können wir Neues schaffen?". Abbau erzeugt Verlierer:innen, und die wehren sich. Hier kommen die konfliktorientierten Theorien aus Abschnitt 3.3 wieder ins Spiel. Wer nur Neues aufbaut, ohne Altes abzubauen, landet leicht bei dem, was Kapitel 2 beschrieben hat: Das Neue kommt zum Alten hinzu, statt es zu ersetzen.
+
+::: {.callout-warning collapse="true"}
+## Grenzen dieses Blicks
+
+Phasen und Ebenen sind analytische Hilfsmittel, keine Naturgesetze. Ob ein Repair-Café eine Keimzelle der Transformation ist oder eine Nische, die eine Nische bleibt, zeigt sich oft erst im Rückblick. Und wer nur "Keimzellen" sucht, kann sich an kleinen Erfolgen festhalten und die Frage nach Abbau und Macht vermeiden. Der Blick auf Phasen und Ebenen hilft vor allem, die eigene Rolle realistisch einzuschätzen: Was kann ich hier und jetzt bewegen, und was liegt ausserhalb meiner Reichweite?
+:::

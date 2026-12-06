@@ -1,0 +1,28 @@
+Question
+========
+Welcher Mechanismus stabilisiert einen Pfad **nicht**?
+
+Answerlist
+----------
+* Eine neue, günstigere Technologie wird verfügbar
+* Hohe versunkene Kosten in bestehende Infrastruktur
+* Normen und Reglemente, die auf die bestehende Technik zugeschnitten sind
+* Routinen und Identitäten, die mit der bestehenden Praxis verbunden sind
+
+Solution
+========
+Eine günstigere Alternative allein bricht einen Pfad oft nicht auf. Gerade das zeigt das Konzept des Lock-ins. Die übrigen drei Punkte sind typische Stabilisierungsmechanismen.
+
+Answerlist
+----------
+* Richtig: Das ist kein Stabilisierungsmechanismus.
+* Falsch
+* Falsch
+* Falsch
+
+Meta-information
+================
+exname: Pfad Stabilisierung
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

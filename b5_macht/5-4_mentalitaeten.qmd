@@ -1,0 +1,48 @@
+## 5.4 Mentalitäten und Transformationskonflikte
+
+### Weder Spaltung noch Konsens
+
+Klimaproteste, Heizungsstreit, Verbrenner-Aus: Transformation ist zum Gegenstand harter Auseinandersetzungen geworden. Wie diese zu deuten sind, ist umstritten. Die einen sehen eine Spaltung zwischen städtisch-akademischen und ländlich-konservativen Milieus, die anderen einen breiten Grundkonsens, der nur von gezielt geschürter Empörung überdeckt wird.
+
+Der Soziologe Dennis Eversberg und sein Team haben Ende 2021 in Deutschland 4000 Menschen befragt, um genauer hinzuschauen [@eversbergSozialoekologischeMentalitaetenIm2024]. Sie fragten nicht nach Meinungen zu Einzelfragen, sondern nach **Mentalitäten**: Grundhaltungen gegenüber sich selbst, anderen, der Gesellschaft und der Natur, die Menschen im Laufe ihres Lebens durch Erfahrung erwerben. Mentalitäten sind die Grundausstattung, mit der Menschen dem Wandel begegnen.
+
+### Drei Spektren
+
+Das Ergebnis ist weder eine einfache Spaltung noch ein Konsens, sondern eine spannungsreiche "Dreiecksbeziehung" zwischen drei grossen Spektren:
+
+| Spektrum | Anteil | Grundhaltung zur Transformation | Grundgefühl |
+|---|---|---|---|
+| **Ökosozial** | ca. 25 % | Befürwortet Transformation, vertraut auf Wissenschaft und demokratische Gestaltung | Zunehmend enttäuschtes Hoffen auf politische Impulse |
+| **Konservativ-steigerungsorientiert** | ca. 36 % | Definiert sich über Arbeit und Wohlstand. Hin- und hergerissen zwischen "wir brauchen Veränderung" und "wir wollen weiterleben wie bisher", zuletzt zunehmend zugunsten des Zweiten | Verunsichertes Festhaltenwollen am Gewohnten |
+| **Defensiv-reaktiv** | ca. 25 % | Erfahrung, machtlos zu sein und nicht gehört zu werden. Transformation erscheint als nächste Zumutung von "denen da oben" | Abwehr gegen einen Wandel, der als Entwertung des eigenen Lebens erlebt wird |
+
+Das sind keine festen Gruppen, und jedes Spektrum ist in sich vielfältig. Mentalitäten sind zwar stabil, aber welche Gemeinsamkeiten und Unterschiede als wichtig wahrgenommen werden, ist offen und politisch gestaltbar.
+
+@fig-mentalitaeten zeigt, wo die einzelnen Mentalitäten im sozialen Raum liegen. Nach oben steigt der soziale Status. Links beruht er eher auf Bildung, rechts eher auf Besitz. Das ökosoziale Spektrum findet sich vor allem bei Menschen mit hohem Status, der auf Bildung beruht, das defensiv-reaktive vor allem bei Menschen mit tiefem Status. Die beiden Achsen entsprechen den zwei Konfliktlinien, die im nächsten Abschnitt folgen.
+
+![Sozial-ökologische Mentalitäten im Raum der sozialen Positionen. Quelle: Eigene Darstellung nach @eversbergSozialoekologischeMentalitaetenIm2024 [S. 26]; Positionen aus der Originalabbildung übertragen.](figures/mentalitaeten.png){#fig-mentalitaeten width="85%" fig-alt="Streudiagramm mit zehn Mentalitäten. Horizontale Achse: Statusgrundlage eher Bildung (links) oder eher Besitz (rechts). Vertikale Achse: sozialer Status. Oben links das ökosoziale Spektrum mit ökosozialer Aktivbürgerlichkeit und progressiver Selbstverwirklichung. Rechts das konservativ-steigerungsorientierte Spektrum von liberalem Wachstumsoptimismus oben bis Öko-Konservatismus und harmonistischem Konformismus in der Mitte. Unten das defensiv-reaktive Spektrum mit Akquieszenz, instrumentellem Wachstumsindividualismus, regressiver Veränderungsaversion und zurückgezogener Notwendigkeit."}
+
+### Zwei Konfliktlinien
+
+Eversberg und Holz unterscheiden zwei Konflikte, die in der öffentlichen Debatte oft vermischt werden:
+
+- **Der Lebensweisekonflikt** verläuft zwischen Menschen, deren Einkommen und Lebensführung eher am Gemeinwesen hängen (öffentlicher Dienst, Bildung, Pflege, Kultur), und Menschen, deren Wohlstand eher an Besitz und Privatwirtschaft hängt. Gestritten wird über konkrete Veränderungen im Alltag: über Auto, Heizung, Ernährung, Wohnfläche. Das ist kein rein symbolischer Kulturkampf, sondern ein Streit, in dem materielle Interessen verhandelt werden.
+- **Der Abstraktionskonflikt** verläuft zwischen oben und unten. Wer an Entscheidungen beteiligt ist, erlebt Transformation als gestaltbar und chancenreich. Wer sich machtlos fühlt, erlebt Politik, Medien und Wissenschaft als Quelle immer neuer, abstrakter Zwänge. Transformation erscheint dann als eine weitere Welle von Zumutungen.
+
+Auffällig ist, was fehlt: Ein Verteilungskonflikt zwischen Arm und Reich findet in der Wahrnehmung der Befragten kaum statt. Ungleichheit wird gesehen, aber niemand glaubt, dass sich daran etwas ändern liesse.
+
+::: {.callout-caution collapse="true"}
+## Gilt das auch für die Schweiz?
+
+Die Daten stammen aus Deutschland. Die Schweiz unterscheidet sich in wichtigen Punkten: Die direkte Demokratie gibt mehr Menschen regelmässig das Gefühl, mitentscheiden zu können, und sie macht Konflikte über Transformation in Abstimmungen sichtbar. Zugleich zeigen Abstimmungen wie die über das CO₂-Gesetz 2021 oder das Klima- und Innovationsgesetz 2023, dass auch hier Stadt-Land-Unterschiede und die Frage, wer die Kosten trägt, eine grosse Rolle spielen. Ob die drei Spektren in der Schweiz ähnlich verteilt sind, ist nicht untersucht. Als Suchraster für eigene Beobachtungen taugen sie trotzdem.
+:::
+
+### Demokratisierung statt Durchsetzung
+
+Was folgt daraus für die Praxis? Eversberg und Holz ziehen eine deutliche Schlussfolgerung: Transformation muss ein Demokratisierungsprojekt sein, kein technokratisches Programm, das bereits feststehende Lösungen durchsetzt.
+
+> "Wer nach ‚Akzeptanz' fragt, weiss schon, was die Leute akzeptieren sollen, und das bleibt ihnen nicht verborgen." [@eversbergSozialoekologischeMentalitaetenIm2024, S. 29]
+
+Es braucht demokratische Foren, in denen ausgehandelt wird, was sich wie verändern muss, gestützt auf wissenschaftliches Wissen, aber ohne dieses Wissen an die Stelle politischer Auseinandersetzung zu setzen. Bürger:innenräte sind ein Beispiel. Und es braucht öffentliche, gemeinsam genutzte Infrastrukturen, die ökologische Ziele und sozialen Ausgleich verbinden.
+
+Der Wissenschaftsforscher Andy Stirling hat dafür ein nützliches Begriffspaar geprägt [@stirlingOpeningClosingPower2008]. Entscheidungsprozesse können **schliessen** (*closing down*): Sie verengen die Optionen auf eine einzige Empfehlung, die dann umgesetzt werden soll. Oder sie können **öffnen** (*opening up*): Sie machen sichtbar, welche unterschiedlichen Optionen es gibt, welche Annahmen und Werte dahinterstehen und wo Unsicherheit besteht. Beides hat seinen Platz. Aber wer zu früh schliesst, macht aus einer offenen Frage eine Akzeptanzfrage.

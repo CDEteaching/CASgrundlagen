@@ -1,0 +1,28 @@
+Question
+========
+In einer Debatte über die Senkung der Restwassermenge sagt jemand: "Wir haben die Pflicht, künftigen Generationen intakte Gewässer zu hinterlassen, egal wie viel Strom wir damit zusätzlich gewinnen könnten." Welcher Begründungslogik folgt diese Aussage?
+
+Answerlist
+----------
+* Deontologisch
+* Teleologisch
+* Utilitaristisch
+* Empirisch
+
+Solution
+========
+Die Aussage beruft sich auf eine Pflicht, unabhängig von den Folgen. Das ist die Logik der deontologischen Ethik.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Eine teleologische Begründung würde Nutzen und Schaden gegeneinander abwägen.
+* Falsch: Der Utilitarismus ist eine teleologische Ethik und beurteilt nach den Folgen.
+* Falsch: Die Aussage enthält ein Sollen, sie ist normativ.
+
+Meta-information
+================
+exname: Teleologisch deontologisch
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

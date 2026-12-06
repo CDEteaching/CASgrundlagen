@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussagen zu den sozial-ökologischen Mentalitäten nach Eversberg und Holz treffen zu?
+
+Answerlist
+----------
+* Die Befunde zeigen weder eine einfache Spaltung noch einen breiten Konsens, sondern drei Spektren
+* Das defensiv-reaktive Spektrum erlebt Transformation vor allem als weitere Zumutung von oben
+* Das konservativ-steigerungsorientierte Spektrum lehnt jede Veränderung grundsätzlich ab
+* Mentalitäten sind stabil, aber welche Unterschiede als wichtig gelten, ist politisch gestaltbar
+
+Solution
+========
+Das konservativ-steigerungsorientierte Spektrum ist hin- und hergerissen zwischen Veränderungsbedarf und dem Wunsch, weiterzuleben wie bisher, zuletzt zunehmend zugunsten des Zweiten.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Es ist ambivalent, nicht grundsätzlich ablehnend.
+* Richtig
+
+Meta-information
+================
+exname: Mentalitäten
+extype: mchoice
+exsolution: 1101
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+Ein Programm soll Quartierinitiativen "ermächtigen", die Nachbarschaftshilfe zu übernehmen, während gleichzeitig öffentliche Angebote gekürzt werden. Was zeigt das Beispiel?
+
+Answerlist
+----------
+* Ermächtigung kann zugleich entmachten, und soziale Innovation kann vereinnahmt werden, um Leistungsabbau zu rechtfertigen
+* Ermächtigung hat keine Schattenseiten, solange sie freiwillig ist
+* Quartierinitiativen sind immer wirksamer als staatliche Angebote
+* Das Beispiel zeigt innovative Macht in Reinform
+
+Solution
+========
+Avelino et al. zeigen in ihren Fallstudien diese wiederkehrende Sorge. Wer fördert, sollte fragen, wer gewinnt, wer verliert und ob Verantwortung geteilt oder abgeschoben wird.
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch
+* Falsch: Hier geht es um das Verhältnis von Ermächtigung und Entmachtung.
+
+Meta-information
+================
+exname: Ermächtigung und Entmachtung
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

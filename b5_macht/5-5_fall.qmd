@@ -1,0 +1,92 @@
+## Fallschritt: Wer hat in Rebmatt Macht? {.unnumbered}
+
+Nach dem verlorenen Referendum will der Gemeinderat einen zweiten Anlauf für ein lebendiges Zentrum wagen, diesmal besser vorbereitet. Als Gemeinderätin für Umwelt und Verkehr sollen Sie zuerst eine Akteurslandkarte erstellen.
+
+| Akteur:in | Was Sie wissen |
+|---|---|
+| **Gewerbeverein** | Hat das Referendum ergriffen. Sein Präsident sitzt im Vorstand der Ortspartei, die im Gemeinderat die Mehrheit stellt. Argument: "Ohne Parkplätze vor der Tür kommen keine Kund:innen." |
+| **Jugendklimarat** | 2022 gegründet, rund 40 aktive Mitglieder, die meisten nicht stimmberechtigt. Darf seit 2024 an der Gemeindeversammlung reden, aber nicht abstimmen. |
+| **Kantonales Tiefbauamt** | Eigentümer der Hauptstrasse. Plant einen Ausbau für mehr Verkehr. Die Gemeinde kann Stellung nehmen, entscheidet aber nicht. |
+| **Pensionskasse** | Besitzt rund ein Drittel der Wohnungen im Zentrum. Plant Ersatzneubauten mit grösseren, teureren Wohnungen. Ihr Anlagekomitee tagt in Zürich. |
+| **Mieter:innen im Zentrum** | Viele ältere Menschen und Familien mit tiefem Einkommen, rund ein Drittel ohne Schweizer Pass. Kaum organisiert. |
+| **Pendler:innen** | Fahren täglich durch das Zentrum zur Autobahn. Wohnen grösstenteils in Nachbargemeinden und stimmen in Rebmatt nicht ab. |
+| **Gemeindeverwaltung** | Hat die Vorlage zur Begegnungszone ausgearbeitet. Ein Mitwirkungsabend fand statt, nachdem der Gemeinderat entschieden hatte. |
+
+Bearbeiten Sie die Akteurslandkarte mit den Werkzeugen dieses Kapitels:
+
+1. **Machtwürfel:** Welche Akteur:innen üben sichtbare, verdeckte oder unsichtbare Macht aus? In welchen Räumen (geschlossen, eingeladen, erkämpft) bewegen sie sich?
+2. **Bewahren, erneuern, umbauen:** Wer übt eher bewahrende, wer innovative, wer transformative Macht aus?
+3. **Wer sitzt nicht am Tisch?** Welche Betroffenen waren beim ersten Anlauf nicht beteiligt? Was würde sich ändern, wenn sie es wären?
+4. **Mentalitäten:** Welche der drei Mentalitätsspektren vermuten Sie in der Debatte um die Begegnungszone? Wo zeigt sich der Lebensweisekonflikt, wo der Abstraktionskonflikt?
+5. **Öffnen statt schliessen:** Skizzieren Sie in drei bis vier Schritten einen Prozess für den zweiten Anlauf, der eher öffnet als schliesst.
+
+<!-- Später ersetzen durch das H5P Drag and Drop (Kurzname ch5-machtwuerfel), Drehbuch: h5p/drehbuecher/ch5-machtwuerfel.md -->
+
+::: {.callout-important collapse="true"}
+## Lösungsvorschlag
+
+**1. Machtwürfel**
+
+- *Sichtbare Macht:* Gewerbeverein (Referendum), Tiefbauamt (entscheidet über die Strasse), Gemeinderat (Vorlage).
+- *Verdeckte Macht:* Gewerbeverein über die Verbindung zur Mehrheitspartei, Verwaltung über die Ausgestaltung der Vorlage (welche Optionen kamen gar nicht vor?), Pensionskasse über Entscheide, die gar nicht öffentlich verhandelt werden.
+- *Unsichtbare Macht:* Die Überzeugung "Ohne Parkplätze keine Kundschaft" wirkt bei vielen, auch bei Menschen, die selten Auto fahren. Ebenso die Selbstverständlichkeit, dass eine Hauptstrasse in erster Linie dem Durchgangsverkehr dient.
+- *Räume:* geschlossen (Tiefbauamt, Anlagekomitee der Pensionskasse, Vorstand der Ortspartei), eingeladen (Mitwirkungsabend, allerdings erst nach dem Entscheid), erkämpft (Jugendklimarat, der sich das Rederecht erstritten hat).
+
+**2. Bewahren, erneuern, umbauen**
+
+- *Bewahrend:* Gewerbeverein, Tiefbauamt mit seinem Ausbauprojekt, Pensionskasse mit ihrer Anlagelogik.
+- *Innovativ:* Jugendklimarat (neue Form der Beteiligung, neue Erzählung), allenfalls einzelne Gewerbetreibende, die mit Velokundschaft oder Lieferdiensten experimentieren.
+- *Transformativ:* Am ehesten der Gemeinderat, wenn er Regeln wie das Parkplatzreglement ändert, oder ein Bündnis, das genug Gewicht hat, um die Ortsplanung neu auszurichten.
+
+**3. Wer sitzt nicht am Tisch?**
+
+Mieter:innen im Zentrum (viele ohne Stimmrecht, kaum organisiert, aber am stärksten von Verkehr, Lärm und Ersatzneubauten betroffen), Jugendliche, Pendler:innen aus Nachbargemeinden und künftige Generationen. Wären die Mieter:innen beteiligt, würde die Frage vielleicht anders gestellt: nicht "Parkplätze oder Begegnungszone?", sondern "Wem gehört das Zentrum, und wer kann es sich in zehn Jahren noch leisten?"
+
+**4. Mentalitäten**
+
+Der Lebensweisekonflikt zeigt sich direkt: Gewerbetreibende und Autopendler:innen verteidigen eine Lebens- und Wirtschaftsweise, der Jugendklimarat fordert eine andere. Der Abstraktionskonflikt zeigt sich bei Menschen, die eine Begegnungszone als weitere Vorschrift "von oben" erleben, über die sie nicht mitreden konnten, auch wenn sie selbst gar nicht so viel Auto fahren. Gerade diese Gruppe dürfte das Referendum entschieden haben.
+
+**5. Öffnen statt schliessen (Beispiel)**
+
+1. Mit einer offenen Frage beginnen: "Was braucht das Zentrum von Rebmatt, damit es in 15 Jahren lebendig ist?", statt mit einer fertigen Vorlage.
+2. Gezielt einladen, wer beim ersten Mal fehlte: Mieter:innen, Jugendliche, Menschen ohne Stimmrecht, zum Beispiel in einem ausgelosten Bürger:innenrat.
+3. Mehrere Optionen mit ihren Vor- und Nachteilen sichtbar machen, auch die Option "nichts ändern", und offen benennen, was man nicht weiss (etwa die Auswirkungen auf den Umsatz).
+4. Einen Pilotsommer als gemeinsames Experiment durchführen, mit vorher vereinbarten Messgrössen, und erst danach entscheiden.
+:::
+
+Kapitel 6 nimmt den Pilotsommer auf und fragt, wie man entscheidet, wenn niemand sicher weiss, was passieren wird.
+
+## Reflexion {.unnumbered}
+
+::: {.callout-tip}
+## Ihre eigene Challenge
+
+Nehmen Sie die Challenge, die Sie an der Kick-off Retraite formuliert haben.
+
+1. Welche Deutung des Problems dominiert in Ihrem Feld? Wer hat sie geprägt, und welche andere Deutung wäre möglich?
+2. Wo wirkt in Ihrer Challenge sichtbare, wo verdeckte, wo unsichtbare Macht?
+3. Welche Macht üben Sie selbst aus, in Ihrer Rolle und Organisation? Eher bewahrend, innovativ oder transformativ?
+4. Wer ist von Ihrer Challenge betroffen, sitzt aber nicht am Tisch?
+
+Bringen Sie Ihre Notizen an die Präsenztage mit. Dort arbeiten wir mit Ihren Challenges weiter.
+:::
+
+## Selbsttest {.unnumbered}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q5-1a.Rmd", "quiz/q5-1b.Rmd", "quiz/q5-2a.Rmd", "quiz/q5-2b.Rmd", "quiz/q5-3a.Rmd", "quiz/q5-3b.Rmd", "quiz/q5-4a.Rmd", "quiz/q5-4b.Rmd"), n = 1)
+```
+
+## Weiterlesen {.unnumbered}
+
+- Niederhauser, J., Schlosser, N., von Redecker, S., Spatzier, A. & Korak, J. (2025). Einleitung. Die sozial-ökologische Krise als Terrain gesellschaftlicher Kämpfe. In Graduiertenkolleg "Krise und sozial-ökologische Transformation" (Hrsg.), *Kämpfe um Transformation*, S. 13-28. transcript, Open Access. Eine klar herrschaftskritische Perspektive.
+- Eversberg, D. & Holz, J. (2024). Sozial-ökologische Mentalitäten im Streit um Transformation. In *Zwischen Zumutung und Zuversicht. Transformation als gesellschaftliches Projekt*, S. 24-30. Bundeskanzleramt. Kurz und gut lesbar.
+- Gaventa, J. (2006). Finding the Spaces for Change: A Power Analysis. *IDS Bulletin, 37*(6), 23-33. Englisch, der Grundlagentext zum Machtwürfel. Viele Materialien auch auf [powercube.net](https://www.powercube.net/).
+- Avelino, F. (2017). Power in Sustainability Transitions. *Environmental Policy and Governance, 27*(6), 505-520. Englisch, für alle, die Macht und Multi-Level-Perspektive genauer verbinden möchten.
+
+::: {.callout-note}
+## Wie es weitergeht
+
+Transformation ist umkämpft, und Macht wirkt dabei sichtbar, verdeckt und unsichtbar. Kapitel 6 fragt, wie man trotzdem handeln kann, wenn niemand sicher weiss, was eine Massnahme bewirkt: Unsicherheit und Nichtwissen als Normalfall. An den Präsenztagen vertiefen wir Macht und Konflikt mit Blick auf Ihre Challenges.
+:::

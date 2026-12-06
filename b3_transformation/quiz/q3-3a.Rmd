@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussagen entsprechen einer **konfliktorientierten** Erklärung von Wandel?
+
+Answerlist
+----------
+* Wer vom Bestehenden profitiert, hat Interesse und oft auch Macht, Veränderung zu bremsen
+* Neue Praktiken verbreiten sich, weil andere sie nachahmen, sobald sie Vorteile zeigen
+* Veränderung entsteht aus Auseinandersetzungen zwischen Gruppen mit ungleicher Macht
+* Ein sozialer Kipppunkt ist erreicht, wenn genügend Menschen eine neue Norm übernommen haben
+
+Solution
+========
+Konfliktorientierte Theorien sehen Machtungleichheit als Bremse und Konflikte als Motor des Wandels. Nachahmung und Kipppunkte gehören zur diffusionsorientierten Familie.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das ist diffusionsorientiert.
+* Richtig
+* Falsch: Das ist diffusionsorientiert.
+
+Meta-information
+================
+exname: Diffusion vs Konflikt
+extype: mchoice
+exsolution: 1010
+exshuffle: TRUE

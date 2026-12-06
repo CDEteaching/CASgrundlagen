@@ -1,0 +1,28 @@
+Question
+========
+Eine Gemeinde senkt die Emissionen, indem sie die Parkgebühren stark erhöht. Haushalte mit tiefem Einkommen in den Aussenquartieren sind besonders betroffen. Welche Gerechtigkeitsperspektive ist hier vor allem berührt?
+
+Answerlist
+----------
+* Intragenerationelle Gerechtigkeit
+* Intergenerationelle Gerechtigkeit
+* Keine, es handelt sich um eine rein technische Frage
+* Prozedurale Effizienz
+
+Solution
+========
+Die Frage betrifft die Verteilung von Lasten zwischen heute lebenden Menschen. Das ist die intragenerationelle Perspektive. Die Massnahme dient zugleich der intergenerationellen Gerechtigkeit, beide Perspektiven können also in Spannung zueinander stehen.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Die intergenerationelle Perspektive betrifft das Verhältnis zu künftigen Generationen.
+* Falsch
+* Falsch: Das ist keine der beiden Gerechtigkeitsperspektiven der Brundtland-Definition.
+
+Meta-information
+================
+exname: Inter intragenerationell
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

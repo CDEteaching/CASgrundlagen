@@ -1,0 +1,60 @@
+---
+title: "1 Nachhaltigkeit: Herkunft und Debatten"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+**Zeitbedarf:** ca. 75 Minuten, plus optionale Vertiefung
+
+Nach diesem Kapitel können Sie
+
+- erklären, warum Nachhaltigkeit ein normatives Konzept ist und welche Rolle Werte und ethische Begründungen darin spielen,
+- die wichtigsten Stationen der Nachhaltigkeitsdebatte von Carlowitz bis zur Agenda 2030 einordnen,
+- schwache und starke Nachhaltigkeit unterscheiden und erkennen, welches Verständnis hinter einer Strategie oder einem Leitbild steckt,
+- zentrale aktuelle Debatten (planetare Grenzen, Doughnut, multiple Krisen) benennen und ihre Grenzen kritisch reflektieren.
+:::
+
+## Einstieg {.unnumbered}
+
+Auf der Website der Gemeinde Rebmatt steht seit 2019 ein Satz, dem kaum jemand widersprechen würde: *"Rebmatt entwickelt sich nachhaltig: wirtschaftlich stark, sozial verbunden, ökologisch verantwortungsvoll."* Der Gewerbeverein beruft sich darauf, wenn er Parkplätze im Zentrum verteidigt. Der Jugendklimarat beruft sich darauf, wenn er eine autofreie Begegnungszone fordert. Die Pensionskasse, der rund ein Drittel der Wohnungen im Zentrum gehört, nennt ihre Erneuerungsstrategie mit Ersatzneubauten ebenfalls "nachhaltig".
+
+Alle verwenden dasselbe Wort, und alle meinen etwas anderes. Ist das ein Missverständnis, das sich mit einer sauberen Definition auflösen lässt? Dieses Kapitel vertritt eine andere These: **Nachhaltigkeit ist umstritten, weil sie auf Werten beruht.** Wer mitreden will, muss diese Werte erkennen und die eigene Position begründen können.
+
+::: {.callout-tip}
+## Gedankenexperiment: Warum überhaupt?
+
+Warum sollten wir uns um zukünftige Generationen kümmern? Sie tun ja nichts für uns. Bevor Sie weiterlesen: Wie würden Sie jemandem antworten, der das ernsthaft fragt?
+
+Im Ausschnitt aus der Vorlesung wird diese Frage bewusst zugespitzt (1:50 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k1_generationen.mp4" type="video/mp4">
+  <track kind="captions" src="media/k1_generationen.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+Man *kann* so denken. Gerade deshalb gibt es in Nachhaltigkeitsfragen immer Wert- und Normenkonflikte. Eine begründete Position benennt die Werte, auf die sie sich stützt, und sie kennt die stärkste Gegenposition.
+:::
+
+::: {.callout-note collapse="true"}
+## Was wissen Sie schon? Kurzer Check zum Einstieg
+
+Beantworten Sie die drei Fragen. Wenn alle richtig sind, können Sie die Abschnitte 1.1 und 1.2 überfliegen und direkt bei 1.3 einsteigen.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q1-0a.Rmd", "quiz/q1-0b.Rmd", "quiz/q1-0c.Rmd"), n = 1)
+```
+:::
+
+{{< include "1-1_normativ.qmd" >}}
+
+{{< include "1-2_herkunft.qmd" >}}
+
+{{< include "1-3_schwach-stark.qmd" >}}
+
+{{< include "1-4_debatten.qmd" >}}
+
+{{< include "1-5_fall.qmd" >}}

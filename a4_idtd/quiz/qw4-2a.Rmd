@@ -1,0 +1,28 @@
+Question
+========
+Ein Projekt verbindet Verkehrsplanung, Ökonomie und Soziologie zu einem gemeinsamen Ansatz und bezieht Ladenbesitzer:innen, Mieter:innen und Jugendliche von der Problemdefinition an ein. Wie nennt man das?
+
+Answerlist
+----------
+* Transdisziplinär
+* Interdisziplinär
+* Multidisziplinär
+* Monodisziplinär
+
+Solution
+========
+Transdisziplinär heisst: Disziplinen arbeiten integriert zusammen, und Akteur:innen aus der Praxis wirken von der Problemdefinition bis zur Lösung mit.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Interdisziplinär wäre es ohne den Einbezug der Praxis-Akteure.
+* Falsch: Multidisziplinär arbeiten die Disziplinen nebeneinander, ohne gemeinsamen Ansatz.
+* Falsch
+
+Meta-information
+================
+exname: Transdisziplinaer
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

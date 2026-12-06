@@ -1,0 +1,28 @@
+Question
+========
+Kania, Kramer und Senge unterscheiden sechs Bedingungen von Systemwandel. Welche gehören zur **relationalen** Ebene?
+
+Answerlist
+----------
+* Beziehungen und Verbindungen
+* Machtdynamiken
+* Ressourcenflüsse
+* Denkmodelle
+
+Solution
+========
+Die relationale Ebene umfasst Beziehungen und Verbindungen sowie Machtdynamiken. Ressourcenflüsse gehören zur strukturellen, Denkmodelle zur transformativen Ebene.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: strukturelle Ebene
+* Falsch: transformative Ebene
+
+Meta-information
+================
+exname: Kania relationale Ebene
+extype: mchoice
+exsolution: 1100
+exshuffle: TRUE

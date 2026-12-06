@@ -1,0 +1,66 @@
+---
+title: "4 Systeme, Pfade, Zielkonflikte"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+**Zeitbedarf:** ca. 75 Minuten, plus optionale Vertiefung
+
+Nach diesem Kapitel können Sie
+
+- erklären, warum Nachhaltigkeitsmassnahmen in komplexen Systemen oft verpuffen oder sogar Gegenteiliges bewirken,
+- mit dem Eisbergmodell und den sechs Bedingungen von Systemwandel eine Situation auf mehreren Ebenen beschreiben,
+- Pfadabhängigkeiten und Lock-ins in Ihrem eigenen Arbeitsfeld erkennen,
+- Zielkonflikte benennen, statt sie zu übergehen, und Synergien darin suchen.
+:::
+
+## Einstieg {.unnumbered}
+
+Rebmatt hat alles richtig gemacht. Seit 2019 gibt es eine Klimastrategie, das Label Energiestadt, eine jährliche CO₂-Bilanz und einen Nachhaltigkeitsbericht mit 42 Indikatoren. Sechs Jahre später sind die Emissionen um 6 % gesunken, fast ausschliesslich dank ersetzter Ölheizungen. Der Verkehr hat zugenommen. Das wichtigste Projekt der Legislatur, die Begegnungszone im Zentrum, ist im Frühling an einem Referendum gescheitert.
+
+Wer ist schuld? Die Bevölkerung, die nicht mitzieht? Der Gewerbeverein? Die Verwaltung, die schlecht kommuniziert hat?
+
+Dieses Kapitel schlägt eine andere Frage vor: **Was am System von Rebmatt sorgt dafür, dass genau dieses Ergebnis herauskommt?**
+
+::: {.callout-tip}
+## Gedankenexperiment: Die Fünfliber-Auktion
+
+In einer Vorlesung wird ein Fünfliber versteigert. Das Startgebot liegt bei 50 Rappen, geboten wird in Schritten von 50 Rappen. Das höchste Gebot erhält den Fünfliber. Aber auch das zweithöchste Gebot muss bezahlen und bekommt nichts.
+
+Was würden Sie tun? Überlegen Sie kurz, bevor Sie weiterlesen.
+
+In der Vorlesung ging der Fünfliber für 6.50 Franken weg, das zweithöchste Gebot lag bei 6 Franken. Zusammen haben zwei Studierende 12.50 Franken für eine Münze im Wert von 5 Franken bezahlt. Im Ausschnitt hören Sie, was dabei passiert ist (1:35 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k4_auktion.mp4" type="video/mp4">
+  <track kind="captions" src="media/k4_auktion.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+Jedes einzelne Gebot war für sich genommen vernünftig, das Ergebnis nicht. Ein Ausstieg wäre nur gemeinsam möglich gewesen. Behalten Sie das im Kopf: In Rebmatt handeln Gemeinderat, Gewerbe und Pendler:innen je für sich vernünftig, und trotzdem kommt ein Ergebnis heraus, das niemand wollte.
+:::
+
+::: {.callout-note collapse="true"}
+## Was wissen Sie schon? Kurzer Check zum Einstieg
+
+Beantworten Sie die drei Fragen. Wenn alle richtig sind, können Sie die Abschnitte 4.1 und 4.2 überfliegen und direkt bei 4.3 einsteigen.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q4-0a.Rmd", "quiz/q4-0b.Rmd", "quiz/q4-0c.Rmd"), n = 1)
+```
+:::
+
+{{< include "4-1_verpuffen.qmd" >}}
+
+{{< include "4-2_bedingungen.qmd" >}}
+
+{{< include "4-3_pfade.qmd" >}}
+
+{{< include "4-4_zielkonflikte.qmd" >}}
+
+{{< include "4-5_puzzle.qmd" >}}
+
+{{< include "4-6_fall.qmd" >}}

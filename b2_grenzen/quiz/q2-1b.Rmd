@@ -1,0 +1,28 @@
+Question
+========
+Eine Gemeinde schliesst ihre letzte Fabrik. Die territorialen Emissionen sinken deutlich, die Bevölkerung konsumiert aber gleich viel wie vorher. Was ist die treffendste Einschätzung?
+
+Answerlist
+----------
+* Die konsumbasierten Emissionen haben sich kaum verändert, die Produktion findet nun anderswo statt
+* Die Gemeinde hat einen grossen Beitrag zum Klimaschutz geleistet
+* Das ist ein Beispiel für absolute Entkopplung
+* Das ist ein Beispiel für Suffizienz
+
+Solution
+========
+Territoriale Bilanzen können sinken, weil Produktion verlagert wird. Konsumbasierte Bilanzen zeigen, was die Bevölkerung insgesamt verursacht.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Territorial ja, global hat sich wenig verändert.
+* Falsch: Die Emissionen wurden verlagert, nicht vermieden.
+* Falsch: Der Konsum ist gleich geblieben.
+
+Meta-information
+================
+exname: Territorial konsumbasiert
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

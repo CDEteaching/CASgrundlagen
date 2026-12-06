@@ -1,0 +1,28 @@
+Question
+========
+Der Fachartikel zur Wirkung von Begegnungszonen in Schweizer Kleinstädten ist in einer begutachteten Zeitschrift erschienen. Worauf sollten Sie trotzdem achten?
+
+Answerlist
+----------
+* Ob sich die untersuchten Städte und Bedingungen auf Rebmatt übertragen lassen
+* Auf nichts, begutachtete Artikel sind immer korrekt
+* Ob die Autor:innen in Rebmatt wohnen
+* Ob der Artikel im Regionalblatt besprochen wurde
+
+Solution
+========
+Fachliteratur hat offengelegte Methoden und ist begutachtet. Ob ihre Ergebnisse auf einen konkreten Fall passen, ist eine Frage der externen Validität und braucht oft Praxiswissen.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Begutachtung erhöht die Qualität, garantiert aber keine Übertragbarkeit.
+* Falsch
+* Falsch
+
+Meta-information
+================
+exname: Quellen-Check Fachartikel
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

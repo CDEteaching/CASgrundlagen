@@ -1,0 +1,28 @@
+Question
+========
+Warum garantiert eine Kreislaufwirtschaft nicht automatisch einen geringeren Ressourcenverbrauch?
+
+Answerlist
+----------
+* Wenn kreislauffähige Produkte schneller ersetzt werden, kann der Gesamtverbrauch steigen
+* Weil rezyklierte Materialien immer teurer sind als neue
+* Weil Kreislaufwirtschaft nur für Lebensmittel funktioniert
+* Weil Recycling keine Energie braucht
+
+Solution
+========
+Kreislauffähigkeit kann beschleunigte Konsumzyklen rechtfertigen, zum Beispiel in der Mode. Ohne die Frage 'Müssen wir das überhaupt produzieren?' bleibt auch die Kreislaufwirtschaft anfällig für Rebound.
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch
+* Falsch: Recycling braucht Energie, aber das ist nicht der Kern des Arguments.
+
+Meta-information
+================
+exname: Kreislaufwirtschaft
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

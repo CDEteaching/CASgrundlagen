@@ -1,0 +1,28 @@
+Question
+========
+Welche der folgenden Situationen sind Beispiele für einen Rebound-Effekt?
+
+Answerlist
+----------
+* Nach der Gebäudesanierung wird die Wohnung auf 23 statt 20 Grad geheizt
+* Das beim Strom gesparte Geld wird für ein verlängertes Wochenende mit dem Flugzeug ausgegeben
+* Nach dem Kauf eines Elektroautos fühlt sich jemand berechtigt, öfter zu fahren
+* Eine Gemeinde senkt die Strassenbeleuchtung nachts um die Hälfte
+
+Solution
+========
+Rebound-Effekte können direkt (mehr vom selben Gut), indirekt (anderer Konsum) oder psychologisch (Moral Licensing) sein.
+
+Answerlist
+----------
+* Richtig: Direkter Rebound.
+* Richtig: Indirekter Rebound.
+* Richtig: Psychologischer Rebound (Moral Licensing).
+* Falsch: Das ist eine Einsparung ohne Mehrverbrauch.
+
+Meta-information
+================
+exname: Rebound Typen
+extype: mchoice
+exsolution: 1110
+exshuffle: TRUE

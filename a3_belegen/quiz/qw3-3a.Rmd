@@ -1,0 +1,28 @@
+Question
+========
+Welche Aussagen zu Zitiersystemen treffen zu?
+
+Answerlist
+----------
+* Ein Zitiersystem besteht aus Kurzbelegen im Text und einem vollständigen Verzeichnis
+* Im Verzeichnis steht nur, was im Text auch belegt ist
+* Innerhalb eines Dokuments sollte man je nach Kapitel den Stil wechseln
+* Im CAS ist der APA-Stil vorgeschrieben
+
+Solution
+========
+Ein Zitiersystem besteht aus Kurzbeleg und Verzeichnis und wird im ganzen Dokument einheitlich angewendet. Welchen Stil Sie wählen, ist im CAS frei.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Ein Stil wird einheitlich angewendet.
+* Falsch: Sie wählen einen Stil und wenden ihn konsequent an.
+
+Meta-information
+================
+exname: Zitiersystem
+extype: mchoice
+exsolution: 1100
+exshuffle: TRUE

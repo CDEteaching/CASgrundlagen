@@ -1,0 +1,36 @@
+## 2.2 Effizienz, Konsistenz, Suffizienz
+
+In der Nachhaltigkeitsdebatte werden drei grundlegende Strategien unterschieden:
+
+| Strategie | Leitfrage | Setzt an bei | Beispiel |
+|---|---|---|---|
+| **Effizienz** | Wie erreichen wir dasselbe mit weniger Ressourcen? | Produktion, Technik | LED statt Glühbirne, sparsamere Motoren |
+| **Konsistenz** | Wie machen wir es anders, so dass es mit der Natur verträglich ist? | Produktion, Stoffkreisläufe | Erneuerbare Energie, kreislauffähige Materialien |
+| **Suffizienz** | Wie viel brauchen wir für ein gutes Leben? | Konsum, Lebensweisen, Rahmenbedingungen | Weniger Wohnfläche pro Person, kürzere Wege, Teilen statt Besitzen |
+
+Effizienz und Konsistenz verändern, *wie* produziert wird. Suffizienz fragt, *was* und *wie viel*. Absolute Konsistenz bleibt ein Ideal: Auch Recycling braucht Energie, und vieles lässt sich nur zu minderwertigen Produkten verarbeiten (*Downcycling*). Und Suffizienz wird oft als Verzicht missverstanden. Mehr dazu in 2.4.
+
+### Die IPAT-Gleichung
+
+Eine einfache Gleichung macht sichtbar, wo die Strategien ansetzen:
+
+**I = P × A × T**
+
+Die Umweltwirkung (*Impact*) ergibt sich aus der Bevölkerung (*Population*), dem Konsum pro Person (*Affluence*) und der Umweltwirkung pro Konsumeinheit (*Technology*). Effizienz und Konsistenz verbessern T. Suffizienz setzt bei A an.
+
+Die heute vorherrschende Strategie des **grünen Wachstums** setzt fast ausschliesslich auf T. Bevölkerungspolitik gilt als ethisch nicht vertretbar, und der Konsum pro Person soll weiter steigen. Damit die Umweltwirkung trotzdem sinkt, muss die Technik schneller besser werden, als Bevölkerung und Konsum zusammen wachsen. Das ist im Kern eine Wette. Im Ausschnitt geht es darum, warum diese Wette trotzdem so beliebt ist (3:50 Min.).
+
+```{=html}
+<video controls preload="metadata" style="width:100%">
+  <source src="media/k2_effizienz.mp4" type="video/mp4">
+  <track kind="captions" src="media/k2_effizienz.vtt" srclang="de" label="Deutsch">
+</video>
+```
+
+Effizienz und Konsistenz sind gesellschaftlich gut akzeptiert, weil sie niemandem wehtun. Für Unternehmen senken sie Kosten und sind mit Wachstum vereinbar. Für Konsumierende verlangen sie keine Verhaltensänderung: Mit der LED-Lampe muss niemand mehr das Licht löschen. Genau darin liegt aber auch ihre Grenze.
+
+::: {.callout-tip collapse="true"}
+## Kurz innehalten
+
+Gehen Sie die Massnahmen in Ihrer Organisation oder Ihrem Arbeitsfeld durch. Welcher der drei Strategien lassen sie sich zuordnen? Wie viele davon setzen bei Suffizienz an?
+:::

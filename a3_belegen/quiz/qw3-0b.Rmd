@@ -1,0 +1,28 @@
+Question
+========
+Was ist eine Paraphrase?
+
+Answerlist
+----------
+* Die sinngemässe Wiedergabe fremder Gedanken in eigenen Worten, mit Beleg
+* Ein wörtliches Zitat in Anführungszeichen
+* Eine eigene Überlegung, die keinen Beleg braucht
+* Eine Übersetzung, die ohne Beleg auskommt
+
+Solution
+========
+Eine Paraphrase gibt fremde Gedanken in eigenen Worten wieder. Auch sie braucht einen Beleg, sonst ist sie ein Plagiat.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das ist ein direktes Zitat.
+* Falsch
+* Falsch: Auch Übersetzungen fremder Gedanken brauchen einen Beleg.
+
+Meta-information
+================
+exname: Paraphrase
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

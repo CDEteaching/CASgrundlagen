@@ -1,0 +1,28 @@
+Question
+========
+Ordnen Sie zu: Welche Beispiele zeigen **unsichtbare Macht**?
+
+Answerlist
+----------
+* Viele Menschen halten es für selbstverständlich, dass eine Hauptstrasse vor allem dem Autoverkehr dient
+* Der Kanton entscheidet über den Ausbau einer Kantonsstrasse
+* Die Überzeugung "Ohne Parkplätze stirbt das Gewerbe" wird kaum je überprüft
+* Ein Verband wird vor der Ausarbeitung einer Vorlage informell angehört
+
+Solution
+========
+Unsichtbare Macht wirkt über Normen und Selbstverständlichkeiten. Sie bestimmt, was als normal und möglich gilt.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das ist sichtbare Macht.
+* Richtig
+* Falsch: Das ist verdeckte Macht.
+
+Meta-information
+================
+exname: Unsichtbare Macht
+extype: mchoice
+exsolution: 1010
+exshuffle: TRUE

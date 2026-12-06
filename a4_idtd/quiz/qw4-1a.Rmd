@@ -1,0 +1,28 @@
+Question
+========
+Welche Merkmale beschreiben Mode-2-Wissensproduktion nach Gibbons et al.?
+
+Answerlist
+----------
+* Inter- und transdisziplinär
+* Partizipativ
+* Erkundend und mit Unsicherheit umgehend
+* Streng disziplinär und vorhersagend
+
+Solution
+========
+Mode 2 ist akademisch und gesellschaftlich, inter- und transdisziplinär, partizipativ, unsicher und erkundend. Mode 1 ist akademisch, disziplinär, technokratisch, gewiss und vorhersagend.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Richtig
+* Falsch: Das beschreibt Mode 1.
+
+Meta-information
+================
+exname: Mode 2
+extype: mchoice
+exsolution: 1110
+exshuffle: TRUE

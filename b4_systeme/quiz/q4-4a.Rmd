@@ -1,0 +1,28 @@
+Question
+========
+Ein Gemeinderat verkündet, die Gemeinde werde bis 2035 klimaneutral. Gleichzeitig wartet die Bevölkerung seit Jahren auf einen sicheren Veloweg zum Bahnhof. In Leserbriefen heisst es, das Klimaziel sei "reine Show". Welches Dilemma zeigt sich hier vor allem?
+
+Answerlist
+----------
+* Ambitionsdilemma
+* Gerechtigkeitsdilemma
+* Gewohnheitsdilemma
+* Kein Dilemma, sondern ein reines Kommunikationsproblem
+
+Solution
+========
+Das Ziel ist so ambitioniert, wie es die Herausforderung verlangt. Gemessen daran wirken die realen Fortschritte klein, und der grosse Umbau steht quer zur Alltagserfahrung. Das ist der Kern des Ambitionsdilemmas. Eine mögliche Antwort ist die Haltung "gut, besser, am besten": das Ziel benennen und zugleich sichtbare nächste Schritte machen.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Beim Gerechtigkeitsdilemma geht es um die ungleiche Verteilung von Kosten und Nutzen.
+* Falsch: Beim Gewohnheitsdilemma geht es um die Trägheit bewährter Regeln und Routinen.
+* Falsch: Mikfeld et al. betonen, dass sich Dilemmata nicht wegkommunizieren lassen.
+
+Meta-information
+================
+exname: Ambitionsdilemma
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

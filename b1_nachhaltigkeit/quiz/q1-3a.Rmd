@@ -1,0 +1,28 @@
+Question
+========
+Welche der folgenden Massnahmen beruhen auf der Annahme **schwacher** Nachhaltigkeit?
+
+Answerlist
+----------
+* Ein Unternehmen gleicht seine Flugemissionen mit Waldschutzzertifikaten aus
+* Ein Rating gleicht schlechte Umweltwerte durch gute Governance-Werte aus
+* Ein Kanton erklärt ein Moor für unantastbar, auch wenn ein Strassenprojekt dadurch teurer wird
+* Eine überbaute Wiese wird durch eine aufgewertete Fläche an anderer Stelle ersetzt
+
+Solution
+========
+Schwache Nachhaltigkeit setzt voraus, dass ein Verlust an einer Stelle durch einen Gewinn an anderer Stelle oder in einer anderen Kapitalart ausgeglichen werden kann.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Das entspricht starker Nachhaltigkeit: Das Naturkapital gilt als nicht ersetzbar.
+* Richtig
+
+Meta-information
+================
+exname: Schwach oder stark
+extype: mchoice
+exsolution: 1101
+exshuffle: TRUE

@@ -1,0 +1,2852 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de-CH" xml:lang="de-CH"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3 Transformation als Bezugsrahmen – Grundlagen der Nachhaltigkeitstransformation</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../b4_systeme/4_chapter.html" rel="next">
+<link href="../b2_grenzen/2_chapter.html" rel="prev">
+<link href="../images/cdelogo_e.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ba9251a36266078a9541147684c04502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-7a71dccf7913d4dcf1cbe071b9ef3f19.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-ba9251a36266078a9541147684c04502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../webex.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../b0_orientierung/0_chapter.html">Nachhaltigkeit und Transformation</a></li><li class="breadcrumb-item"><a href="../b3_transformation/3_chapter.html"><span class="chapter-title">3 Transformation als Bezugsrahmen</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Suchen" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../images/cdelogo_e.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../images/cdelogo_e.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Grundlagen der Nachhaltigkeitstransformation</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/CDEteaching/CASgrundlagen/issues/new" title="Fehler melden" class="quarto-navigation-tool px-1" aria-label="Fehler melden"><i class="bi bi-bug"></i></a>
+    <a href="https://github.com/CDEteaching/CASgrundlagen" title="Quellcode" class="quarto-navigation-tool px-1" aria-label="Quellcode"><i class="bi bi-github"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Dunkelmodus umschalten"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Lesemodus umschalten">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Suchen"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Willkommen</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Nachhaltigkeit und Transformation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b0_orientierung/0_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">0 Orientierung</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b1_nachhaltigkeit/1_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 Nachhaltigkeit: Herkunft und Debatten</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b2_grenzen/2_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2 Warum “besser” nicht reicht</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b3_transformation/3_chapter.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">3 Transformation als Bezugsrahmen</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b4_systeme/4_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4 Systeme, Pfade, Zielkonflikte</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b5_macht/5_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5 Macht, Politik, Konflikt</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b6_unsicherheit/6_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6 Unsicherheit als Normalfall</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Wissenschaftliches Arbeiten</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a1_wissen/w1_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W1 Wissenschaftliches Wissen und Praxiswissen</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a2_quellen/w2_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W2 Quellen finden, lesen und beurteilen</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a3_belegen/w3_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W3 Belegen, zitieren, redlich arbeiten</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a4_idtd/w4_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W4 Ausblick: inter- und transdisziplinär arbeiten</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Literatur</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Inhaltsverzeichnis</h2>
+   
+  <ul>
+  <li><a href="#einstieg" id="toc-einstieg" class="nav-link active" data-scroll-target="#einstieg">Einstieg</a></li>
+  <li><a href="#was-heisst-transformation" id="toc-was-heisst-transformation" class="nav-link" data-scroll-target="#was-heisst-transformation">3.1 Was heisst Transformation?</a>
+  <ul class="collapse">
+  <li><a href="#wandel-gibt-es-immer-transformation-nicht" id="toc-wandel-gibt-es-immer-transformation-nicht" class="nav-link" data-scroll-target="#wandel-gibt-es-immer-transformation-nicht">Wandel gibt es immer, Transformation nicht</a></li>
+  <li><a href="#transformationen-hat-es-schon-gegeben" id="toc-transformationen-hat-es-schon-gegeben" class="nav-link" data-scroll-target="#transformationen-hat-es-schon-gegeben">Transformationen hat es schon gegeben</a></li>
+  <li><a href="#prozess-und-ergebnis" id="toc-prozess-und-ergebnis" class="nav-link" data-scroll-target="#prozess-und-ergebnis">Prozess und Ergebnis</a></li>
+  <li><a href="#kreative-spannung" id="toc-kreative-spannung" class="nav-link" data-scroll-target="#kreative-spannung">Kreative Spannung</a></li>
+  </ul></li>
+  <li><a href="#emergent-oder-gestaltbar" id="toc-emergent-oder-gestaltbar" class="nav-link" data-scroll-target="#emergent-oder-gestaltbar">3.2 Emergent oder gestaltbar?</a>
+  <ul class="collapse">
+  <li><a href="#zwei-positionen" id="toc-zwei-positionen" class="nav-link" data-scroll-target="#zwei-positionen">Zwei Positionen</a></li>
+  <li><a href="#weder-plan-noch-zufall" id="toc-weder-plan-noch-zufall" class="nav-link" data-scroll-target="#weder-plan-noch-zufall">Weder Plan noch Zufall</a></li>
+  <li><a href="#was-das-für-die-praxis-heisst" id="toc-was-das-für-die-praxis-heisst" class="nav-link" data-scroll-target="#was-das-für-die-praxis-heisst">Was das für die Praxis heisst</a></li>
+  <li><a href="#wohin-orientierung-braucht-ziele" id="toc-wohin-orientierung-braucht-ziele" class="nav-link" data-scroll-target="#wohin-orientierung-braucht-ziele">Wohin? Orientierung braucht Ziele</a></li>
+  </ul></li>
+  <li><a href="#wie-wandel-erklärt-wird" id="toc-wie-wandel-erklärt-wird" class="nav-link" data-scroll-target="#wie-wandel-erklärt-wird">3.3 Wie Wandel erklärt wird</a>
+  <ul class="collapse">
+  <li><a href="#ausbreitung-oder-konflikt" id="toc-ausbreitung-oder-konflikt" class="nav-link" data-scroll-target="#ausbreitung-oder-konflikt">Ausbreitung oder Konflikt?</a></li>
+  <li><a href="#die-multi-level-perspektive" id="toc-die-multi-level-perspektive" class="nav-link" data-scroll-target="#die-multi-level-perspektive">Die Multi-Level-Perspektive</a></li>
+  </ul></li>
+  <li><a href="#transformation-als-bewegliches-ziel" id="toc-transformation-als-bewegliches-ziel" class="nav-link" data-scroll-target="#transformation-als-bewegliches-ziel">3.4 Transformation als bewegliches Ziel</a>
+  <ul class="collapse">
+  <li><a href="#kein-klarer-zielpunkt" id="toc-kein-klarer-zielpunkt" class="nav-link" data-scroll-target="#kein-klarer-zielpunkt">Kein klarer Zielpunkt</a></li>
+  <li><a href="#in-welcher-phase" id="toc-in-welcher-phase" class="nav-link" data-scroll-target="#in-welcher-phase">In welcher Phase?</a></li>
+  <li><a href="#auf-welcher-ebene" id="toc-auf-welcher-ebene" class="nav-link" data-scroll-target="#auf-welcher-ebene">Auf welcher Ebene?</a></li>
+  <li><a href="#was-enden-muss" id="toc-was-enden-muss" class="nav-link" data-scroll-target="#was-enden-muss">Was enden muss</a></li>
+  </ul></li>
+  <li><a href="#fallschritt-ist-rebmatt-in-einer-transformation" id="toc-fallschritt-ist-rebmatt-in-einer-transformation" class="nav-link" data-scroll-target="#fallschritt-ist-rebmatt-in-einer-transformation">Fallschritt: Ist Rebmatt in einer Transformation?</a></li>
+  <li><a href="#reflexion" id="toc-reflexion" class="nav-link" data-scroll-target="#reflexion">Reflexion</a></li>
+  <li><a href="#selbsttest" id="toc-selbsttest" class="nav-link" data-scroll-target="#selbsttest">Selbsttest</a></li>
+  <li><a href="#weiterlesen" id="toc-weiterlesen" class="nav-link" data-scroll-target="#weiterlesen">Weiterlesen</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/CDEteaching/CASgrundlagen/issues/new" class="toc-action"><i class="bi bi-github"></i>Problem melden</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../b0_orientierung/0_chapter.html">Nachhaltigkeit und Transformation</a></li><li class="breadcrumb-item"><a href="../b3_transformation/3_chapter.html"><span class="chapter-title">3 Transformation als Bezugsrahmen</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">3 Transformation als Bezugsrahmen</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>In diesem Kapitel
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Zeitbedarf:</strong> ca. 80 Minuten, plus optionale Vertiefung</p>
+<p>Nach diesem Kapitel können Sie</p>
+<ul>
+<li>erklären, was Transformation von sozialem Wandel und von Optimierung unterscheidet, und Transformation als Prozess und als Ergebnis beschreiben,</li>
+<li>begründen, warum sozial-ökologische Transformation weder ganz geplant noch ganz von selbst geschieht, und warum sie trotzdem Orientierung an Zielen braucht,</li>
+<li>diffusions- und konfliktorientierte Erklärungen von Wandel unterscheiden,</li>
+<li>mit der Multi-Level-Perspektive (Nische, Regime, Landschaft) beschreiben, warum Wandel zäh ist und wann er gelingt, und ihre Grenzen benennen,</li>
+<li>an einem Fall fragen, in welcher Phase und auf welcher Ebene sich etwas verändert und was dafür enden müsste.</li>
+</ul>
+</div>
+</div>
+<section id="einstieg" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="einstieg">Einstieg</h2>
+<p>An der Gemeindeversammlung von Rebmatt ergreift ein Mitglied des Jugendklimarats das Wort: “Wir brauchen keine Massnahmen mehr, wir brauchen eine Transformation.” Applaus aus den hinteren Reihen. Der Präsident des Gewerbevereins antwortet trocken: “Transformation hatten wir schon. Vor dreissig Jahren gab es hier noch zwölf Bauernhöfe und eine Spinnerei. Heute haben wir ein Logistikzentrum und eine Autobahnausfahrt. Gefragt hat uns damals auch niemand.”</p>
+<p>Beide verwenden dasselbe Wort, und beide haben recht. Das zeigt, warum der Begriff so viel verspricht und so wenig klärt. <strong>Was genau ist eigentlich gemeint, wenn von Transformation die Rede ist? Und kann man sie überhaupt gestalten?</strong></p>
+<p>Kapitel 2 hat gezeigt, dass Optimierung allein nicht reicht. Dieses Kapitel liefert den Bezugsrahmen für alles Weitere: Was Transformation ist, wie sie verläuft und wie die Forschung sie erklärt.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>Was wissen Sie schon? Kurzer Check zum Einstieg
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Beantworten Sie die drei Fragen. Wenn alle richtig sind, können Sie Abschnitt 3.1 überfliegen. Die Abschnitte 3.2 bis 3.4 sollten Sie in jedem Fall lesen.</p>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Was unterscheidet <strong>Transformation</strong> vom allgemeinen Begriff des sozialen Wandels?</p>
+<div id="webex-654ea4aeecaa7d65c8e9d6090c699e4c" class="webex-radiogroup" data-answer="bQUYVE0ETVU4">
+<label><input type="radio" autocomplete="off" name="654ea4aeecaa7d65c8e9d6090c699e4c"><span>Transformation meint technische Neuerungen, sozialer Wandel kulturelle</span></label><label><input type="radio" autocomplete="off" name="654ea4aeecaa7d65c8e9d6090c699e4c"><span>Transformation meint strukturelle, krisenbedingte Veränderungen, bei denen bewusste Gestaltung eine grössere Rolle spielt</span></label><label><input type="radio" autocomplete="off" name="654ea4aeecaa7d65c8e9d6090c699e4c"><span>Transformation und sozialer Wandel sind Synonyme</span></label><label><input type="radio" autocomplete="off" name="654ea4aeecaa7d65c8e9d6090c699e4c"><span>Transformation meint jede Veränderung, die schneller als zehn Jahre abläuft</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Sozialer Wandel gilt meist als ungeplantes Ergebnis vieler Entwicklungen. Transformation meint strukturelle, krisenbedingte Veränderungen, bei denen kollektive Gestaltungsversuche wichtiger sind.</p>
+<ul>
+<li>Falsch: Transformation umfasst Technik, Institutionen, Praktiken und Kultur.</li>
+<li>Richtig</li>
+<li>Falsch: Transformation ist enger gefasst.</li>
+<li>Falsch: Tempo ist kein Kriterium.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Karl Polanyi beschrieb 1944 eine “Great Transformation”. Was meinte er damit?</p>
+<div id="webex-a0c8567e2b56f93b4167053a19c92073" class="webex-radiogroup" data-answer="OgBPCBkHG1Vv">
+<label><input type="radio" autocomplete="off" name="a0c8567e2b56f93b4167053a19c92073"><span>Den Zusammenbruch des Staatssozialismus in Osteuropa</span></label><label><input type="radio" autocomplete="off" name="a0c8567e2b56f93b4167053a19c92073"><span>Den Übergang von fossilen zu erneuerbaren Energien</span></label><label><input type="radio" autocomplete="off" name="a0c8567e2b56f93b4167053a19c92073"><span>Die Entstehung der Marktgesellschaft im 19. Jahrhundert</span></label><label><input type="radio" autocomplete="off" name="a0c8567e2b56f93b4167053a19c92073"><span>Die Gründung der Vereinten Nationen nach dem Zweiten Weltkrieg</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Polanyi beschrieb, wie im 19. Jahrhundert Boden, Arbeit und Geld zu Waren wurden und die Marktgesellschaft entstand. Der WBGU knüpfte 2011 mit dem Begriff “Grosse Transformation” bewusst daran an.</p>
+<ul>
+<li>Falsch: Das war Gegenstand der Transformationsforschung der 1990er-Jahre.</li>
+<li>Falsch: Das ist das Anliegen des WBGU (2011).</li>
+<li>Richtig</li>
+<li>Falsch</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Welche Aussage beschreibt die Position der sozialwissenschaftlichen Transformationsforschung zur Gestaltbarkeit am besten?</p>
+<div id="webex-c16111f89e6b412c3fda40ce1d763f32" class="webex-radiogroup" data-answer="OAAaAR0BSghk">
+<label><input type="radio" autocomplete="off" name="c16111f89e6b412c3fda40ce1d763f32"><span>Transformationen sind Mischformen aus gezielter Gestaltung und eigendynamischen Entwicklungen</span></label><label><input type="radio" autocomplete="off" name="c16111f89e6b412c3fda40ce1d763f32"><span>Transformationen lassen sich mit genügend politischem Willen vollständig planen</span></label><label><input type="radio" autocomplete="off" name="c16111f89e6b412c3fda40ce1d763f32"><span>Transformationen werden ausschliesslich durch neue Technologien ausgelöst</span></label><label><input type="radio" autocomplete="off" name="c16111f89e6b412c3fda40ce1d763f32"><span>Transformationen geschehen von selbst, Gestaltung ist wirkungslos</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Die Forschung sieht Gestaltungsmöglichkeiten in einzelnen Bereichen, erwartet aber wenig von der Idee, einen umfassenden Umbau gezielt zu steuern. Transformation ist ein kontingenter, offener Prozess.</p>
+<ul>
+<li>Richtig</li>
+<li>Falsch: Zu viele Ebenen, Interessen und Krisen greifen ineinander.</li>
+<li>Falsch: Technik ist nur ein Element unter vielen.</li>
+<li>Falsch: Gezielte Eingriffe verschieben Bedingungen, wenn auch mit Nebenfolgen.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="was-heisst-transformation" class="level2">
+<h2 class="anchored" data-anchor-id="was-heisst-transformation">3.1 Was heisst Transformation?</h2>
+<section id="wandel-gibt-es-immer-transformation-nicht" class="level3">
+<h3 class="anchored" data-anchor-id="wandel-gibt-es-immer-transformation-nicht">Wandel gibt es immer, Transformation nicht</h3>
+<p>Gesellschaften verändern sich ständig. Die Sozialwissenschaften sprechen von <strong>sozialem Wandel</strong> und meinen damit meist einen ungeplanten Prozess: das Ergebnis des Zusammenwirkens unzähliger Akteure, Ereignisse und Entwicklungen, die niemand als Ganzes steuert <span class="citation" data-cites="brandSozialoekologischeTransformationKrisenzeiten2026">(<a href="../references.html#ref-brandSozialoekologischeTransformationKrisenzeiten2026" role="doc-biblioref">Brand und Bornemann 2026, 25</a>)</span>.</p>
+<p>Der Begriff <strong>Transformation</strong> meint etwas Engeres. <span class="citation" data-cites="brandSozialoekologischeTransformationKrisenzeiten2026">Brand und Bornemann (<a href="../references.html#ref-brandSozialoekologischeTransformationKrisenzeiten2026" role="doc-biblioref">2026, 26</a>)</span> bestimmen ihn über drei Merkmale:</p>
+<ul>
+<li>Es geht um <strong>strukturelle</strong> Veränderungen, nicht um Anpassungen innerhalb bestehender Strukturen.</li>
+<li>Sie sind <strong>krisenbedingt</strong>: Der Anlass ist, dass das Bisherige nicht mehr trägt.</li>
+<li><strong>Kollektive Bemühungen</strong>, die Veränderung bewusst und zielorientiert zu gestalten, spielen eine grössere Rolle als beim allgemeinen sozialen Wandel.</li>
+</ul>
+<p>Damit ist auch die Abgrenzung zu Kapitel 2 klar. Optimierung verbessert, was ist. Transformation verändert die Strukturen, die festlegen, was überhaupt verbessert werden kann.</p>
+</section>
+<section id="transformationen-hat-es-schon-gegeben" class="level3">
+<h3 class="anchored" data-anchor-id="transformationen-hat-es-schon-gegeben">Transformationen hat es schon gegeben</h3>
+<p>Der Begriff ist älter als die Klimadebatte. Karl Polanyi beschrieb in <em>The Great Transformation</em> <span class="citation" data-cites="polanyiGreatTransformation2017">(<a href="../references.html#ref-polanyiGreatTransformation2017" role="doc-biblioref">[1944] 2017</a>)</span>, wie im 19. Jahrhundert die Marktgesellschaft entstand. Erstmals sollten Boden, Arbeit und Geld wie Waren auf Märkten gehandelt werden. Das veränderte nicht nur die Wirtschaft, sondern die ganze Gesellschaft, mit tiefgreifenden sozialen Verwerfungen.</p>
+<p>Wie jung das Wirtschaftsmodell ist, das wir heute für selbstverständlich halten, zeigt ein Blick auf das Wirtschaftswachstum. Über Jahrtausende gab es praktisch keines (2:40 Min.).</p>
+<video controls="" preload="metadata" style="width:100%">
+  <source src="media/k3_wachstum.mp4" type="video/mp4">
+  <track kind="captions" src="media/k3_wachstum.vtt" srclang="de" label="Deutsch">
+</video>
+<p>Was im Ausschnitt nur am Rand vorkommt, ist für die Transformationsdebatte zentral: Die Maschine allein hat das Wachstum nicht ermöglicht. Erst die fossile Energie liess sie rund um die Uhr laufen. Die heutige Transformation ist deshalb auch der Ausstieg aus genau der Energiebasis, auf der die letzte grosse Transformation beruhte.</p>
+<p>Und noch etwas lässt sich aus der Geschichte lernen: Die heutige Ordnung ist nicht naturgegeben, sondern das Ergebnis vieler Zufälle und Weichenstellungen (1:10 Min.).</p>
+<video controls="" preload="metadata" style="width:100%">
+  <source src="media/k3_kapitalismus.mp4" type="video/mp4">
+  <track kind="captions" src="media/k3_kapitalismus.vtt" srclang="de" label="Deutsch">
+</video>
+<p>Was geworden ist, kann sich auch wieder ändern. Diese Einsicht ist eine Voraussetzung dafür, Transformation überhaupt denken zu können.</p>
+<p>In der Transformationsforschung der 1990er- und 2000er-Jahre ging es dann vor allem um politische Regimewechsel: von autoritären zu demokratischen Systemen und von Staatssozialismus zu Marktwirtschaft. Erst mit der Klimakrise erhielt der Begriff seine heutige Bedeutung. Der WBGU forderte 2011 eine <strong>Grosse Transformation</strong> <span class="citation" data-cites="wbguWeltImWandel2011">(<a href="../references.html#ref-wbguWeltImWandel2011" role="doc-biblioref">WBGU 2011</a>)</span>, bewusst in Anlehnung an Polanyi: einen postfossilen Umbau moderner Industriegesellschaften, vorangetrieben von einem aktiven Staat und von Pionier:innen des Wandels.</p>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Vorsicht</span>Pionier:innen des Wandels und was sie erfolgreich macht
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Der WBGU nennt sie <em>Pioniere des Wandels</em>, oft ist auch von <em>Change Agents</em> die Rede: Menschen und Organisationen, die Neues ausprobieren, vorleben und verbreiten, lange bevor es mehrheitsfähig ist. Gute Ideen setzen sich aber nicht von selbst durch. Die Transformationsforscherin Kora Kristof hat untersucht, was Veränderungsprozesse erfolgreich macht <span class="citation" data-cites="kristofWegeWandelWie2010 kristofModelsChangeStrategies2022">(<a href="../references.html#ref-kristofWegeWandelWie2010" role="doc-biblioref">Kristof 2010</a>, <a href="../references.html#ref-kristofModelsChangeStrategies2022" role="doc-biblioref">2022</a>)</span>. Ihre Botschaft: Es gibt keine Rezepte, aber wiederkehrende Erfolgsfaktoren (<a href="#fig-kristof" class="quarto-xref">Abbildung&nbsp;<span>4.1</span></a>). Wer etwas verändern will, braucht eine tragfähige Idee, muss die richtigen Akteure einbinden, den Prozess bewusst gestalten und auf Zeitfenster und Pfadabhängigkeiten achten. Im Zentrum steht ein Rat, der vielen schwerfällt: <strong>Widerstände nutzen, statt sie zu bekämpfen.</strong> Widerstand zeigt, wo eine Idee oder ein Prozess noch nicht passt <span class="citation" data-cites="kristofModelsChangeStrategies2022">(<a href="../references.html#ref-kristofModelsChangeStrategies2022" role="doc-biblioref">Kristof 2022, 256</a>)</span>.</p>
+<div id="fig-kristof" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Kreisdiagramm. In der Mitte: Widerstände nutzen, um Idee und Prozess weiterzuentwickeln. Darum herum vier Erfolgsfaktoren: tragfähige Ideen entwickeln, Akteure einbinden (Change Agents, Zielgruppe, weitere Akteure), Prozess professionell gestalten, Zeit berücksichtigen (Pfadabhängigkeiten, Zeitfenster, Timing). Zwischen den Faktoren die Eigenschaften des Wandels: komplex, dynamisch, systemisch, interaktiv. Den Rahmen bilden politische Rahmenbedingungen, Veränderungskultur und Lernprozesse.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-kristof-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/kristof_erfolgsfaktoren.png" class="img-fluid figure-img" style="width:85.0%" alt="Kreisdiagramm. In der Mitte: Widerstände nutzen, um Idee und Prozess weiterzuentwickeln. Darum herum vier Erfolgsfaktoren: tragfähige Ideen entwickeln, Akteure einbinden (Change Agents, Zielgruppe, weitere Akteure), Prozess professionell gestalten, Zeit berücksichtigen (Pfadabhängigkeiten, Zeitfenster, Timing). Zwischen den Faktoren die Eigenschaften des Wandels: komplex, dynamisch, systemisch, interaktiv. Den Rahmen bilden politische Rahmenbedingungen, Veränderungskultur und Lernprozesse.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-kristof-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;4.1: Erfolgsfaktoren für Veränderungsprozesse. Quelle: Vereinfachte eigene Darstellung nach <span class="citation" data-cites="kristofWegeWandelWie2010">Kristof (<a href="../references.html#ref-kristofWegeWandelWie2010" role="doc-biblioref">2010</a>)</span> und <span class="citation" data-cites="kristofModelsChangeStrategies2022">Kristof (<a href="../references.html#ref-kristofModelsChangeStrategies2022" role="doc-biblioref">2022</a>)</span>.
+</figcaption>
+</figure>
+</div>
+<p>Kristof betont zudem, dass zum Aufbau des Neuen immer der Abbau des Alten gehört (<em>Exnovation</em>) und dass sich Lösungen zuerst im Kleinen erproben lassen, etwa in Pilotprojekten und Reallaboren <span class="citation" data-cites="kristofModelsChangeStrategies2022">(<a href="../references.html#ref-kristofModelsChangeStrategies2022" role="doc-biblioref">Kristof 2022, 258</a>)</span>. Beides greifen Abschnitt 3.4 und Kapitel 6 wieder auf.</p>
+</div>
+</div>
+</section>
+<section id="prozess-und-ergebnis" class="level3">
+<h3 class="anchored" data-anchor-id="prozess-und-ergebnis">Prozess und Ergebnis</h3>
+<p>Wer von Transformation spricht, kann zweierlei meinen.</p>
+<p><strong>Transformation als Ergebnis</strong> ist die Summe zusammenhängender Veränderungen: in Infrastrukturen und Technologien, Märkten, Politik und Institutionen, Wissenschaft, alltäglichen Praktiken und den Geschichten, die eine Gesellschaft über sich erzählt. Bis hin zu Selbstverständnissen und Beziehungen, zwischen Menschen, zwischen Menschen und Dingen und zwischen Menschen und dem, was wir bisher als “Umwelt” behandelt haben. Erst wenn sich viele dieser Bereiche gemeinsam verschoben haben und sich gegenseitig stabilisieren, ist eine Transformation vollzogen.</p>
+<p><strong>Transformation als Prozess</strong> ist eine Zwischenzeit: ein Ringen zwischen Alt und Neu, in dem das Alte noch nicht abgelöst und das Neue noch nicht etabliert ist. Der italienische Philosoph Antonio Gramsci hat diese Zwischenzeit in den 1930er-Jahren im Gefängnis beschrieben:</p>
+<blockquote class="blockquote">
+<p>“Die Krise besteht gerade in der Tatsache, dass das Alte stirbt und das Neue nicht zur Welt kommen kann: in diesem Interregnum kommt es zu den unterschiedlichsten Krankheitserscheinungen.” <span class="citation" data-cites="gramsciGefaengnishefteKritischeGesamtausgabe1991">(<a href="../references.html#ref-gramsciGefaengnishefteKritischeGesamtausgabe1991" role="doc-biblioref">Gramsci 1991</a>, Heft 3, §34, S. 354f.)</span></p>
+</blockquote>
+<p>Wer heute in Nachhaltigkeitsprojekten arbeitet, arbeitet in dieser Zwischenzeit. Viele Erfahrungen, die sich wie Scheitern anfühlen, sind typisch für sie: Neues entsteht, bleibt aber in der Nische. Altes verliert an Legitimität, hält sich aber hartnäckig. Konflikte nehmen zu statt ab.</p>
+</section>
+<section id="kreative-spannung" class="level3">
+<h3 class="anchored" data-anchor-id="kreative-spannung">Kreative Spannung</h3>
+<p>Wie hält man diese Zwischenzeit aus, ohne zu resignieren? Der Organisationsforscher Peter Senge beschreibt eine Haltung, die er <strong>kreative Spannung</strong> nennt <span class="citation" data-cites="sengeFifthDisciplineArt1990">(<a href="../references.html#ref-sengeFifthDisciplineArt1990" role="doc-biblioref">Senge 1990</a>)</span>. Sie entsteht, wenn man zwei Dinge gleichzeitig im Blick behält: eine klare, ungeschönte Sicht auf die gegenwärtige Realität und eine Vorstellung davon, was man erreichen will. Die Lücke zwischen beiden erzeugt Energie zum Handeln, wie ein gespanntes Gummiband. Wer nur die Realität sieht, resigniert. Wer nur die Vision sieht, verliert den Boden. Senge erklärt die Idee in einem kurzen Video <span class="citation" data-cites="sengePeterSengeCreative2013">(<a href="../references.html#ref-sengePeterSengeCreative2013" role="doc-biblioref">Senge 2013</a>)</span>.</p>
+<p>In einer Polykrise ist diese Haltung besonders wichtig. Sie verlangt, nüchtern anzuerkennen, wie gross die Lücke ist, und trotzdem an einem Ziel festzuhalten. Woher ein solches Ziel kommen kann, ist Thema am Ende von Abschnitt 3.2.</p>
+</section>
+</section>
+<section id="emergent-oder-gestaltbar" class="level2">
+<h2 class="anchored" data-anchor-id="emergent-oder-gestaltbar">3.2 Emergent oder gestaltbar?</h2>
+<section id="zwei-positionen" class="level3">
+<h3 class="anchored" data-anchor-id="zwei-positionen">Zwei Positionen</h3>
+<p>Lässt sich eine Transformation planen? Die Frage klingt akademisch, entscheidet aber darüber, was Sie sich in der Praxis vornehmen können.</p>
+<p><strong>Emergenz.</strong> Ein grosser Teil der Sozialwissenschaften versteht gesellschaftlichen Wandel als <em>emergent</em>: Er entsteht aus dem Zusammenspiel vieler Akteure und Entwicklungen und lässt sich nicht gezielt herbeiführen. Ob ein globaler Strukturwandel wie die Dekarbonisierung bewusst gesteuert werden kann, wird deshalb meist skeptisch beurteilt <span class="citation" data-cites="brandSozialoekologischeTransformationKrisenzeiten2026">(<a href="../references.html#ref-brandSozialoekologischeTransformationKrisenzeiten2026" role="doc-biblioref">Brand und Bornemann 2026, 25f</a>.)</span>.</p>
+<p><strong>Gestaltung.</strong> Akteursorientierte Ansätze, vor allem aus der Politikwissenschaft, betonen die Handlungsmöglichkeiten von Regierungen, Bewegungen, Unternehmen und Verwaltungen. Krisen und Katastrophen öffnen Gelegenheitsfenster, in denen sich viel bewegen lässt. Noch optimistischer sind manche naturwissenschaftlichen Visionen eines globalen “Erdsystemmanagements”.</p>
+</section>
+<section id="weder-plan-noch-zufall" class="level3">
+<h3 class="anchored" data-anchor-id="weder-plan-noch-zufall">Weder Plan noch Zufall</h3>
+<p>Die sozialwissenschaftliche Transformationsforschung bezieht eine mittlere Position. Sie sieht durchaus Gestaltungsmöglichkeiten in einzelnen Bereichen, etwa im Energiesystem einer Stadt oder in einer Branche. Sie erwartet aber wenig von der Idee, einen umfassenden gesellschaftlichen Umbau gezielt zu steuern <span class="citation" data-cites="brandSozialoekologischeTransformationKrisenzeiten2026">(<a href="../references.html#ref-brandSozialoekologischeTransformationKrisenzeiten2026" role="doc-biblioref">Brand und Bornemann 2026, 28</a>)</span>.</p>
+<p>Der Grund: Zu viele Ebenen, Handlungsfelder, Interessen und Konfliktparteien greifen ineinander. Institutionen, Wirtschaftsstrukturen, Technik und kulturelle Orientierungen müssten sich gemeinsam zu einem neuen, sich selbst stabilisierenden Gefüge zusammenfinden. Wer dies am Reissbrett planen will, unterschätzt die Lage. Rolf Reissig spricht deshalb von Mischformen aus</p>
+<blockquote class="blockquote">
+<p>“intentionalen, eingreifenden, gestaltenden und zugleich eigendynamischen, evolutionären Entwicklungsprozessen” <span class="citation" data-cites="reissigGesellschaftsTransformationIm212009 brandSozialoekologischeTransformationKrisenzeiten2026">(<a href="../references.html#ref-reissigGesellschaftsTransformationIm212009" role="doc-biblioref">Reissig 2009, 34</a>; zit. nach <a href="../references.html#ref-brandSozialoekologischeTransformationKrisenzeiten2026" role="doc-biblioref">Brand und Bornemann 2026, 28</a>)</span>.</p>
+</blockquote>
+<p>Zielgerichtete Eingriffe verschieben meist nur die Bedingungen, unter denen andere handeln, und erzeugen dabei immer neue, nicht beabsichtigte Nebenfolgen. Ob eine Transformation gelingt, hängt zudem von Dingen ab, die niemand in der Hand hat: von der Trägheit bestehender Strukturen, von Kräfteverhältnissen und von Krisen, die sich überlagern. Brand und Bornemann nennen sie deshalb einen “kontingenten, offenen Entwicklungsprozess”. Er kann über viele kleine, umkämpfte Schritte zu tiefgreifenden Veränderungen führen. Er kann aber ebenso gut scheitern und in Rückschritte münden <span class="citation" data-cites="brandSozialoekologischeTransformationKrisenzeiten2026">(<a href="../references.html#ref-brandSozialoekologischeTransformationKrisenzeiten2026" role="doc-biblioref">Brand und Bornemann 2026, 29</a>)</span>.</p>
+</section>
+<section id="was-das-für-die-praxis-heisst" class="level3">
+<h3 class="anchored" data-anchor-id="was-das-für-die-praxis-heisst">Was das für die Praxis heisst</h3>
+<p>Das klingt ernüchternd, ist aber entlastend. Wer in einer Gemeinde, einem Unternehmen oder einer Verwaltung arbeitet, muss die Transformation nicht steuern. Die Aufgabe ist bescheidener und realistischer:</p>
+<ul>
+<li><strong>Bedingungen verschieben</strong> statt Ergebnisse planen: Regeln ändern, Räume für Neues öffnen, Anreize umbauen.</li>
+<li><strong>Emergentes erkennen und verstärken:</strong> Was entwickelt sich bereits von selbst in die gewünschte Richtung? Was ist darauf angewiesen, gefördert, geschützt oder verbreitet zu werden?</li>
+<li><strong>Mit Nebenfolgen rechnen:</strong> Jede Intervention verändert das System, in das sie eingreift. Lernen und Nachsteuern gehören deshalb von Anfang an dazu.</li>
+</ul>
+<p>Transformation heisst also kleine Schritte bei grossen Visionen. Keine Blaupausen, sondern dort ansetzen, wo sich Zukünfte im Kleinen bereits zeigen. Damit wird Transformation auch zu einer Verteilungsfrage: Welche dieser Zukünfte erhalten Aufmerksamkeit, Geld und Raum, und welche nicht?</p>
+</section>
+<section id="wohin-orientierung-braucht-ziele" class="level3">
+<h3 class="anchored" data-anchor-id="wohin-orientierung-braucht-ziele">Wohin? Orientierung braucht Ziele</h3>
+<p>Kleine Schritte allein ergeben noch keine Richtung. Damit sich viele Schritte zu einer Transformation summieren, braucht es eine gemeinsame Vorstellung davon, wohin es gehen soll. Das ist der radikale Teil der radikal inkrementellen Transformation nach Göpel (Abschnitt 2.4) und die Vision in Senges kreativer Spannung (Abschnitt 3.1). Man spricht von <strong>Zielwissen</strong> oder Orientierungswissen: Wissen darüber, was wünschbar ist und welche Ziele gelten sollen. Es lässt sich nicht aus Fakten ableiten, sondern muss ausgehandelt werden. Wie Zielwissen mit dem Wissen über Systeme und über Wege des Wandels zusammenspielt, vertiefen wir an den Präsenztagen.</p>
+<p>Ein Weg, Ziele handlungsleitend zu machen, sind <strong>Missionen</strong> im Sinne der Ökonomin Mariana Mazzucato <span class="citation" data-cites="mazzucatoMissionEconomyMoonshot2022">(<a href="../references.html#ref-mazzucatoMissionEconomyMoonshot2022" role="doc-biblioref">2022</a>)</span>. Ihr Vorbild ist die Mondlandung: ein kühnes, aber klar umrissenes Ziel mit Frist, das viele Akteure über Sektoren hinweg auf eine Richtung ausrichtet, ohne den Weg im Detail vorzugeben. Netto null bis 2040 könnte für Rebmatt ein solches Ziel sein. Bisher fehlen allerdings die Zwischenziele, Instrumente und Allianzen, die aus einem Ziel eine Mission machen.</p>
+<p>Orientierung können auch Zukunftsbilder geben, die sich auf Wissen über Systeme stützen und trotzdem über das Bestehende hinausdenken. Zwei Romane zeigen, wie das aussehen kann. In <em>The Ministry for the Future</em> von Kim Stanley Robinson <span class="citation" data-cites="robinsonMinistryFuture2020">(<a href="../references.html#ref-robinsonMinistryFuture2020" role="doc-biblioref">2020</a>)</span> richtet eine neue UNO-Behörde nach einer tödlichen Hitzewelle das Geld- und Finanzsystem auf den Klimaschutz aus, etwa mit einer “Carbon Coin” für dauerhaft gespeichertes CO₂. In <em>Another Now</em> von Yanis Varoufakis <span class="citation" data-cites="varoufakisAnotherNowDispatches2020">(<a href="../references.html#ref-varoufakisAnotherNowDispatches2020" role="doc-biblioref">2020</a>)</span> gehören Unternehmen ihren Beschäftigten, und alle Menschen haben ein Konto bei der Zentralbank. Man muss diese Entwürfe nicht teilen. Sie wirken wie Leuchttürme: Sie zeigen nicht den Weg, aber eine Richtung, und sie machen sichtbar, dass auch grosse Strukturen veränderbar sind.</p>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Vorsicht</span>Aus der Forschung am CDE: Städtische Gemeingüter als Transformationspfade
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Das Projekt <a href="https://www.cde.unibe.ch/forschung/projekte/commonpaths__transitionspfade_zur_staedtischen_nachhaltigkeit/index_ger.html">COMMONPATHS</a> (2023-2027, unter Leitung des Geographischen Instituts der Universität Bern) untersucht gemeinschaftlich verwaltete Ressourcen in Städten in Ghana und der Schweiz: Quartiergärten, gemeinnützige Wohnbaugenossenschaften und Initiativen rund um Lebensmittel. Es fragt, warum manche dieser Gemeingüter erfolgreich sind und andere scheitern, und welche Wege in eine Gesellschaft ohne Wachstumszwang sie aufzeigen.</p>
+<p>Solche Initiativen entstehen meist von unten. Ob sie sich halten und verbreiten, hängt aber auch von Regeln, Boden und Förderung ab, also von Gestaltung. Das Repair-Café im alten Feuerwehrmagazin von Rebmatt wäre ein kleines Beispiel.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warnung</span>Grenzen dieser Unterscheidung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>“Emergent” und “gestaltet” sind Pole, keine Schubladen. Fast jede Veränderung hat Anteile von beidem. Die E-Bikes, die in Rebmatt seit einigen Jahren boomen, haben sich ohne Gemeinderatsbeschluss verbreitet. Ohne Kaufprämien mancher Gemeinden und Energieversorger, ohne Ladeinfrastruktur und ohne sichere Velowege wären es aber weniger. Wichtiger als die Einordnung ist die Frage, wo Gestaltung an emergente Entwicklungen anknüpfen kann.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="wie-wandel-erklärt-wird" class="level2">
+<h2 class="anchored" data-anchor-id="wie-wandel-erklärt-wird">3.3 Wie Wandel erklärt wird</h2>
+<section id="ausbreitung-oder-konflikt" class="level3">
+<h3 class="anchored" data-anchor-id="ausbreitung-oder-konflikt">Ausbreitung oder Konflikt?</h3>
+<p>Wenn sich etwas grundlegend verändert, wie kommt das zustande? <span class="citation" data-cites="decastroTransformationsSustainabilityProcesses2025"><span class="nocase">de Castro et al.</span> (<a href="../references.html#ref-decastroTransformationsSustainabilityProcesses2025" role="doc-biblioref">2025</a>)</span> unterscheiden zwei Familien von Theorien, die der Transformationsforschung zugrunde liegen.</p>
+<p><strong>Diffusionsorientierte Theorien</strong> sehen den Ausgangspunkt von Wandel in Neuerungen, die sich ausbreiten. Einzelne probieren etwas Neues aus, weil es ihnen Vorteile bringt. Andere ahmen es nach, bis es sich durchsetzt, ähnlich wie sich eine Ansteckung in einer Bevölkerung verbreitet. Zu dieser Familie gehören Vorstellungen von sozialen Kipppunkten, vom Wandel sozialer Normen und von der Verbreitung neuer Technologien.</p>
+<p><strong>Konfliktorientierte Theorien</strong> sehen den Motor von Wandel nicht in der Nachahmung, sondern im Konflikt zwischen Gruppen. Ungleiche Machtverhältnisse wirken als Bremse. Veränderungen in Bevölkerung, Technik oder Raum verschärfen Konflikte, und erst diese Konflikte bringen schliesslich Veränderung hervor.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Diffusionsorientiert</th>
+<th>Konfliktorientiert</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Was treibt Wandel?</strong></td>
+<td>Neuerungen, die Vorteile bringen und nachgeahmt werden</td>
+<td>Auseinandersetzungen zwischen Gruppen mit ungleicher Macht</td>
+</tr>
+<tr class="even">
+<td><strong>Was bremst?</strong></td>
+<td>Gewohnheiten, fehlende Information, hohe Kosten des Umstiegs</td>
+<td>Interessen und Macht derer, die vom Bestehenden profitieren</td>
+</tr>
+<tr class="odd">
+<td><strong>Typische Begriffe</strong></td>
+<td>Innovation, Nische, Skalierung, Kipppunkt</td>
+<td>Macht, Interessen, Hegemonie, Gerechtigkeit</td>
+</tr>
+<tr class="even">
+<td><strong>Blinder Fleck</strong></td>
+<td>Wer verliert, und wer verhindert?</td>
+<td>Wie entsteht konkret Neues, und wie verbreitet es sich?</td>
+</tr>
+<tr class="odd">
+<td><strong>Frage an Rebmatt</strong></td>
+<td>Wie verbreiten sich E-Bikes, Carsharing, Wärmepumpen?</td>
+<td>Wer hat das Referendum gegen die Begegnungszone ergriffen, und warum mit Erfolg?</td>
+</tr>
+</tbody>
+</table>
+<p>Beide Perspektiven erfassen etwas Richtiges. Das Problem beginnt, wenn man nur eine davon verwendet, ohne es zu merken. Wer nur auf Diffusion schaut, plant Pilotprojekte und Kommunikationskampagnen und wundert sich, dass das Neue in der Nische bleibt. Wer nur auf Konflikt schaut, sieht überall Blockaden und übersieht, was sich bereits verändert. Mit Macht und Konflikt befasst sich Kapitel 5 ausführlicher.</p>
+</section>
+<section id="die-multi-level-perspektive" class="level3">
+<h3 class="anchored" data-anchor-id="die-multi-level-perspektive">Die Multi-Level-Perspektive</h3>
+<p>Die <strong>Multi-Level-Perspektive</strong> (MLP) ist das in der Nachhaltigkeitsforschung am weitesten verbreitete Modell dafür, wie gesellschaftliche Teilsysteme sich grundlegend verändern <span class="citation" data-cites="geelsSociotechnicalTransitionsSustainability2019">(<a href="../references.html#ref-geelsSociotechnicalTransitionsSustainability2019" role="doc-biblioref">Geels 2019</a>)</span>. Sie stammt aus der Transition-Forschung, die den Wandel einzelner gesellschaftlicher Teilsysteme wie Energie, Mobilität oder Ernährung untersucht, und wurde zunächst für technische Umbrüche verwendet, etwa den Übergang vom Segelschiff zum Dampfschiff oder heute die erneuerbaren Energien. Inzwischen wird sie auch für soziale Innovationen genutzt, von Carsharing über Repair-Cafés bis zu alternativen Ernährungsnetzwerken <span class="citation" data-cites="moserNachhaltigkeitsinitiativenUndIhr2025">(<a href="../references.html#ref-moserNachhaltigkeitsinitiativenUndIhr2025" role="doc-biblioref">Moser et al. 2025</a>)</span>. An den Präsenztagen arbeiten wir mit ihr. Hier lernen Sie die Grundbegriffe kennen.</p>
+<section id="warum-wandel-so-zäh-ist-das-regime" class="level4">
+<h4 class="anchored" data-anchor-id="warum-wandel-so-zäh-ist-das-regime">Warum Wandel so zäh ist: das Regime</h4>
+<p>Die MLP beginnt mit einer Erklärung dafür, warum sich so wenig verändert. Gesellschaftliche Teilsysteme wie das Energie-, das Mobilitäts- oder das Ernährungssystem bestehen aus vielen Elementen: Technologien und Infrastrukturen, Märkten und Unternehmen, Gesetzen und Förderprogrammen, Wissen und Forschung, sozialen Praktiken und kulturellen Werten. Diese Elemente haben sich über lange Zeit aufeinander eingespielt. Die MLP nennt ein solches eingespieltes Gefüge ein <strong>sozio-technisches Regime</strong>.</p>
+<p>Weil die Elemente ineinandergreifen, ist das Regime sehr stabil. Veränderungen geschehen vor allem <em>inkrementell</em>, entlang der eingeschlagenen Pfade. Radikale Neuerungen haben es schwer, und viele Beteiligte haben auch kein Interesse daran <span class="citation" data-cites="moserNachhaltigkeitsinitiativenUndIhr2025">(<a href="../references.html#ref-moserNachhaltigkeitsinitiativenUndIhr2025" role="doc-biblioref">Moser et al. 2025, 30</a>)</span>.</p>
+<p>Das Mobilitätsregime in Rebmatt ist ein gutes Beispiel. Die Kantonsstrasse, die Parkplatzvorschriften, das Einkaufszentrum am Ortsrand, die Pendeldistanzen, die Steuerabzüge für den Arbeitsweg, die Gewohnheit, für jeden Einkauf ins Auto zu steigen, und die Vorstellung “Auto heisst Freiheit”: All das stützt sich gegenseitig. Wer nur an einem Element ansetzt, etwa mit einer Kampagne für das Velo, stösst auf den Widerstand aller anderen.</p>
+</section>
+<section id="drei-ebenen" class="level4">
+<h4 class="anchored" data-anchor-id="drei-ebenen">Drei Ebenen</h4>
+<p>Die MLP beschreibt grundlegenden Wandel als Zusammenspiel von drei Ebenen (siehe <a href="#fig-mlp" class="quarto-xref">Abbildung&nbsp;<span>4.2</span></a>) <span class="citation" data-cites="geelsSociotechnicalTransitionsSustainability2019 moserNachhaltigkeitsinitiativenUndIhr2025">(<a href="../references.html#ref-geelsSociotechnicalTransitionsSustainability2019" role="doc-biblioref">Geels 2019</a>; <a href="../references.html#ref-moserNachhaltigkeitsinitiativenUndIhr2025" role="doc-biblioref">Moser et al. 2025, 28–31</a>)</span>:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ebene</th>
+<th>Was ist das?</th>
+<th>Beispiele aus Rebmatt und darüber hinaus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Nische</strong></td>
+<td>Geschützte Räume, in denen Neues ausprobiert wird, abgeschirmt vom Druck der etablierten Märkte: Start-ups, Pilotprojekte, Forschungslabors, aber auch der Quartiertreff oder eine Gruppe engagierter Menschen</td>
+<td>Repair-Café im alten Feuerwehrmagazin, Carsharing-Verein, Wohnbaugenossenschaft mit wenig Wohnfläche pro Person</td>
+</tr>
+<tr class="even">
+<td><strong>Regime</strong></td>
+<td>Das eingespielte Gefüge von Technik, Infrastruktur, Märkten, Regeln, Praktiken und Werten in einem Teilsystem. Es stabilisiert und reproduziert sich selbst</td>
+<td>Mobilitätsregime mit Kantonsstrasse, Parkplatzpflicht und Autopendeln; Wärmeregime mit Öl- und Gasheizungen</td>
+</tr>
+<tr class="odd">
+<td><strong>Landschaft</strong></td>
+<td>Langsame, grossräumige Entwicklungen und plötzliche Schocks, die niemand in einem Teilsystem direkt beeinflussen kann</td>
+<td>Klimawandel, Wertewandel, Pandemie, Energiepreiskrise, Klimabewegung</td>
+</tr>
+</tbody>
+</table>
+<p>Die Landschaft übt Druck auf das Regime aus. Langsame Entwicklungen wie der Klimawandel stellen bestehende Lösungen allmählich in Frage. Plötzliche Ereignisse wie eine Pandemie, eine Finanzkrise oder ein Atomunfall können das Regime ins Wanken bringen. Dann öffnen sich <strong>Gelegenheitsfenster</strong>, durch die Nischeninnovationen in das Regime vordringen und zum neuen Normalzustand werden können. Das gelingt allerdings nur, wenn in den Nischen bereits erprobte, verbreitungsfähige Lösungen vorhanden sind <span class="citation" data-cites="moserNachhaltigkeitsinitiativenUndIhr2025">(<a href="../references.html#ref-moserNachhaltigkeitsinitiativenUndIhr2025" role="doc-biblioref">Moser et al. 2025, 30f</a>.)</span>.</p>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Vorsicht</span>Beispiel: Der deutsche Atomausstieg
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Nach der Reaktorkatastrophe von Fukushima im März 2011 beschloss Deutschland innerhalb weniger Monate, alle Atomkraftwerke bis 2022 abzuschalten. Von aussen sah das aus wie ein plötzlicher Kurswechsel. Tatsächlich lagen hinter dem Entscheid rund vierzig Jahre Vorarbeit: die Anti-Atom-Bewegung seit den 1970er-Jahren, die Gründung der Grünen, der Atomkonsens von 2000 und eine wachsende Branche erneuerbarer Energien. Japan, das von der Katastrophe direkt betroffen war, nahm seine Reaktoren zwar vorübergehend vom Netz, stieg aber nicht aus.</p>
+<p>Der Schock auf der Landschaftsebene öffnete das Fenster. Durch das Fenster kam nur, was bereits vorbereitet war.</p>
+</div>
+</div>
+<p>Ähnliches zeigt sich im Kleinen. Der Solarboom nach der Energiepreiskrise 2022 wäre kaum zu bewältigen gewesen, hätten Energiegenossenschaften nicht schon jahrelang Modelle vom Selbstbau bis zur Miete von Dachflächen ausprobiert <span class="citation" data-cites="moserZivilgesellschaftlicheNachhaltigkeitsinitiativenSchweiz2025">(<a href="../references.html#ref-moserZivilgesellschaftlicheNachhaltigkeitsinitiativenSchweiz2025" role="doc-biblioref">Moser und Bader 2025, 12</a>)</span>.</p>
+</section>
+<section id="vier-phasen" class="level4">
+<h4 class="anchored" data-anchor-id="vier-phasen">Vier Phasen</h4>
+<p>Die MLP beschreibt auch, wie sich eine Nischeninnovation über die Zeit verbreitet. Die Abbildung zeigt beides zusammen, die drei Ebenen und die zeitliche Abfolge. Die mittlere Ebene heisst dort <em>Subsysteme</em>. Gemeint sind die etablierten Regime, zum Beispiel das Energie- oder das Ernährungssystem.</p>
+<div id="fig-mlp" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Grafik mit drei horizontalen Ebenen, Landschaft oben, Subsysteme in der Mitte und Nischen unten, und einer Zeitachse mit vier Phasen. In Phase 1 entstehen in der Nische viele kleine, unverbundene Initiativen, manche scheitern. In Phase 2 stimmen sie ihre Prozesse aufeinander ab. In Phase 3 bewegen sich gebündelte Initiativen nach oben und nutzen Gelegenheitsfenster, die durch Druck von der Landschaftsebene entstehen. In Phase 4 bilden sie ein neues Gefüge aus Märkten, Politik, Wissenschaft, Industrie, Technologie und Kultur auf der Ebene der Subsysteme.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mlp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/mlp_phasen.jpg" class="img-fluid figure-img" alt="Grafik mit drei horizontalen Ebenen, Landschaft oben, Subsysteme in der Mitte und Nischen unten, und einer Zeitachse mit vier Phasen. In Phase 1 entstehen in der Nische viele kleine, unverbundene Initiativen, manche scheitern. In Phase 2 stimmen sie ihre Prozesse aufeinander ab. In Phase 3 bewegen sich gebündelte Initiativen nach oben und nutzen Gelegenheitsfenster, die durch Druck von der Landschaftsebene entstehen. In Phase 4 bilden sie ein neues Gefüge aus Märkten, Politik, Wissenschaft, Industrie, Technologie und Kultur auf der Ebene der Subsysteme.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-mlp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;4.2: Phasen der Verbreitung von Innovationen aus Nachhaltigkeitsinitiativen in der Multi-Level-Perspektive. Quelle: <span class="citation" data-cites="moserNachhaltigkeitsinitiativenUndIhr2025">Moser et al. (<a href="../references.html#ref-moserNachhaltigkeitsinitiativenUndIhr2025" role="doc-biblioref">2025, 29</a>)</span>, in Anlehnung an <span class="citation" data-cites="geelsSociotechnicalTransitionsSustainability2019">Geels (<a href="../references.html#ref-geelsSociotechnicalTransitionsSustainability2019" role="doc-biblioref">2019, 191</a>)</span>, CC BY 4.0.
+</figcaption>
+</figure>
+</div>
+<p><span class="citation" data-cites="moserNachhaltigkeitsinitiativenUndIhr2025">Moser et al. (<a href="../references.html#ref-moserNachhaltigkeitsinitiativenUndIhr2025" role="doc-biblioref">2025, 31–33</a>)</span> unterscheiden in Anlehnung an <span class="citation" data-cites="geelsSociotechnicalTransitionsSustainability2019">Geels (<a href="../references.html#ref-geelsSociotechnicalTransitionsSustainability2019" role="doc-biblioref">2019</a>)</span> vier Phasen:</p>
+<ol type="1">
+<li><strong>Experimentieren:</strong> Einzelne Initiativen probieren neue Ideen aus, meist ohne voneinander zu wissen. Die Unsicherheit ist gross, viele scheitern, und Pionier:innen brennen aus. Bewilligungsverfahren, höhere Kosten und das Misstrauen von Kundschaft und Behörden machen es ihnen schwer.</li>
+<li><strong>Stabilisieren:</strong> Erste Initiativen fassen Fuss, andere ahmen sie nach. Die Initiativen tauschen sich aus, bewährte Vorgehensweisen setzen sich durch, Netzwerke und Dachorganisationen entstehen. Aus vielen einzelnen Projekten wird eine <em>globale Nische</em>.</li>
+<li><strong>Diffundieren und Aufbrechen:</strong> Die Innovation wird zu einer ernsthaften Konkurrenz für das Bestehende. Jetzt kommt starker Gegenwind aus dem Regime. Der Durchbruch gelingt oft nur, wenn sich zugleich auf der Landschaftsebene ein Gelegenheitsfenster öffnet.</li>
+<li><strong>Institutionalisieren und Verankern:</strong> Die Innovation wird zur neuen Normalität. Sie ist in Standards, Gesetzen, Abläufen und Gewohnheiten verankert, etwa wenn Grossverteiler Gemüse unverpackt anbieten oder ein Standard gesetzlich vorgeschrieben wird.</li>
+</ol>
+<p>Solche Prozesse dauern Jahre bis Jahrzehnte, und die meisten guten Ideen schaffen es nicht bis in Phase 4. Versteht man Transformation aber als gesellschaftlichen Lernprozess und nicht als Erfolg einzelner Initiativen, ist auch ein Scheitern in frühen Phasen ein Beitrag: wenn andere daraus lernen.</p>
+</section>
+<section id="was-die-mlp-gut-erklärt-und-was-nicht" class="level4">
+<h4 class="anchored" data-anchor-id="was-die-mlp-gut-erklärt-und-was-nicht">Was die MLP gut erklärt und was nicht</h4>
+<p>Die MLP ist eine Heuristik, keine Theorie, die Abläufe vorhersagt. Ihre Stärke liegt darin, sichtbar zu machen, warum gute Ideen in der Nische stecken bleiben und warum es für einen Durchbruch das Zusammenspiel aller drei Ebenen braucht. An ihr wurde aber auch viel Kritik geübt, die <span class="citation" data-cites="geelsSociotechnicalTransitionsSustainability2019">Geels (<a href="../references.html#ref-geelsSociotechnicalTransitionsSustainability2019" role="doc-biblioref">2019</a>)</span> selbst aufgearbeitet hat:</p>
+<ul>
+<li><strong>Zu viel Hoffnung auf die Nische:</strong> Die frühe MLP setzte stark auf Innovation von unten. Dass das Regime auch gezielt abgebaut werden muss (<em>unmaking</em>, siehe 3.4), kam zu kurz.</li>
+<li><strong>Zu wenig Akteur:innen und Macht:</strong> Die Ebenen wirken fast wie Mechanik. Wer im Regime Widerstand leistet, mit welchen Ressourcen, und wie Konflikte ausgetragen werden, bleibt unterbelichtet. Hier ergänzen die konfliktorientierten Theorien.</li>
+<li><strong>Zu wenig Alltag:</strong> Die MLP schaut auf Technologien und Teilsysteme, kaum auf das, was Menschen tagtäglich tun, beim Kochen, Pendeln oder Heizen. Hier setzt die Theorie sozialer Praktiken an <span class="citation" data-cites="kellerConnectingMultilevelperspectiveSocial2022">(<a href="../references.html#ref-kellerConnectingMultilevelperspectiveSocial2022" role="doc-biblioref">Keller et al. 2022</a>)</span>, die wir an den Präsenztagen vertiefen.</li>
+</ul>
+<p>Die MLP mit Akteur:innen, Macht und Praktiken zu verbinden, ist eine der Aufgaben, an denen wir an den Präsenztagen weiterarbeiten.</p>
+</section>
+</section>
+</section>
+<section id="transformation-als-bewegliches-ziel" class="level2">
+<h2 class="anchored" data-anchor-id="transformation-als-bewegliches-ziel">3.4 Transformation als bewegliches Ziel</h2>
+<section id="kein-klarer-zielpunkt" class="level3">
+<h3 class="anchored" data-anchor-id="kein-klarer-zielpunkt">Kein klarer Zielpunkt</h3>
+<p><span class="citation" data-cites="decastroTransformationsSustainabilityProcesses2025"><span class="nocase">de Castro et al.</span> (<a href="../references.html#ref-decastroTransformationsSustainabilityProcesses2025" role="doc-biblioref">2025</a>)</span> werten zahlreiche Fallstudien aus, von Landrechten in Konfliktgebieten bis zur Agrarpolitik in Deutschland. Ihr Fazit: Transformation ist ein <em>moving target</em>, ein bewegliches Ziel, das sich kaum festnageln lässt. Jede Analyse erfasst deshalb nur einen Ausschnitt. Umso wichtiger ist es, offenzulegen, welchen Ausschnitt man betrachtet. Die Autor:innen schlagen zwei Fragen vor: in welcher <strong>Phase</strong> und auf welcher <strong>Ebene</strong>?</p>
+</section>
+<section id="in-welcher-phase" class="level3">
+<h3 class="anchored" data-anchor-id="in-welcher-phase">In welcher Phase?</h3>
+<p>Transformation verläuft nicht linear. Manches verändert sich schleichend, etwa Alltagsgewohnheiten, anderes bricht plötzlich ab, etwa wenn eine Technik verboten oder eine Subvention gestrichen wird. Rückkopplungen können Wandel beschleunigen oder bremsen.</p>
+<p>Die Forschung hat sich bisher vor allem auf die späten Phasen konzentriert, wenn neue Strukturen und Normen sichtbar werden. Für die Praxis sind die frühen Phasen mindestens so wichtig <span class="citation" data-cites="decastroTransformationsSustainabilityProcesses2025">(<a href="../references.html#ref-decastroTransformationsSustainabilityProcesses2025" role="doc-biblioref"><span class="nocase">de Castro et al.</span> 2025</a>)</span>:</p>
+<ul>
+<li><strong>Vor der Transformation:</strong> Ein Thema wird sichtbar, Menschen organisieren sich, bauen Wissen auf und beginnen zusammenzuarbeiten. Von aussen sieht das oft nach wenig aus.</li>
+<li><strong>Keimzellen</strong> (<em>seeds of transformation</em>): Neue Praktiken entstehen im Kleinen, zum Beispiel ein Repair-Café, eine Wohnbaugenossenschaft oder ein Pilotversuch.</li>
+<li><strong>Widerstand und Durchhalten:</strong> Auch wo sich nichts sichtbar verändert, kann es transformativ sein, wenn Gruppen unter schwierigen Bedingungen an Alternativen festhalten.</li>
+</ul>
+<p>Wer nur auf messbare Ergebnisse schaut, unterschätzt deshalb leicht, was in einer Gemeinde oder Organisation bereits in Bewegung ist.</p>
+</section>
+<section id="auf-welcher-ebene" class="level3">
+<h3 class="anchored" data-anchor-id="auf-welcher-ebene">Auf welcher Ebene?</h3>
+<p>Transformation spielt sich auf mehreren Ebenen zugleich ab, von lokal bis global. Eine lokale Veränderung ist immer in grössere Strukturen eingebettet, die sie ermöglichen, beschleunigen oder ausbremsen können. Was auf einer Ebene als Fortschritt erscheint, kann auf einer anderen Kosten verursachen. Statt nur auf eine Ebene zu schauen, lohnt es sich, nach Verbindungen zu fragen: Wie kann eine lokale Veränderung auf andere Orte übergreifen? Welche kantonalen, nationalen oder globalen Strukturen setzen ihr Grenzen?</p>
+<p>Für eine Gemeinde wie Rebmatt ist das hoch relevant. Die Hauptachse ist eine Kantonsstrasse, die Pensionskasse als grosse Immobilieneigentümerin entscheidet nach eigenen Kriterien, und ein Teil der Emissionen entsteht in anderen Ländern. Der Spielraum der Gemeinde ist real, aber begrenzt.</p>
+</section>
+<section id="was-enden-muss" class="level3">
+<h3 class="anchored" data-anchor-id="was-enden-muss">Was enden muss</h3>
+<p>Transformation wird meist als Aufbau von Neuem gedacht: neue Technologien, neue Angebote, neue Projekte. <span class="citation" data-cites="feolaUnmakingSustainabilityTransformation2021">Feola et al. (<a href="../references.html#ref-feolaUnmakingSustainabilityTransformation2021" role="doc-biblioref">2021</a>)</span> weisen darauf hin, dass dabei eine zweite Seite übersehen wird. Transformation heisst auch <em>unmaking</em>: Bestehendes, das nicht nachhaltig ist, gezielt abzubauen. Gemeint sind Infrastrukturen, Regeln, Subventionen, Routinen und Vorstellungen. In der deutschsprachigen Debatte spricht man auch von <em>Exnovation</em> (1:55 Min.).</p>
+<video controls="" preload="metadata" style="width:100%">
+  <source src="media/k3_unmaking.mp4" type="video/mp4">
+  <track kind="captions" src="media/k3_unmaking.vtt" srclang="de" label="Deutsch">
+</video>
+<p>Die Frage “Was können wir abbauen?” ist unbequemer als die Frage “Was können wir Neues schaffen?”. Abbau erzeugt Verlierer:innen, und die wehren sich. Hier kommen die konfliktorientierten Theorien aus Abschnitt 3.3 wieder ins Spiel. Wer nur Neues aufbaut, ohne Altes abzubauen, landet leicht bei dem, was Kapitel 2 beschrieben hat: Das Neue kommt zum Alten hinzu, statt es zu ersetzen.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warnung</span>Grenzen dieses Blicks
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Phasen und Ebenen sind analytische Hilfsmittel, keine Naturgesetze. Ob ein Repair-Café eine Keimzelle der Transformation ist oder eine Nische, die eine Nische bleibt, zeigt sich oft erst im Rückblick. Und wer nur “Keimzellen” sucht, kann sich an kleinen Erfolgen festhalten und die Frage nach Abbau und Macht vermeiden. Der Blick auf Phasen und Ebenen hilft vor allem, die eigene Rolle realistisch einzuschätzen: Was kann ich hier und jetzt bewegen, und was liegt ausserhalb meiner Reichweite?</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="fallschritt-ist-rebmatt-in-einer-transformation" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="fallschritt-ist-rebmatt-in-einer-transformation">Fallschritt: Ist Rebmatt in einer Transformation?</h2>
+<p>Es ist Sommer, wenige Monate nach dem gescheiterten Referendum zur Begegnungszone. Der Gemeinderat bereitet eine Klausur zur Legislaturplanung vor. Als Gemeinderätin für Umwelt und Verkehr sollen Sie eine Frage beantworten, die der Gemeindepräsident gestellt hat: “Alle reden von Transformation. Sind wir in Rebmatt mittendrin, oder ist das ein Schlagwort?”</p>
+<p>Die Verwaltung hat Ihnen eine Liste mit Entwicklungen der letzten Jahre zusammengestellt:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Entwicklung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>Der Anteil E-Bikes am Veloverkehr hat sich seit 2019 mehr als verdoppelt.</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>Seit der Pandemie arbeiten viele Rebmatter:innen zwei Tage pro Woche im Homeoffice.</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>Die Klimastrategie von 2019 setzt das Ziel, bis 2040 netto null Treibhausgasemissionen zu erreichen.</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>Über 600 Ölheizungen wurden durch Wärmepumpen oder Fernwärme ersetzt, unterstützt vom kantonalen Förderprogramm.</td>
+</tr>
+<tr class="odd">
+<td>E</td>
+<td>Die Begegnungszone im Zentrum ist an einem Referendum des Gewerbevereins gescheitert.</td>
+</tr>
+<tr class="even">
+<td>F</td>
+<td>Jugendliche haben 2022 einen Jugendklimarat gegründet, der seither an jeder Gemeindeversammlung auftritt.</td>
+</tr>
+<tr class="odd">
+<td>G</td>
+<td>Im alten Feuerwehrmagazin treffen sich monatlich ein Repair-Café und eine Kleidertauschbörse.</td>
+</tr>
+<tr class="even">
+<td>H</td>
+<td>Der Kanton plant, die Hauptstrasse für mehr Verkehr auszubauen. Die Gemeinde kann nur Stellung nehmen.</td>
+</tr>
+<tr class="odd">
+<td>I</td>
+<td>Die Pensionskasse, der rund ein Drittel der Wohnungen im Zentrum gehört, plant Ersatzneubauten mit grösseren, teureren Wohnungen.</td>
+</tr>
+</tbody>
+</table>
+<p>Bearbeiten Sie die Liste mit den Fragen dieses Kapitels:</p>
+<ol type="1">
+<li><strong>Emergent oder gestaltet?</strong> Welche Entwicklungen sind eher von selbst entstanden, welche wurden bewusst gestaltet? Wo knüpft Gestaltung an Emergentes an?</li>
+<li><strong>Diffusion oder Konflikt?</strong> Bei welchen Entwicklungen hilft eher der diffusionsorientierte Blick, bei welchen eher der konfliktorientierte?</li>
+<li><strong>Multi-Level-Perspektive:</strong> Ordnen Sie die Entwicklungen den drei Ebenen Nische, Regime und Landschaft zu. Welche Nischen könnten durch welches Gelegenheitsfenster ins Regime vordringen?</li>
+<li><strong>Phase und Ebene:</strong> Wo sehen Sie Keimzellen oder Anzeichen einer Vor-Transformation? Welche Entwicklungen werden auf einer anderen Ebene als der Gemeinde entschieden?</li>
+<li><strong>Was müsste enden?</strong> Nennen Sie zwei Dinge in Rebmatt, die abgebaut werden müssten, damit das Netto-null-Ziel erreichbar wird.</li>
+<li><strong>Ihre Antwort an den Gemeindepräsidenten:</strong> Ist Rebmatt in einer Transformation? Formulieren Sie zwei bis drei Sätze.</li>
+</ol>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Wichtig</span>Lösungsvorschlag
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>1. Emergent oder gestaltet?</strong></p>
+<ul>
+<li><em>Eher emergent:</em> A (E-Bikes), B (Homeoffice), F (Jugendklimarat), G (Repair-Café). Niemand in der Gemeinde hat sie beschlossen. Sie entstanden aus technischen Entwicklungen, einer Krise oder aus der Initiative Einzelner.</li>
+<li><em>Eher gestaltet:</em> C (Klimastrategie mit Netto-null-Ziel), D (Heizungsersatz mit Förderprogramm), E (Begegnungszone, als Versuch), H und I (gestaltet, aber von anderen).</li>
+<li><em>Anknüpfungspunkte:</em> Die Gemeinde könnte A mit sicheren Velowegen und Abstellplätzen verstärken, B mit Coworking-Angeboten im Zentrum nutzen und G Räume zur Verfügung stellen. Gestaltung muss nicht bei null anfangen.</li>
+</ul>
+<p><strong>2. Diffusion oder Konflikt?</strong></p>
+<ul>
+<li><em>Diffusion:</em> A, B, D und G lassen sich gut als Verbreitung von Neuerungen beschreiben, die Vorteile bringen und nachgeahmt werden.</li>
+<li><em>Konflikt:</em> E, H und I lassen sich ohne den Blick auf Interessen und Macht kaum verstehen. Wer profitiert vom Bestehenden, wer trägt die Kosten der Veränderung? Bei I verschärft der Umbau zudem eine soziale Frage: Wer kann sich das Zentrum künftig noch leisten?</li>
+<li>F liegt dazwischen: Der Jugendklimarat ist ein Versuch, Kräfteverhältnisse zu verschieben, und zugleich eine neue Form der Beteiligung, die sich verbreiten kann.</li>
+</ul>
+<p><strong>3. Multi-Level-Perspektive</strong></p>
+<ul>
+<li><em>Nische:</em> G (Repair-Café, Kleidertausch), F (Jugendklimarat als neue Form der Beteiligung). Die Begegnungszone (E) war ein Versuch, eine Nischenerfahrung ins Regime zu holen, bevor sie erprobt war.</li>
+<li><em>Regime:</em> das Mobilitätsregime mit H (Kantonsstrasse) und der Autopendelei, das Wohnungsregime mit I (Pensionskasse, Renditelogik), das Wärmeregime, das sich mit D gerade umbaut. Der Heizungsersatz zeigt, dass sich ein Regime verändern kann, wenn Technik, Förderung und Handwerk zusammenspielen.</li>
+<li><em>Landschaft:</em> B (die Pandemie als Schock, der Homeoffice schlagartig normal gemacht hat), dazu der Klimawandel, die Energiepreiskrise und die Klimabewegung, aus der auch F hervorging. A (E-Bikes) ist eine technische Innovation, die in der Nische begann und inzwischen im Regime angekommen ist.</li>
+<li><em>Gelegenheitsfenster:</em> Eine Sanierung der Kantonsstrasse, eine neue Legislatur oder eine weitere Energiepreiskrise könnten Fenster öffnen. Vorbereitet ist bisher wenig: Für eine neue Begegnungszone fehlen Erfahrungen, die man vorweisen könnte. Ein Pilotsommer wäre ein Weg, eine solche Lösung in der Nische zu erproben.</li>
+</ul>
+<p><strong>4. Phase und Ebene</strong></p>
+<ul>
+<li><em>Vor-Transformation und Keimzellen:</em> F (Sichtbarkeit, Organisation) und G (neue Praktiken im Kleinen). Auch E kann so gelesen werden: Die Begegnungszone ist gescheitert, aber das Thema ist auf dem Tisch, und es haben sich Allianzen gebildet.</li>
+<li><em>Andere Ebenen:</em> D hängt am kantonalen Förderprogramm, H wird vom Kanton entschieden, I von einer Pensionskasse, deren Anlageentscheide auf Rendite für Versicherte in der ganzen Schweiz ausgerichtet sind. Auch B folgt Entscheidungen von Arbeitgebern anderswo.</li>
+</ul>
+<p><strong>5. Was müsste enden?</strong></p>
+<p>Zum Beispiel: die Mindestzahl an Parkplätzen im Baureglement, kostenlose Parkplätze im Zentrum, der Glaube, dass Gewerbe nur mit Autozugang überlebt, Neueinzonungen auf der grünen Wiese oder die Gewohnheit, die Hauptstrasse in erster Linie als Verkehrsachse zu betrachten. Bei jedem dieser Punkte lohnt die Frage, wer verlieren würde und wie damit umzugehen ist.</p>
+<p><strong>6. Antwort an den Gemeindepräsidenten (Beispiel)</strong></p>
+<p>“Rebmatt ist in der Zwischenzeit: Es gibt Keimzellen und ein klares Ziel, und einige emergente Entwicklungen weisen in die richtige Richtung. Die Strukturen, die den Autoverkehr und den Flächenverbrauch stabil halten, haben sich aber kaum verändert, und einige werden auf anderen Ebenen gerade verstärkt. Ob daraus eine Transformation wird, hängt auch davon ab, ob wir den Mut haben, Bestehendes abzubauen.”</p>
+</div>
+</div>
+</div>
+<p>Kapitel 4 nimmt den Fall an dieser Stelle wieder auf und fragt, <em>warum</em> die Strukturen von Rebmatt so stabil sind.</p>
+</section>
+<section id="reflexion" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="reflexion">Reflexion</h2>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Ihre eigene Challenge
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Nehmen Sie die Challenge, die Sie an der Kick-off Retraite formuliert haben.</p>
+<ol type="1">
+<li>Was verändert sich in Ihrem Feld bereits von selbst? Wo könnte Gestaltung daran anknüpfen?</li>
+<li>Was ist in Ihrem Feld das Regime, und welche Nischen gibt es? Welches Gelegenheitsfenster könnte sich in den nächsten Jahren öffnen, und was müsste bis dahin vorbereitet sein?</li>
+<li>Denken Sie in Ihrer Arbeit eher in Diffusion (Pilotprojekte, gute Beispiele, Skalierung) oder eher in Konflikt (Interessen, Macht, Widerstand)? Was sehen Sie dadurch, und was entgeht Ihnen?</li>
+<li>Was müsste in Ihrem Feld enden, damit Neues Platz hat? Wer würde dabei verlieren?</li>
+</ol>
+<p>Bringen Sie Ihre Notizen an die Präsenztage mit. Dort arbeiten wir mit Ihren Challenges weiter.</p>
+</div>
+</div>
+</section>
+<section id="selbsttest" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="selbsttest">Selbsttest</h2>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Transformation lässt sich als <strong>Prozess</strong> und als <strong>Ergebnis</strong> verstehen. Welche Aussagen treffen zu?</p>
+<div id="webex-9554832dc6c8aac4233953a2377d6fed" class="webex-checkboxgroup" data-answer="YgQZBBQCHlU+">
+<label><input type="checkbox" autocomplete="off" name="9554832dc6c8aac4233953a2377d6fed"><span>Als Ergebnis ist Transformation die Summe zusammenhängender Veränderungen in Infrastrukturen, Märkten, Politik, Praktiken und Narrativen</span></label><label><input type="checkbox" autocomplete="off" name="9554832dc6c8aac4233953a2377d6fed"><span>Eine Transformation ist vollzogen, sobald eine neue Technologie verfügbar ist</span></label><label><input type="checkbox" autocomplete="off" name="9554832dc6c8aac4233953a2377d6fed"><span>In der Zwischenzeit nehmen Konflikte typischerweise zu statt ab</span></label><label><input type="checkbox" autocomplete="off" name="9554832dc6c8aac4233953a2377d6fed"><span>Als Prozess ist Transformation eine Zwischenzeit, in der Altes und Neues miteinander ringen</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Eine Transformation ist erst vollzogen, wenn sich viele Bereiche gemeinsam verschoben haben und sich gegenseitig stabilisieren. Die Zwischenzeit davor ist von Konflikten und Unsicherheit geprägt.</p>
+<ul>
+<li>Richtig</li>
+<li>Falsch: Technik allein verändert die Strukturen nicht.</li>
+<li>Richtig</li>
+<li>Richtig</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Die Gemeinde Rebmatt möchte die Transformation im Bereich Mobilität voranbringen. Welche Vorgehensweisen entsprechen der Haltung “Bedingungen verschieben statt Ergebnisse planen”?</p>
+<div id="webex-70c58662ac9ed7f8389b87c90fe5699e" class="webex-checkboxgroup" data-answer="bAFPBBQGGgM8">
+<label><input type="checkbox" autocomplete="off" name="70c58662ac9ed7f8389b87c90fe5699e"><span>Einen Pilotsommer für die Begegnungszone durchführen und die Erfahrungen auswerten</span></label><label><input type="checkbox" autocomplete="off" name="70c58662ac9ed7f8389b87c90fe5699e"><span>Das Parkplatzreglement anpassen und beobachten, wie sich das Verhalten verändert</span></label><label><input type="checkbox" autocomplete="off" name="70c58662ac9ed7f8389b87c90fe5699e"><span>Einen Masterplan beschliessen, der den Modal Split für jedes Jahr bis 2040 verbindlich festlegt</span></label><label><input type="checkbox" autocomplete="off" name="70c58662ac9ed7f8389b87c90fe5699e"><span>Den bereits wachsenden E-Bike-Verkehr mit sicheren Velowegen und Abstellplätzen verstärken</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Weil Transformation nicht vollständig planbar ist, verschieben wirksame Interventionen Regeln, Räume und Anreize, knüpfen an emergente Entwicklungen an und rechnen mit Lernen und Nachsteuern.</p>
+<ul>
+<li>Richtig</li>
+<li>Richtig</li>
+<li>Falsch: Ein solcher Plan unterstellt eine Steuerbarkeit, die es nicht gibt. Ziele sind sinnvoll, Jahresvorgaben für das Verhalten aller kaum.</li>
+<li>Richtig</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Brand und Bornemann bezeichnen sozial-ökologische Transformation als “kontingenten, offenen Entwicklungsprozess”. Was folgt daraus?</p>
+<div id="webex-a9bc1e9ae047101be443d1a631db683d" class="webex-radiogroup" data-answer="OglOUx1UFVE4">
+<label><input type="radio" autocomplete="off" name="a9bc1e9ae047101be443d1a631db683d"><span>Transformation wird sich langfristig von selbst durchsetzen, weil sie notwendig ist</span></label><label><input type="radio" autocomplete="off" name="a9bc1e9ae047101be443d1a631db683d"><span>Transformation verläuft in klar vorhersehbaren Phasen</span></label><label><input type="radio" autocomplete="off" name="a9bc1e9ae047101be443d1a631db683d"><span>Transformation kann gelingen, aber ebenso gut scheitern und in Rückschritte münden</span></label><label><input type="radio" autocomplete="off" name="a9bc1e9ae047101be443d1a631db683d"><span>Transformation hängt allein von den Entscheidungen der nationalen Regierung ab</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Kontingent heisst: nicht notwendig, abhängig von Kräfteverhältnissen, Strukturen und unplanbaren Ereignissen. Der Ausgang ist offen.</p>
+<ul>
+<li>Falsch: Notwendigkeit garantiert nichts.</li>
+<li>Falsch: Der Verlauf ist nicht linear und nicht vorhersehbar.</li>
+<li>Richtig</li>
+<li>Falsch: Viele Ebenen und Akteure wirken zusammen.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Welche Aussagen entsprechen einer <strong>konfliktorientierten</strong> Erklärung von Wandel?</p>
+<div id="webex-b8d4d8ea2603ca537ed552e10b4f912f" class="webex-checkboxgroup" data-answer="OQhIBUgISVBv">
+<label><input type="checkbox" autocomplete="off" name="b8d4d8ea2603ca537ed552e10b4f912f"><span>Neue Praktiken verbreiten sich, weil andere sie nachahmen, sobald sie Vorteile zeigen</span></label><label><input type="checkbox" autocomplete="off" name="b8d4d8ea2603ca537ed552e10b4f912f"><span>Veränderung entsteht aus Auseinandersetzungen zwischen Gruppen mit ungleicher Macht</span></label><label><input type="checkbox" autocomplete="off" name="b8d4d8ea2603ca537ed552e10b4f912f"><span>Ein sozialer Kipppunkt ist erreicht, wenn genügend Menschen eine neue Norm übernommen haben</span></label><label><input type="checkbox" autocomplete="off" name="b8d4d8ea2603ca537ed552e10b4f912f"><span>Wer vom Bestehenden profitiert, hat Interesse und oft auch Macht, Veränderung zu bremsen</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Konfliktorientierte Theorien sehen Machtungleichheit als Bremse und Konflikte als Motor des Wandels. Nachahmung und Kipppunkte gehören zur diffusionsorientierten Familie.</p>
+<ul>
+<li>Falsch: Das ist diffusionsorientiert.</li>
+<li>Richtig</li>
+<li>Falsch: Das ist diffusionsorientiert.</li>
+<li>Richtig</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Welche Beispiele gehören in der Multi-Level-Perspektive zur Ebene des <strong>Regimes</strong>?</p>
+<div id="webex-bd349753e72684108660b17c25072911" class="webex-checkboxgroup" data-answer="OVQfBRUHGQI4">
+<label><input type="checkbox" autocomplete="off" name="bd349753e72684108660b17c25072911"><span>Ein Repair-Café, das sich einmal im Monat im Quartiertreff trifft</span></label><label><input type="checkbox" autocomplete="off" name="bd349753e72684108660b17c25072911"><span>Die Parkplatzvorschriften, die Kantonsstrasse und die Gewohnheit, mit dem Auto zu pendeln</span></label><label><input type="checkbox" autocomplete="off" name="bd349753e72684108660b17c25072911"><span>Die Covid-19-Pandemie</span></label><label><input type="checkbox" autocomplete="off" name="bd349753e72684108660b17c25072911"><span>Öl- und Gasheizungen zusammen mit dem Handwerk, das sie installiert, und den Normen, die sie regeln</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Das Regime ist das eingespielte Gefüge von Technik, Infrastruktur, Märkten, Regeln, Praktiken und Werten in einem Teilsystem. Weil die Elemente ineinandergreifen, ist es sehr stabil.</p>
+<ul>
+<li>Falsch: Das ist eine Nische.</li>
+<li>Richtig</li>
+<li>Falsch: Das ist ein Schock auf der Landschaftsebene.</li>
+<li>Richtig</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Nach Fukushima 2011 beschloss Deutschland innerhalb weniger Monate den Atomausstieg, Japan dagegen nicht. Was erklärt die Multi-Level-Perspektive damit?</p>
+<div id="webex-000a6f6fef1221cfae2b546967d9f6a2" class="webex-radiogroup" data-answer="awAcURpXGlY4">
+<label><input type="radio" autocomplete="off" name="000a6f6fef1221cfae2b546967d9f6a2"><span>Grosse Katastrophen führen in allen Ländern zum gleichen Wandel</span></label><label><input type="radio" autocomplete="off" name="000a6f6fef1221cfae2b546967d9f6a2"><span>Das Regime spielt keine Rolle, entscheidend ist allein die Nische</span></label><label><input type="radio" autocomplete="off" name="000a6f6fef1221cfae2b546967d9f6a2"><span>Ein Schock auf der Landschaftsebene öffnet ein Gelegenheitsfenster, durchsetzen kann sich aber nur, was vorher in Nischen und Bewegungen vorbereitet wurde</span></label><label><input type="radio" autocomplete="off" name="000a6f6fef1221cfae2b546967d9f6a2"><span>Der Atomausstieg ist ein Beispiel für rein inkrementellen Wandel innerhalb des Regimes</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Hinter dem schnellen Entscheid lagen rund vierzig Jahre Vorarbeit: Anti-Atom-Bewegung, Grüne, Atomkonsens 2000 und eine wachsende Branche erneuerbarer Energien. Durch das Gelegenheitsfenster kam nur, was bereits vorbereitet war.</p>
+<ul>
+<li>Falsch: Das zeigt gerade der Vergleich mit Japan.</li>
+<li>Falsch: Wandel entsteht im Zusammenspiel aller drei Ebenen.</li>
+<li>Richtig</li>
+<li>Falsch: Es war ein Bruch, der aber lange vorbereitet wurde.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Welche Aussagen zu Transformation als “moving target” und zu <em>unmaking</em> treffen zu?</p>
+<div id="webex-03d77790031913dbdc038207940bbe47" class="webex-checkboxgroup" data-answer="awJIBhsHFQFt">
+<label><input type="checkbox" autocomplete="off" name="03d77790031913dbdc038207940bbe47"><span>Jede Analyse einer Transformation erfasst nur einen Ausschnitt, deshalb sollte man Phase und Ebene offenlegen</span></label><label><input type="checkbox" autocomplete="off" name="03d77790031913dbdc038207940bbe47"><span>Auch frühe Phasen wie Sichtbarwerden, Organisieren und Wissensaufbau gehören zur Transformation</span></label><label><input type="checkbox" autocomplete="off" name="03d77790031913dbdc038207940bbe47"><span>Transformation heisst vor allem, neue Lösungen aufzubauen; Abbau ergibt sich dann von selbst</span></label><label><input type="checkbox" autocomplete="off" name="03d77790031913dbdc038207940bbe47"><span>Lokale Veränderungen sind in grössere Strukturen eingebettet, die sie ermöglichen oder ausbremsen</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Transformation umfasst Aufbau und Abbau. Wer nur Neues schafft, riskiert, dass es zum Alten hinzukommt, statt es zu ersetzen. Abbau erzeugt Verlierer:innen und ist deshalb umkämpft.</p>
+<ul>
+<li>Richtig</li>
+<li>Richtig</li>
+<li>Falsch: Unmaking muss gezielt angegangen werden, etwa beim Abbau umweltschädlicher Subventionen.</li>
+<li>Richtig</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="weiterlesen" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="weiterlesen">Weiterlesen</h2>
+<ul>
+<li>Brand, K.-W. &amp; Bornemann, B. (2026). Sozial-ökologische Transformation in Krisenzeiten. In K.-W. Brand (Hrsg.), <em>Die sozial-ökologische Transformation der Welt. Ein Handbuch</em>, S. 25-29: emergenter oder gestaltbarer Wandel, Forschungsrichtungen der Transformationsforschung.</li>
+<li>de Castro, F., de Theije, M., Jain, A. &amp; Adger, W. N. (2025). Transformations to sustainability: Processes, practices, and pathways. <em>Global Environmental Change, 92</em>, 103007. Englisch, Open Access, kurz. Besonders Abschnitte 1 und 3.</li>
+<li>Moser, S., Gurtner, L. &amp; Bader, C. (2025). Nachhaltigkeitsinitiativen und ihr Beitrag zu einem Wandel in eine nachhaltigere Zukunft. In S. Moser &amp; C. Bader (Hrsg.), <em>Zivilgesellschaftliche Nachhaltigkeitsinitiativen in der Schweiz</em>, S. 19-40. transcript, Open Access. Deutschsprachige Einführung in die Multi-Level-Perspektive mit Beispielen aus der Schweiz.</li>
+<li>Geels, F. W. (2019). Socio-technical transitions to sustainability: A review of criticisms and elaborations of the Multi-Level Perspective. <em>Current Opinion in Environmental Sustainability, 39</em>, 187-201. Englisch, der Überblick zur MLP und ihrer Kritik aus erster Hand.</li>
+<li>Feola, G., Vincent, O. &amp; Moore, D. (2021). (Un)making in sustainability transformation beyond capitalism. <em>Global Environmental Change, 69</em>, 102290. Englisch, für alle, die das Thema Abbau vertiefen möchten.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>Wie es weitergeht
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Transformation ist ein offener, umkämpfter Prozess zwischen Emergenz und Gestaltung. Kapitel 4 fragt, warum Systeme sich so hartnäckig selbst erhalten: Rückkopplungen, Pfadabhängigkeiten und Zielkonflikte. An den Präsenztagen wenden wir die Multi-Level-Perspektive auf Ihre Challenges an, verbinden sie mit sozialen Praktiken und lernen die Wissensarten der Transformationsforschung kennen.</p>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-brandSozialoekologischeTransformationKrisenzeiten2026" class="csl-entry" role="listitem">
+Brand, Karl-Werner, und Basil Bornemann. 2026. <span>«Sozial-<span>ö</span>kologische <span>Transformation</span> in <span>Krisenzeiten</span>, oder warum eine <span>Aktualisierung</span> des <span>Handbuchs</span> dringend n<span>ö</span>tig ist»</span>. In <em>Die sozial-<span>ö</span>kologische <span>Transformation</span> der <span>Welt</span>. <span>Ein Handbuch</span></em>, 2. Aufl., herausgegeben von Karl-Werner Brand.
+</div>
+<div id="ref-decastroTransformationsSustainabilityProcesses2025" class="csl-entry" role="listitem">
+<span class="nocase">de Castro, Fabio, Marjo de Theije, Akriti Jain, und W. Neil Adger</span>. 2025. <span>«Transformations to Sustainability: <span>Processes</span>, Practices, and Pathways»</span>. <em>Global Environmental Change</em> 92 (Juli): 103007. <a href="https://doi.org/10.1016/j.gloenvcha.2025.103007">https://doi.org/10.1016/j.gloenvcha.2025.103007</a>.
+</div>
+<div id="ref-feolaUnmakingSustainabilityTransformation2021" class="csl-entry" role="listitem">
+Feola, Giuseppe, Olga Vincent, und Danika Moore. 2021. <span>«(<span>Un</span>)Making in Sustainability Transformation Beyond Capitalism»</span>. <em>Global Environmental Change</em> 69: 102290. <a href="https://doi.org/10.1016/j.gloenvcha.2021.102290">https://doi.org/10.1016/j.gloenvcha.2021.102290</a>.
+</div>
+<div id="ref-geelsSociotechnicalTransitionsSustainability2019" class="csl-entry" role="listitem">
+Geels, Frank W. 2019. <span>«Socio-Technical Transitions to Sustainability: A Review of Criticisms and Elaborations of the <span>Multi-Level Perspective</span>»</span>. <em>Current Opinion in Environmental Sustainability</em> 39: 187–201. <a href="https://doi.org/10.1016/j.cosust.2019.06.009">https://doi.org/10.1016/j.cosust.2019.06.009</a>.
+</div>
+<div id="ref-gramsciGefaengnishefteKritischeGesamtausgabe1991" class="csl-entry" role="listitem">
+Gramsci, Antonio. 1991. <em>Gefängnishefte. <span>Kritische Gesamtausgabe</span></em>. Herausgegeben von Klaus Bochmann, Wolfgang Fritz Haug, und Peter Jehle. Bd. 2. Argument Verlag.
+</div>
+<div id="ref-kellerConnectingMultilevelperspectiveSocial2022" class="csl-entry" role="listitem">
+Keller, Margit, Marlyne Sahakian, und Léon Francis Hirt. 2022. <span>«Connecting the Multi-Level-Perspective and Social Practice Approach for Sustainable Transitions»</span>. <em>Environmental Innovation and Societal Transitions</em> 44: 14–28. <a href="https://doi.org/10.1016/j.eist.2022.05.004">https://doi.org/10.1016/j.eist.2022.05.004</a>.
+</div>
+<div id="ref-kristofWegeWandelWie2010" class="csl-entry" role="listitem">
+Kristof, Kora. 2010. <em>Wege zum Wandel: Wie wir gesellschaftliche Veränderungen erfolgreicher gestalten können</em>. Oekom.
+</div>
+<div id="ref-kristofModelsChangeStrategies2022" class="csl-entry" role="listitem">
+Kristof, Kora. 2022. <span>«Models of <span>Change</span>: <span>Strategies</span> to <span>Make</span> the <span>Socio</span>-Ecological <span>Transformation</span> a <span>Success</span>»</span>. In <em>Transformation <span>Literacy</span>: <span>Pathways</span> to <span>Regenerative Civilizations</span></em>, herausgegeben von Petra Künkel und Kristin Vala Ragnarsdottir. Springer International Publishing. <a href="https://doi.org/10.1007/978-3-030-93254-1_17">https://doi.org/10.1007/978-3-030-93254-1_17</a>.
+</div>
+<div id="ref-mazzucatoMissionEconomyMoonshot2022" class="csl-entry" role="listitem">
+Mazzucato, Mariana. 2022. <em>Mission Economy: A Moonshot Guide to Changing Capitalism</em>. Penguin Books.
+</div>
+<div id="ref-moserZivilgesellschaftlicheNachhaltigkeitsinitiativenSchweiz2025" class="csl-entry" role="listitem">
+Moser, Stephanie, und Christoph Bader, Hrsg. 2025. <em>Zivilgesellschaftliche <span>Nachhaltigkeitsinitiativen</span> in der <span>Schweiz</span>. <span>Impulse</span> für eine gesellschaftliche <span>Transformation</span></em>. Bd. 13. Neue Ökologie. Transcript. <a href="https://doi.org/10.14361/9783839474556">https://doi.org/10.14361/9783839474556</a>.
+</div>
+<div id="ref-moserNachhaltigkeitsinitiativenUndIhr2025" class="csl-entry" role="listitem">
+Moser, Stephanie, Lilla Gurtner, und Christoph Bader. 2025. <span>«Nachhaltigkeitsinitiativen und ihr <span>Beitrag</span> zu einem <span>Wandel</span> in eine nachhaltigere <span>Zukunft</span>»</span>. In <em>Zivilgesellschaftliche <span>Nachhaltigkeitsinitiativen</span> in der <span>Schweiz</span>. <span>Impulse</span> für eine gesellschaftliche <span>Transformation</span></em>, herausgegeben von Stephanie Moser und Christoph Bader, Bd. 13. Neue Ökologie. Transcript. <a href="https://doi.org/10.14361/9783839474556">https://doi.org/10.14361/9783839474556</a>.
+</div>
+<div id="ref-polanyiGreatTransformation2017" class="csl-entry" role="listitem">
+Polanyi, Karl. (1944) 2017. <em>The <span>Great Transformation</span>. <span>Politische</span> und ökonomische <span>Ursprünge</span> von <span>Gesellschaften</span> und <span>Wirtschaftssystemen</span></em>. 13. Aufl. Suhrkamp.
+</div>
+<div id="ref-reissigGesellschaftsTransformationIm212009" class="csl-entry" role="listitem">
+Reissig, Rolf. 2009. <em>Gesellschafts-<span>Transformation</span> im 21. <span>Jahrhundert</span>. <span>Ein</span> neues <span>Konzept</span> sozialen <span>Wandels</span></em>. VS Verlag für Sozialwissenschaften. <a href="https://doi.org/10.1007/978-3-531-91859-4">https://doi.org/10.1007/978-3-531-91859-4</a>.
+</div>
+<div id="ref-robinsonMinistryFuture2020" class="csl-entry" role="listitem">
+Robinson, Kim Stanley. 2020. <em>The Ministry for the Future</em>. Orbit.
+</div>
+<div id="ref-sengePeterSengeCreative2013" class="csl-entry" role="listitem">
+Senge, Peter. 2013. <em>Peter <span>Senge</span> on <span>Creative Tension</span></em>. Video, 5:34 Min. <a href="https://www.youtube.com/watch?v=wz337pj-oLE">https://www.youtube.com/watch?v=wz337pj-oLE</a>.
+</div>
+<div id="ref-sengeFifthDisciplineArt1990" class="csl-entry" role="listitem">
+Senge, Peter M. 1990. <em>The Fifth Discipline: The Art and Practice of the Learning Organization</em>. Doubleday.
+</div>
+<div id="ref-varoufakisAnotherNowDispatches2020" class="csl-entry" role="listitem">
+Varoufakis, Yanis. 2020. <em>Another Now: Dispatches from an Alternative Present</em>. The Bodley Head.
+</div>
+<div id="ref-wbguWeltImWandel2011" class="csl-entry" role="listitem">
+WBGU. 2011. <em>Welt im <span>Wandel</span>: <span>Gesellschaftsvertrag</span> für eine <span>Grosse Transformation</span></em>. Hauptgutachten. Wissenschaftlicher Beirat der Bundesregierung Globale Umweltveränderungen.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script>
+
+
+
+/* definition of content for the buttons */
+
+const webex_buttons = {check_hidden:          "<b>&check;</b>",
+
+                       check_hidden_alt:      "Check answer",
+
+                       check_shown:           "<b>&lsh;</b>",
+
+                       check_shown_alt:       "Hide check",
+
+                       check_of_total:        "/",
+
+                       solution:              "<b>&quest;</b>",
+
+                       solution_alt:          "Correct solution",
+
+                       question_next:         "<b>&#8634;</b>",
+
+                       question_next_alt:     "Next question",
+
+                       question_previous:     "",
+
+                       question_previous_alt: ""}
+
+
+
+
+
+/* update total correct if #webex-total_correct exists */
+
+update_total_correct = function() {
+
+  console.log("webex: update total_correct");
+
+
+
+  document.querySelectorAll(".webex-total_correct").forEach(total => {
+
+    p = total.closest(".webex-box");
+
+    var correct = p.getElementsByClassName("webex-correct").length;
+
+    var solvemes = p.getElementsByClassName("webex-solveme").length;
+
+    var radiogroups = p.getElementsByClassName("webex-radiogroup").length;
+
+    var selects = p.getElementsByClassName("webex-select").length;
+
+    /* no specific class on input node, thus searching via query selector */
+
+    var checkboxgroups = p.querySelectorAll("div[class=webex-checkboxgroup] input[type=checkbox]").length
+
+
+
+    /* show number of correct / total number of answers */
+
+    total.innerHTML = correct + "&nbsp;" + webex_buttons.check_of_total + "&nbsp;" + (solvemes + radiogroups + checkboxgroups + selects);
+
+  });
+
+}
+
+
+
+/* check answers */
+
+check_func = function() {
+
+  console.log("webex: check answer");
+
+
+
+  //var cl = elem.parentElement.classList;
+
+  var cl = this.closest(".webex-box").classList;
+
+  if (cl.contains("unchecked")) {
+
+    cl.remove("unchecked");
+
+    this.innerHTML = webex_buttons.check_shown; //"Hide check";
+
+    if (webex_buttons.check_shown_alt.length > 0) this.setAttribute("title", webex_buttons.check_shown_alt);
+
+  } else {
+
+    cl.add("unchecked");
+
+    this.innerHTML = webex_buttons.check_hidden; //"Check answer";
+
+    if (webex_buttons.check_hidden_alt.length > 0) this.setAttribute("title", webex_buttons.check_hidden_alt);
+
+  }
+
+}
+
+
+
+/* helper functions for checking the webex ID */
+
+const id_checker = {"fmt": new RegExp("[g-zG-Z]"),
+
+                    "load": function(e) { return e.getAttribute("id").match("(?<=(-)).*$")[0]; },
+
+                    "eval": new TextEncoder(),
+
+                    "dval": new TextDecoder()}
+
+
+
+/* Show/hide correct solution */
+
+solution_func = function() {
+
+  console.log("webex: show/hide solution");
+
+
+
+  var div = this.closest(".webex-question").querySelector(".webex-solution");
+
+  var cl = div.classList;
+
+
+
+  if (cl.contains("visible")) {
+
+    cl.remove("visible");
+
+  } else {
+
+    cl.add("visible");
+
+  }
+
+}
+
+
+
+/* function to check if the real answer is numeric */
+
+convert_to_numeric = function(x) {
+
+  if (typeof x == "string") {
+
+    /* do nothing */
+
+  } else if (x.length == 1) {
+
+    /* take first element */
+
+    x = x[0]
+
+  } else {
+
+    return NaN;
+
+  }
+
+
+
+  /* remove spaces for easier parsing */
+
+  x = x.replace(/\s/g, "");
+
+
+
+  /* Define patterns for different formats, note that spaces have been removed above */
+
+  const patterns = [
+
+    {regex: /^[+-]?\d+(\.\d{3})*,\d+$/, decimal: ",", thousand: "." },  // Format: "1.100.100.100,3"
+
+    {regex: /^[+-]?\d+(,\d{3})*\.\d+$/, decimal: ".", thousand: "," },  // Format: "1,100,100,100.3"
+
+    {regex: /^[+-]?\d+(\.|\.\d+)?$/, decimal: "." },                    // Format: "1100100100.5" or "1100100100."
+
+    {regex: /^[+-]?\d+(,|,\d+)$/, decimal: "," }                        // Format: "1100100100,5" or "1100100100,"
+
+  ];
+
+
+
+
+
+  /* testing all regular expressions, convert to float if possible */
+
+  for (const { regex, decimal, thousand } of patterns) {
+
+    if (regex.test(x)) {
+
+      let numeric = x;
+
+      if (thousand) numeric = numeric.replace(new RegExp(`\\${thousand}`, "g"), "");
+
+      numeric = numeric.replace(decimal, ".");
+
+      return parseFloat(numeric);
+
+    }
+
+  }
+
+
+
+  /* input of length 1 but none of the known formats, return NaN */
+
+  return NaN;
+
+}
+
+
+
+/* Checking webex ID, returns formalsol */
+
+check_id = function(e) {
+
+  /* loading webex ID */
+
+  var id = id_checker["load"](e);
+
+
+
+  /* extracting answer */
+
+  let answer = e.dataset.answer;
+
+
+
+  /* checking unique id, prepare and return array */
+
+  if (!id_checker["fmt"].test(id)) {
+
+    const a = id_checker["eval"].encode(atob(answer));
+
+    const b = id_checker["eval"].encode(id);
+
+    const res = a.map((byte, index) => byte^b[index % b.length]);
+
+    answer = id_checker["dval"].decode(res);
+
+    /* Replacing &amp; with ' before parsing */
+
+    answer = answer.replaceAll("&apos;", "'");
+
+  }
+
+
+
+  return JSON.parse(answer);
+
+}
+
+
+
+/* function for checking solveme answers */
+
+solveme_func = function(e) {
+
+  /* avoid that keyup and keychange twice execute this function within nms = 10
+
+   * ms, clearing inputTimer and add timeout */
+
+  console.log("webex: check solveme");
+
+
+
+  /* float, precision for checking numeric answers */
+
+  const eps = 0.00000000000001;
+
+
+
+  /* get last checked user answer */
+
+  const question = this.closest(".webex-question")
+
+
+
+  /* extracting classes */
+
+  var cl = this.classList;
+
+  var my_answer = this.value;
+
+
+
+  /* extracting classes */
+
+  var cl = this.classList;
+
+
+
+  /* empty answer? Job done */
+
+  if (my_answer == "") {
+
+    cl.remove("webex-correct");
+
+    cl.remove("webex-incorrect");
+
+    return false;
+
+  }
+
+
+
+  /* Find closest (parent) webex-question */
+
+  let formalsols = check_id(this)
+
+
+
+  /* by default we assume the users' answer is incorrect */
+
+  var user_answer_correct = false;
+
+
+
+  /* check if the correct answer is numeric, i.e. if 
+
+   * formalsols is of length 1 containing one single numeric
+
+   * value in a known format, else, NaN is returned */
+
+  const num_formalsol = convert_to_numeric(formalsols);
+
+  const num_my_answer = convert_to_numeric(my_answer);
+
+
+
+  /* if the correct answer is numeric (float), the user's answer
+
+   * must also be numeric. If not, it is wrong. Else we can
+
+   * compare floating point numbers */
+
+  if (!isNaN(num_formalsol) && !isNaN(num_my_answer)) {
+
+    /* check if the real answer and the user input are numerically the same;
+
+     * adding 'delta' to avoid precision issues */
+
+    var diff = Math.abs(num_formalsol - num_my_answer);
+
+    if (diff < parseFloat(this.dataset.tol) + eps) { user_answer_correct = true; }
+
+
+
+  /* if the question contains regex, a regular expression is used
+
+   * to evaluate the users answer. Allows for multiple regular expressions */
+
+  } else if (cl.contains("regex")) {
+
+    for (let i = 0; i < formalsols.length; i++) {
+
+        let regex = new RegExp(formalsols[i], cl.contains("ignorecase") ? "i" : "");
+
+        if (regex.test(my_answer)) { user_answer_correct = true; break; }
+
+    }
+
+
+
+  /* else we evaluate on 'string level', considering the creators preferences
+
+   * regarding set options */
+
+  } else {
+
+    /* modify/prepare answer */
+
+    if (cl.contains("ignorecase")) { my_answer = my_answer.toLowerCase(); }
+
+    if (cl.contains("nospaces"))   { my_answer = my_answer.replace(/ /g, ""); }
+
+
+
+    /* if the real answer includes user input - correct */
+
+    if (formalsols.includes(my_answer)) {
+
+      user_answer_correct = true;
+
+  
+
+      // added regex bit
+
+      if (cl.contains("regex")) {
+
+        answer_regex = RegExp(formalsols.join("|"))
+
+        if (answer_regex.test(my_answer)) {
+
+          cl.add("webex-correct");
+
+        }
+
+      }
+
+    }
+
+  }
+
+
+
+  if (user_answer_correct) {
+
+      cl.add("webex-correct");
+
+      cl.remove("webex-incorrect");
+
+  } else {
+
+      cl.add("webex-incorrect");
+
+      cl.remove("webex-correct");
+
+  }
+
+
+
+  update_total_correct();
+
+
+
+}
+
+
+
+/* function for checking select answers */
+
+select_func = function(e) {
+
+  console.log("webex: check select");
+
+
+
+  var options   = [];
+
+  Array.from(this.querySelectorAll("option")).forEach((option, index) => {
+
+    if (!option.hasAttribute("value") || !option.getAttribute("value") === "blank") {
+
+      options.push(option);
+
+    }
+
+  });
+
+
+
+  /* get selected option */
+
+  function get_selected(options) { return options.findIndex(option => option.selected); }
+
+  var option_index = get_selected(options)
+
+
+
+  /* loading webex ID */
+
+  var formalsol = check_id(this)
+
+
+
+  /* add class for current selection */
+
+  this.classList.remove("webex-incorrect");
+
+  this.classList.remove("webex-correct");
+
+  if (option_index >= 0) {
+
+    this.classList.add(formalsol[option_index] === 1 ? "webex-correct" : "webex-incorrect");
+
+  }
+
+
+
+  update_total_correct();
+
+}
+
+
+
+/* function for checking radiogroups answers */
+
+radiogroups_func = function(e) {
+
+  console.log("webex: check radiogroups");
+
+
+
+  /* get real answer (binary integer array) */
+
+  var id = e.target.getAttribute("name");
+
+  var group = document.querySelector(".webex-radiogroup[id='webex-" + id + "']");
+
+  var formalsol = check_id(group)
+
+
+
+  /* check which radiobuttion is selected (user answer) */
+
+  function get_checked(radios) {
+
+    return radios.findIndex(radios => radios.checked);
+
+  }
+
+  var radios = Array.from(group.querySelectorAll("input[type='radio']"))
+
+  var radio_index = get_checked(radios);
+
+
+
+  /* remove existing classes */
+
+  radios.forEach(radio => {
+
+    let cl = radio.closest("label").classList
+
+    cl.remove("webex-incorrect");
+
+    cl.remove("webex-correct");
+
+  });
+
+
+
+  /* add class for current selection */
+
+  let cl = radios[radio_index].closest("label").classList
+
+  if (formalsol[radio_index] === 1) {
+
+      cl.add("webex-correct");
+
+  } else {
+
+      cl.add("webex-incorrect");
+
+  }
+
+
+
+  update_total_correct();
+
+}
+
+
+
+
+
+/* function for checking checkboxgroups answers */
+
+checkboxgroups_func = function(e) {
+
+  console.log("webex: check checkboxgroups");
+
+
+
+  /* get real answer (binary integer array) */
+
+  var group = document.querySelector(".webex-checkboxgroup[id='" + this.id + "']");
+
+  var formalsol = check_id(group);
+
+
+
+  /* check which checkbox is checked (user answer) */
+
+  function get_checked(group) {
+
+      const checkboxes = Array.from(group.querySelectorAll("input[type='checkbox']"));
+
+      return checkboxes.reduce((indices, checkbox, index) => {
+
+          if (checkbox.checked) indices.push(index);
+
+          return indices;
+
+      }, []);
+
+  }
+
+  var checks = Array.from(group.querySelectorAll("input[type='checkbox']"));
+
+  var check_index = get_checked(group);
+
+
+
+  checks.forEach((e, index) => {
+
+    var label = e.parentNode;
+
+    var ans = formalsol[index];
+
+    if ((e.checked && ans === 1) || (!e.checked && ans === 0)) {
+
+        label.setAttribute("class", "webex-correct")
+
+    } else {
+
+        label.setAttribute("class", "webex-incorrect")
+
+    }
+
+  });
+
+
+
+  update_total_correct();
+
+}
+
+
+
+/* shuffling array (thanks to stack overflow)
+
+ * If argument x is an integer we create an integer sequence
+
+ * from 0, 1, ..., (x - 1) and return a shuffled version. If
+
+ * the input is an array, we simply shuffle it */
+
+shuffle_array = function(x) {
+
+   if (Number.isInteger(x) && !isNaN(x)) {
+
+     x = Array.from({length: x}, (v, i) => i);
+
+   }
+
+   let shuffled = x.map(value => ({ value, sort: Math.random() }))
+
+        .sort((a, b) => a.sort - b.sort).map(({ value }) => value)
+
+   return shuffled;
+
+}
+
+
+
+/* ---------------------------------------------------------
+
+ * ---------------------------------------------------------
+
+ * --------------------------------------------------------- */
+
+window.onload = function() {
+
+  //console.log("webex: onload");
+
+
+
+  /* setting up buttons and actions to show/hide answers */
+
+  document.querySelectorAll(".webex-check").forEach(section => {
+
+    section.classList.add("unchecked");
+
+
+
+    /* ul to take up the list items with buttons */
+
+    let button_ul = document.createElement("ul");
+
+    button_ul.setAttribute("class", "webex-button-list");
+
+    section.appendChild(button_ul);
+
+
+
+    /* button to _check_ if answers given are correct */
+
+    let li_check = document.createElement("li");
+
+    button_ul.appendChild(li_check); /* add list item to ul */
+
+    let btn_check = document.createElement("button");
+
+    btn_check.innerHTML = webex_buttons.check_hidden;  // "Check answer";
+
+    btn_check.setAttribute("class", "webex-button webex-button-check");
+
+    if (webex_buttons.check_hidden_alt.length > 0) btn_check.setAttribute("title", webex_buttons.check_hidden_alt);
+
+    btn_check.onclick = check_func;
+
+    li_check.appendChild(btn_check);
+
+
+
+    /* span to show current number of points (when _check_ active) */
+
+    let spn = document.createElement("span");
+
+    spn.classList.add("webex-total_correct");
+
+    li_check.appendChild(spn);
+
+
+
+    /* button to show the _solution_ if there is one */
+
+    var has_solution = section.parentNode.querySelectorAll(".webex-solution").length > 0;
+
+    if (has_solution) {
+
+      let li_solution = document.createElement("li");
+
+      button_ul.appendChild(li_solution); /* add list item to ul */
+
+      let btn_solution = document.createElement("button");
+
+      btn_solution.innerHTML = webex_buttons.solution; // "Correct answer";
+
+      btn_solution.setAttribute("class", "webex-button webex-button-solution");
+
+      if (webex_buttons.solution_alt.length > 0) btn_solution.setAttribute("title", webex_buttons.solution_alt);
+
+      btn_solution.onclick = solution_func;
+
+      li_solution.appendChild(btn_solution);
+
+    }
+
+
+
+  });
+
+
+
+  /* set up webex-solveme inputs */
+
+  document.querySelectorAll(".webex-solveme").forEach(solveme => {
+
+    solveme.setAttribute("autocomplete","off");
+
+    solveme.setAttribute("autocorrect", "off");
+
+    solveme.setAttribute("autocapitalize", "off");
+
+    solveme.setAttribute("spellcheck", "false");
+
+    solveme.value = "";
+
+
+
+    /* adjust answer for 'no spaces' (ignore spaces) */
+
+    if (solveme.classList.contains("nospaces")) {
+
+      solveme.dataset.answer = solveme.dataset.answer.replace(/ /g, "");
+
+    }
+
+
+
+    /* attach checking function, triggered on key up, change, and when
+
+     * elemnt is out of focus. Only evaluated once by tracking changes
+
+     * via variable solveme_last_user_answer */
+
+    solveme.addEventListener("keyup",  solveme_func);
+
+    solveme.addEventListener("change", solveme_func);
+
+    solveme.addEventListener("blur",   solveme_func);
+
+
+
+    /* adding span to show correct/incorrect icon */
+
+    solveme.insertAdjacentHTML("afterend", " <span class='webex-icon'></span>")
+
+  });
+
+
+
+  /* set up radiogroups (single choice questions with display = "buttons") */
+
+  document.querySelectorAll(".webex-radiogroup").forEach(radiogroup => {
+
+    radiogroup.onchange = radiogroups_func;
+
+  });
+
+
+
+  /* set up checkboxgroups (multiple choice questions with display = "buttons") */
+
+  document.querySelectorAll(".webex-checkboxgroup").forEach(checkboxgroup => {
+
+    checkboxgroup.onchange = checkboxgroups_func;
+
+  });
+
+
+
+  /* set up selects (dropdown menus) */
+
+  document.querySelectorAll(".webex-select").forEach(select => {
+
+    select.onchange = select_func;
+
+    /* append webex-icon for correct/incorrect icons */
+
+    var elem = document.createElement("span")
+
+    elem.classList.add("webex-icon")
+
+    select.parentNode.appendChild(elem)
+
+  });
+
+
+
+  /* change to next/previous question if multiple are available */
+
+  function handleQuestionClick(group, questions, step) {
+
+    return async function() {
+
+      /* get question order as integer vector */
+
+      let questionOrder = group.dataset.questionOrder.split(",").map(str => parseInt(str));
+
+
+
+      /* current question/position */
+
+      let currentPosition = parseInt(group.dataset.currentPosition);
+
+
+
+      /* Hide the current question */
+
+      questions.forEach(question => { question.classList.remove("active"); });
+
+
+
+      /* Move to the next question index */
+
+      currentPosition = (currentPosition + step) % questionOrder.length;
+
+      if (currentPosition < 0) currentPosition = currentPosition + questionOrder.length
+
+
+
+      /* Display the new question */
+
+      questions[questionOrder[currentPosition]].classList.add("active");
+
+
+
+      // Update the currentPosition data attribute on the group div
+
+      group.dataset.currentPosition = currentPosition;
+
+    };
+
+  }
+
+
+
+  document.querySelectorAll(".webex-group").forEach(group => {
+
+    const questions = Array.from(group.querySelectorAll(".webex-question"));
+
+
+
+    /* Create vector with question order. If the webex-group does
+
+     * not have class '.noshuffle' we will randomly shuffle the order */
+
+    let questionOrder = Array.from({length: questions.length}, (v, i) => i);
+
+    if (!group.classList.contains("noshuffle")) {
+
+      questionOrder = shuffle_array(questionOrder);
+
+    }
+
+
+
+    /* take start position (if set) or start at 0 */
+
+    const currentPosition = parseInt(group.getAttribute("data-start-position")) || 0;
+
+
+
+    /* show the default question for each group */
+
+    questions[questionOrder[currentPosition]].classList.add("active");
+
+
+
+    /* store random order of questions as well as current position */
+
+    group.dataset.questionOrder   = questionOrder;
+
+    group.dataset.currentPosition = currentPosition;
+
+
+
+    /* find all webex-questions, search for .webex-button-list and
+
+     * populate the list with necessary <li><button>...</button></li> elements */
+
+    questions.forEach(question => {
+
+        let button_ul = question.querySelector("ul.webex-button-list");
+
+
+
+        let li_next = document.createElement("li");
+
+        let nextButton = document.createElement("button");
+
+        nextButton.setAttribute("class", "webex-button webex-button-next");
+
+        if (webex_buttons.question_next_alt.length > 0) nextButton.setAttribute("title", webex_buttons.question_next_alt);
+
+        nextButton.innerHTML = webex_buttons.question_next; // "Next question";
+
+        nextButton.addEventListener("click", handleQuestionClick(group, questions, 1));
+
+        li_next.appendChild(nextButton);
+
+
+
+        let li_previous = document.createElement("li");
+
+        let previousButton = document.createElement("button");
+
+        previousButton.setAttribute("class", "webex-button webex-button-previous");
+
+        if (webex_buttons.question_previous_alt.length > 0) previousButton.setAttribute("title", webex_buttons.question_previous_alt);
+
+        previousButton.innerHTML = webex_buttons.question_previous; // "Previous question";
+
+        previousButton.addEventListener("click", handleQuestionClick(group, questions, -1));
+
+        li_previous.appendChild(previousButton);
+
+
+
+        if (webex_buttons.question_previous.length > 0) button_ul.appendChild(li_previous);
+
+        if (webex_buttons.question_next.length > 0) button_ul.appendChild(li_next);
+
+    });
+
+  });
+
+
+
+  /* Development options */
+
+  document.querySelectorAll(".webex-question.check").forEach(question => {
+
+      question.querySelector(".webex-button-check").click()
+
+  });
+
+  document.querySelectorAll(".webex-question.solution").forEach(question => {
+
+      let btn = question.querySelector(".webex-button-solution");
+
+      if (btn !== null) { btn.click(); }
+
+  });
+
+
+
+  /* Pre-filling <input> fields */
+
+  document.querySelectorAll(".webex-question.prefill").forEach(question => {
+
+      question.querySelectorAll("input.webex-solveme").forEach(solveme => {
+
+          let x = JSON.parse(solveme.dataset.answer);
+
+          solveme.value = x[0];
+
+          /* Trigger the on change event */
+
+          solveme.dispatchEvent(new Event("change"));
+
+      });
+
+
+
+      /* Pre-filling radiogroups, that is for schoice questions */
+
+      question.querySelectorAll(".webex-radiogroup").forEach(radiogroup => {
+
+          let x = JSON.parse(radiogroup.dataset.answer);
+
+          let idx = x.indexOf(1);
+
+          let radios = radiogroup.querySelectorAll('input[type="radio"]');
+
+          radios[idx].checked = true;
+
+          /* Trigger the on change event */
+
+          radios[idx].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+
+
+      /* Pre-filling checkboxgroups, that is for schoice questions w/ dropdown menus */
+
+      question.querySelectorAll(".webex-select").forEach(dropdown => {
+
+          let x = JSON.parse(dropdown.dataset.answer);
+
+          let idx = x.indexOf(1) + 1; /* +1 to skip the first blank option */
+
+          let options = dropdown.querySelectorAll("option");
+
+          options[idx].selected = true;
+
+          /* Trigger the on change event */
+
+          options[idx].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+
+
+      /* Pre-filling checkboxgroups, that is for mchoice questions */
+
+      question.querySelectorAll(".webex-checkboxgroup").forEach(radiogroup => {
+
+          let x = JSON.parse(radiogroup.dataset.answer);
+
+          let checkboxes = radiogroup.querySelectorAll('input[type="checkbox"]');
+
+          for (let i = 0; i < checkboxes.length; i++) {
+
+              checkboxes[i].checked = x[i];
+
+          }
+
+          /* Trigger the on change event */
+
+          checkboxes[0].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+  });
+
+
+
+  /* Show set tolerance (devel option) */
+
+  function calc_width(x, txt, offset = 20) {
+
+      /* We do the following:
+
+       * Create a new span, insert the value we need in the .tolerance
+
+       * input node, and calculate its offsetWidth. Then remove it
+
+       * again; this is just used to calculate the required width. */
+
+      var cwtmp = document.createElement("span");
+
+      x.appendChild(cwtmp);
+
+      cwtmp.innerHTML = txt || "";
+
+      var w = parseInt(cwtmp.getBoundingClientRect().width) + offset;
+
+      cwtmp.remove();
+
+      return w;
+
+  }
+
+
+
+  /* If tolerance should be shown (devel option) we calculate:
+
+   * - the width required to properly display the solution
+
+   * - the width required to properly display the tolerance
+
+   * - add a new element to display the tolerance
+
+   * - reduce the width of the solution input box. */
+
+  document.querySelectorAll(".webex-question.tolerance").forEach(question => {
+
+      question.querySelectorAll("input[data-tol]").forEach(elem => {
+
+          var w = null;
+
+
+
+          /* Add new element showing the tolerance */
+
+          let tol = document.createElement("input");
+
+          tol.type = "text"; // <inpyt type="text">
+
+          tol.disabled = true; // Disable input element
+
+          tol.classList.add("tolerance"); // Appending class
+
+          tol.value = "Â± " + elem.getAttribute("data-tol");
+
+
+
+          /* Add new node */
+
+          elem.parentNode.insertBefore(tol, elem)
+
+
+
+          var body     = document.querySelector("body");
+
+          //tol.value = "Â± " + "0.0000007";
+
+          //tol.value = "Â± " + "0.07";
+
+          w    = calc_width(body, tol.value);
+
+          wold = parseInt(elem.getBoundingClientRect().width);
+
+          wmin = calc_width(body, elem.value);
+
+
+
+          /* Calculate required width of the 'tolerance' node, and the
+
+           * reduction of the original 'input' node */
+
+          let wnew = Math.max(wmin, wold - w);
+
+          tol.style.width  = w + "px";
+
+          elem.style.width = wnew + "px";
+
+      });
+
+  });
+
+
+
+  update_total_correct();
+
+}
+
+
+
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopiert");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopiert");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/cdeteaching\.github\.io\/CASgrundlagen\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../b2_grenzen/2_chapter.html" class="pagination-link" aria-label="2 Warum &quot;besser&quot; nicht reicht">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">2 Warum “besser” nicht reicht</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../b4_systeme/4_chapter.html" class="pagination-link" aria-label="4 Systeme, Pfade, Zielkonflikte">
+        <span class="nav-page-text"><span class="chapter-title">4 Systeme, Pfade, Zielkonflikte</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Ein Produkt des <a href="https://www.cde.unibe.ch/"><img src="../images/cdelogo_e.png" class="img-fluid" style="width: auto; height: 35px; padding-left: 10px; padding-right: 10px; margin-bottom:5px;"></a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/CDEteaching/CASgrundlagen/issues/new" class="toc-action"><i class="bi bi-github"></i>Problem melden</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Erstellt mit <a href="https://quarto.org/">Quarto</a>. Lizenz: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de">CC BY-NC-SA 4.0</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,24 @@
+Question
+========
+Sie zeichnen eine Grafik aus einer Studie in Ihren eigenen Farben nach und schreiben darunter "Eigene Darstellung nach Müller (2024)". Ist das ein Plagiat?
+
+Answerlist
+----------
+* Nein
+* Ja, weil die Grafik nicht von Ihnen stammt
+
+Solution
+========
+Die Herkunft ist transparent ausgewiesen. Das ist korrekt. Übernehmen Sie eine Grafik unverändert, prüfen Sie zusätzlich die Lizenz.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Mit dem Hinweis "Eigene Darstellung nach ..." ist die Herkunft offengelegt.
+
+Meta-information
+================
+exname: Plagiat Grafik
+extype: schoice
+exsolution: 10
+exshuffle: TRUE

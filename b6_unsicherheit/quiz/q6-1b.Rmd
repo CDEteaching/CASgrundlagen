@@ -1,0 +1,28 @@
+Question
+========
+Funtowicz und Ravetz sprechen von **post-normaler Wissenschaft**. Welche Aussagen treffen zu?
+
+Answerlist
+----------
+* Sie gilt für Situationen, in denen Fakten unsicher und Werte umstritten sind, viel auf dem Spiel steht und rasch entschieden werden muss
+* Neben Fachleuten sollen auch Betroffene beurteilen, ob das Wissen für eine Entscheidung taugt
+* Sie verzichtet auf wissenschaftliche Methoden
+* Sie liefert eindeutige Antworten, die die Politik nur noch umsetzen muss
+
+Solution
+========
+Post-normale Wissenschaft erweitert den Kreis derer, die die Qualität von Wissen beurteilen. Sie ersetzt Wissenschaft nicht, sondern erkennt an, dass Wissenschaft allein bei vertrackten Problemen keine eindeutige Antwort liefern kann.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Falsch: Sie ergänzt wissenschaftliche Methoden, sie ersetzt sie nicht.
+* Falsch: Gerade das kann sie in solchen Situationen nicht.
+
+Meta-information
+================
+exname: Post-normale Wissenschaft
+extype: mchoice
+exsolution: 1100
+exshuffle: TRUE

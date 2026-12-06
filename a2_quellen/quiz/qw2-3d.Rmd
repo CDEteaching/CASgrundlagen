@@ -1,0 +1,28 @@
+Question
+========
+In der KI-Zusammenfassung des Jugendklimarats lassen sich zwei der sieben Literaturangaben in keiner Datenbank finden. Was ist die beste Reaktion?
+
+Answerlist
+----------
+* Die fünf auffindbaren Quellen im Original prüfen und nur diese verwenden
+* Die ganze Zusammenfassung übernehmen, fünf von sieben ist eine gute Quote
+* Die zwei fehlenden Angaben durch ähnlich klingende Titel ersetzen
+* Den Chatbot fragen, ob die Angaben stimmen, und seiner Antwort vertrauen
+
+Solution
+========
+Nicht auffindbare Literaturangaben sind ein typisches Problem von Sprachmodellen. Verwenden Sie nur, was Sie im Original geprüft haben.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Wenn Angaben erfunden sind, können auch Inhalte erfunden sein.
+* Falsch: Das wäre unredlich.
+* Falsch: Der Chatbot kann seine eigenen Fehler bestätigen.
+
+Meta-information
+================
+exname: Quellen-Check KI-Zusammenfassung
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

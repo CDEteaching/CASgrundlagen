@@ -1,0 +1,2734 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de-CH" xml:lang="de-CH"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4 Systeme, Pfade, Zielkonflikte – Grundlagen der Nachhaltigkeitstransformation</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../b5_macht/5_chapter.html" rel="next">
+<link href="../b3_transformation/3_chapter.html" rel="prev">
+<link href="../images/cdelogo_e.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ba9251a36266078a9541147684c04502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-7a71dccf7913d4dcf1cbe071b9ef3f19.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-ba9251a36266078a9541147684c04502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../webex.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../b0_orientierung/0_chapter.html">Nachhaltigkeit und Transformation</a></li><li class="breadcrumb-item"><a href="../b4_systeme/4_chapter.html"><span class="chapter-title">4 Systeme, Pfade, Zielkonflikte</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Suchen" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../images/cdelogo_e.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../images/cdelogo_e.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Grundlagen der Nachhaltigkeitstransformation</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/CDEteaching/CASgrundlagen/issues/new" title="Fehler melden" class="quarto-navigation-tool px-1" aria-label="Fehler melden"><i class="bi bi-bug"></i></a>
+    <a href="https://github.com/CDEteaching/CASgrundlagen" title="Quellcode" class="quarto-navigation-tool px-1" aria-label="Quellcode"><i class="bi bi-github"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Dunkelmodus umschalten"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Lesemodus umschalten">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Suchen"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Willkommen</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Nachhaltigkeit und Transformation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b0_orientierung/0_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">0 Orientierung</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b1_nachhaltigkeit/1_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 Nachhaltigkeit: Herkunft und Debatten</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b2_grenzen/2_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2 Warum “besser” nicht reicht</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b3_transformation/3_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3 Transformation als Bezugsrahmen</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b4_systeme/4_chapter.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">4 Systeme, Pfade, Zielkonflikte</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b5_macht/5_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5 Macht, Politik, Konflikt</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b6_unsicherheit/6_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6 Unsicherheit als Normalfall</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Wissenschaftliches Arbeiten</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a1_wissen/w1_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W1 Wissenschaftliches Wissen und Praxiswissen</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a2_quellen/w2_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W2 Quellen finden, lesen und beurteilen</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a3_belegen/w3_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W3 Belegen, zitieren, redlich arbeiten</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a4_idtd/w4_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W4 Ausblick: inter- und transdisziplinär arbeiten</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Literatur</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Inhaltsverzeichnis</h2>
+   
+  <ul>
+  <li><a href="#einstieg" id="toc-einstieg" class="nav-link active" data-scroll-target="#einstieg">Einstieg</a></li>
+  <li><a href="#warum-gute-massnahmen-verpuffen" id="toc-warum-gute-massnahmen-verpuffen" class="nav-link" data-scroll-target="#warum-gute-massnahmen-verpuffen">4.1 Warum gute Massnahmen verpuffen</a>
+  <ul class="collapse">
+  <li><a href="#das-eisbergmodell" id="toc-das-eisbergmodell" class="nav-link" data-scroll-target="#das-eisbergmodell">Das Eisbergmodell</a></li>
+  <li><a href="#hebelpunkte" id="toc-hebelpunkte" class="nav-link" data-scroll-target="#hebelpunkte">Hebelpunkte</a></li>
+  </ul></li>
+  <li><a href="#die-sechs-bedingungen-von-systemwandel" id="toc-die-sechs-bedingungen-von-systemwandel" class="nav-link" data-scroll-target="#die-sechs-bedingungen-von-systemwandel">4.2 Die sechs Bedingungen von Systemwandel</a></li>
+  <li><a href="#pfadabhängigkeiten-und-lock-ins" id="toc-pfadabhängigkeiten-und-lock-ins" class="nav-link" data-scroll-target="#pfadabhängigkeiten-und-lock-ins">4.3 Pfadabhängigkeiten und Lock-ins</a></li>
+  <li><a href="#zielkonflikte-und-dilemmata" id="toc-zielkonflikte-und-dilemmata" class="nav-link" data-scroll-target="#zielkonflikte-und-dilemmata">4.4 Zielkonflikte und Dilemmata</a></li>
+  <li><a href="#puzzle-oder-rätsel" id="toc-puzzle-oder-rätsel" class="nav-link" data-scroll-target="#puzzle-oder-rätsel">4.5 Puzzle oder Rätsel?</a></li>
+  <li><a href="#fallschritt-sie-sind-gemeinderätin-in-rebmatt" id="toc-fallschritt-sie-sind-gemeinderätin-in-rebmatt" class="nav-link" data-scroll-target="#fallschritt-sie-sind-gemeinderätin-in-rebmatt">Fallschritt: Sie sind Gemeinderätin in Rebmatt</a></li>
+  <li><a href="#reflexion" id="toc-reflexion" class="nav-link" data-scroll-target="#reflexion">Reflexion</a></li>
+  <li><a href="#selbsttest" id="toc-selbsttest" class="nav-link" data-scroll-target="#selbsttest">Selbsttest</a></li>
+  <li><a href="#weiterlesen" id="toc-weiterlesen" class="nav-link" data-scroll-target="#weiterlesen">Weiterlesen</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/CDEteaching/CASgrundlagen/issues/new" class="toc-action"><i class="bi bi-github"></i>Problem melden</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../b0_orientierung/0_chapter.html">Nachhaltigkeit und Transformation</a></li><li class="breadcrumb-item"><a href="../b4_systeme/4_chapter.html"><span class="chapter-title">4 Systeme, Pfade, Zielkonflikte</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">4 Systeme, Pfade, Zielkonflikte</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>In diesem Kapitel
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Zeitbedarf:</strong> ca. 75 Minuten, plus optionale Vertiefung</p>
+<p>Nach diesem Kapitel können Sie</p>
+<ul>
+<li>erklären, warum Nachhaltigkeitsmassnahmen in komplexen Systemen oft verpuffen oder sogar Gegenteiliges bewirken,</li>
+<li>mit dem Eisbergmodell und den sechs Bedingungen von Systemwandel eine Situation auf mehreren Ebenen beschreiben,</li>
+<li>Pfadabhängigkeiten und Lock-ins in Ihrem eigenen Arbeitsfeld erkennen,</li>
+<li>Zielkonflikte benennen, statt sie zu übergehen, und Synergien darin suchen.</li>
+</ul>
+</div>
+</div>
+<section id="einstieg" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="einstieg">Einstieg</h2>
+<p>Rebmatt hat alles richtig gemacht. Seit 2019 gibt es eine Klimastrategie, das Label Energiestadt, eine jährliche CO₂-Bilanz und einen Nachhaltigkeitsbericht mit 42 Indikatoren. Sechs Jahre später sind die Emissionen um 6 % gesunken, fast ausschliesslich dank ersetzter Ölheizungen. Der Verkehr hat zugenommen. Das wichtigste Projekt der Legislatur, die Begegnungszone im Zentrum, ist im Frühling an einem Referendum gescheitert.</p>
+<p>Wer ist schuld? Die Bevölkerung, die nicht mitzieht? Der Gewerbeverein? Die Verwaltung, die schlecht kommuniziert hat?</p>
+<p>Dieses Kapitel schlägt eine andere Frage vor: <strong>Was am System von Rebmatt sorgt dafür, dass genau dieses Ergebnis herauskommt?</strong></p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Gedankenexperiment: Die Fünfliber-Auktion
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>In einer Vorlesung wird ein Fünfliber versteigert. Das Startgebot liegt bei 50 Rappen, geboten wird in Schritten von 50 Rappen. Das höchste Gebot erhält den Fünfliber. Aber auch das zweithöchste Gebot muss bezahlen und bekommt nichts.</p>
+<p>Was würden Sie tun? Überlegen Sie kurz, bevor Sie weiterlesen.</p>
+<p>In der Vorlesung ging der Fünfliber für 6.50 Franken weg, das zweithöchste Gebot lag bei 6 Franken. Zusammen haben zwei Studierende 12.50 Franken für eine Münze im Wert von 5 Franken bezahlt. Im Ausschnitt hören Sie, was dabei passiert ist (1:35 Min.).</p>
+<video controls="" preload="metadata" style="width:100%">
+  <source src="media/k4_auktion.mp4" type="video/mp4">
+  <track kind="captions" src="media/k4_auktion.vtt" srclang="de" label="Deutsch">
+</video>
+<p>Jedes einzelne Gebot war für sich genommen vernünftig, das Ergebnis nicht. Ein Ausstieg wäre nur gemeinsam möglich gewesen. Behalten Sie das im Kopf: In Rebmatt handeln Gemeinderat, Gewerbe und Pendler:innen je für sich vernünftig, und trotzdem kommt ein Ergebnis heraus, das niemand wollte.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>Was wissen Sie schon? Kurzer Check zum Einstieg
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Beantworten Sie die drei Fragen. Wenn alle richtig sind, können Sie die Abschnitte 4.1 und 4.2 überfliegen und direkt bei 4.3 einsteigen.</p>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Was beschreibt eine verstärkende Rückkopplung?</p>
+<div id="webex-3c2c67fb45efc1b47edd49501b26b9a8" class="webex-radiogroup" data-answer="aFMeUhoHSlJp">
+<label><input type="radio" autocomplete="off" name="3c2c67fb45efc1b47edd49501b26b9a8"><span>Zwei Ursachen wirken unabhängig voneinander in dieselbe Richtung</span></label><label><input type="radio" autocomplete="off" name="3c2c67fb45efc1b47edd49501b26b9a8"><span>Eine Wirkung verstärkt ihre eigene Ursache, sodass sich eine Entwicklung aufschaukelt</span></label><label><input type="radio" autocomplete="off" name="3c2c67fb45efc1b47edd49501b26b9a8"><span>Eine Massnahme wird nachträglich verstärkt, weil sie zu wenig wirkte</span></label><label><input type="radio" autocomplete="off" name="3c2c67fb45efc1b47edd49501b26b9a8"><span>Eine Wirkung schwächt ihre Ursache ab, sodass sich ein Gleichgewicht einstellt</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Bei einer verstärkenden Rückkopplung wirkt das Ergebnis auf die Ursache zurück und verstärkt sie, zum Beispiel: mehr Strassen, mehr Verkehr, mehr Druck auf neue Strassen.</p>
+<ul>
+<li>Falsch</li>
+<li>Richtig</li>
+<li>Falsch</li>
+<li>Falsch: Das ist eine ausgleichende Rückkopplung.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Im Eisbergmodell liegen unter den sichtbaren Ereignissen drei weitere Ebenen. Welche Ebene liegt am tiefsten?</p>
+<div id="webex-9c6562a738fcb2ab638339fa33d56e03" class="webex-radiogroup" data-answer="YlMaBRoDTQdu">
+<label><input type="radio" autocomplete="off" name="9c6562a738fcb2ab638339fa33d56e03"><span>Massnahmen</span></label><label><input type="radio" autocomplete="off" name="9c6562a738fcb2ab638339fa33d56e03"><span>Strukturen</span></label><label><input type="radio" autocomplete="off" name="9c6562a738fcb2ab638339fa33d56e03"><span>Denkmodelle</span></label><label><input type="radio" autocomplete="off" name="9c6562a738fcb2ab638339fa33d56e03"><span>Muster</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Die Reihenfolge von oben nach unten lautet: Ereignisse, Muster, Strukturen, Denkmodelle. Denkmodelle sind am wenigsten sichtbar und am schwersten zu verändern.</p>
+<ul>
+<li>Falsch: “Massnahmen” ist keine Ebene des Eisbergmodells.</li>
+<li>Falsch</li>
+<li>Richtig</li>
+<li>Falsch</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Was meint “Pfadabhängigkeit”?</p>
+<div id="webex-0f77a6fdc90b8dd13c3fda6b176b640e" class="webex-radiogroup" data-answer="a1YbB00HSlQ+">
+<label><input type="radio" autocomplete="off" name="0f77a6fdc90b8dd13c3fda6b176b640e"><span>Nachhaltige Entwicklung hängt vom gewählten Pfad zur Netto-Null ab</span></label><label><input type="radio" autocomplete="off" name="0f77a6fdc90b8dd13c3fda6b176b640e"><span>Organisationen folgen dem Beispiel von Vorreitern</span></label><label><input type="radio" autocomplete="off" name="0f77a6fdc90b8dd13c3fda6b176b640e"><span>Frühere Entscheidungen schränken spätere Handlungsmöglichkeiten ein</span></label><label><input type="radio" autocomplete="off" name="0f77a6fdc90b8dd13c3fda6b176b640e"><span>Transformationen verlaufen immer entlang eines vorher geplanten Pfads</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Pfadabhängigkeit bedeutet, dass einmal etablierte Technologien, Infrastrukturen und Regeln mit jeder Nutzung stabiler werden und Alternativen erschweren.</p>
+<ul>
+<li>Falsch</li>
+<li>Falsch</li>
+<li>Richtig</li>
+<li>Falsch</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="warum-gute-massnahmen-verpuffen" class="level2">
+<h2 class="anchored" data-anchor-id="warum-gute-massnahmen-verpuffen">4.1 Warum gute Massnahmen verpuffen</h2>
+<p>Ein System ist mehr als die Summe seiner Teile. Es besteht aus Elementen (Menschen, Organisationen, Infrastrukturen, Regeln), aus den Beziehungen zwischen ihnen und aus einem Zweck oder einer Funktion, die sich oft erst im Verhalten des Ganzen zeigt. Das Verkehrssystem einer Gemeinde umfasst Strassen, Autos, Busse und Velos, aber auch Bauvorschriften, Steuerabzüge, Ladenöffnungszeiten, Gewohnheiten und Vorstellungen davon, was ein gutes Leben ist.</p>
+<p>Systeme haben drei Eigenschaften, die im Alltag der Nachhaltigkeitsarbeit besonders oft unterschätzt werden.</p>
+<p><strong>Rückkopplungen.</strong> Wirkungen wirken auf ihre Ursachen zurück. Bei einer <em>verstärkenden</em> Rückkopplung schaukelt sich etwas auf: Mehr Autoverkehr führt zu Staus, Staus führen zu Forderungen nach mehr Strassenkapazität, mehr Kapazität macht das Autofahren attraktiver, und der Verkehr nimmt weiter zu. Bei einer <em>ausgleichenden</em> Rückkopplung pendelt sich etwas ein: Wird es auf der Strasse zu eng, weichen manche auf andere Zeiten oder Verkehrsmittel aus.</p>
+<p><strong>Verzögerungen.</strong> Zwischen Ursache und Wirkung liegen oft Jahre. Eine Heizung wird alle 20 bis 30 Jahre ersetzt, ein Quartier alle 50 bis 100 Jahre umgebaut. Was heute entschieden wird, prägt die Emissionen bis weit über 2050 hinaus.</p>
+<p><strong>Nebenwirkungen.</strong> Massnahmen wirken auch dort, wo man es nicht beabsichtigt hat. Effizienzgewinne etwa verpuffen, wenn sie in mehr Konsum umgesetzt werden (Rebound, siehe Kapitel 2).</p>
+<p>Daraus folgt eine unbequeme Einsicht: Wer nur an einzelnen Symptomen ansetzt, wird vom System oft ausgebremst. Ein Systembild hilft, die Kräfte zu erkennen, die ein Problem stabil halten.</p>
+<section id="das-eisbergmodell" class="level3">
+<h3 class="anchored" data-anchor-id="das-eisbergmodell">Das Eisbergmodell</h3>
+<p>Das Eisbergmodell ist ein einfaches Werkzeug, um ein Ereignis auf vier Ebenen zu betrachten. Nur die Spitze ist sichtbar, der grössere Teil liegt unter der Wasseroberfläche.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ebene</th>
+<th>Leitfrage</th>
+<th>Rebmatt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Ereignisse</strong></td>
+<td>Was ist passiert?</td>
+<td>Die Begegnungszone scheitert an der Urne.</td>
+</tr>
+<tr class="even">
+<td><strong>Muster</strong></td>
+<td>Was wiederholt sich über die Zeit?</td>
+<td>Der Autoverkehr wächst seit 20 Jahren, Verkehrsprojekte scheitern regelmässig knapp.</td>
+</tr>
+<tr class="odd">
+<td><strong>Strukturen</strong></td>
+<td>Was erzeugt diese Muster?</td>
+<td>Die Hauptachse ist eine Kantonsstrasse, das Parkplatzreglement schreibt Mindestzahlen vor, der Bus fährt nur im Halbstundentakt.</td>
+</tr>
+<tr class="even">
+<td><strong>Denkmodelle</strong></td>
+<td>Welche Annahmen halten die Strukturen aufrecht?</td>
+<td>“Ohne Parkplätze stirbt das Gewerbe.” “Auto heisst Freiheit.” “Klimaschutz ist Sache der Technik.”</td>
+</tr>
+</tbody>
+</table>
+<p>Je tiefer die Ebene, desto grösser die Hebelwirkung, aber auch desto langsamer und umstrittener der Wandel. Ein Ereignis lässt sich mit einer Kampagne beantworten. Ein Denkmodell verändert sich über Jahre, durch neue Erfahrungen, Debatten und Vorbilder.</p>
+</section>
+<section id="hebelpunkte" class="level3">
+<h3 class="anchored" data-anchor-id="hebelpunkte">Hebelpunkte</h3>
+<p>Ein ähnliches Argument macht die Systemforscherin Donella Meadows <span class="citation" data-cites="meadowsLeveragePointsPlaces1999">(<a href="../references.html#ref-meadowsLeveragePointsPlaces1999" role="doc-biblioref">1999</a>)</span>. Sie beschreibt zwölf <strong>Hebelpunkte</strong> (<em>leverage points</em>), an denen man in ein System eingreifen kann, und ordnet sie nach ihrer Wirkung. <span class="citation" data-cites="absonLeveragePointsSustainability2017"><span class="nocase">Abson et al.</span> (<a href="../references.html#ref-absonLeveragePointsSustainability2017" role="doc-biblioref">2017</a>)</span> fassen sie zu vier Bereichen zusammen, die sich gut auf den Eisberg legen lassen:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hebel</th>
+<th>Was gehört dazu?</th>
+<th>Ebene im Eisberg</th>
+<th>Beispiel Rebmatt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Parameter</strong> (flach)</td>
+<td>Zahlen wie Gebühren, Subventionen, Grenzwerte</td>
+<td>Ereignisse</td>
+<td>Die Parkgebühr steigt um 50 Rappen.</td>
+</tr>
+<tr class="even">
+<td><strong>Rückkopplungen</strong></td>
+<td>Stärke und Tempo von verstärkenden und bremsenden Kreisläufen</td>
+<td>Muster</td>
+<td>Ein dichterer Bustakt gewinnt Fahrgäste, die wiederum ein besseres Angebot rechtfertigen.</td>
+</tr>
+<tr class="odd">
+<td><strong>Gestaltung</strong></td>
+<td>Regeln, Informationsflüsse, wer entscheidet</td>
+<td>Strukturen</td>
+<td>Das Parkplatzreglement legt Höchst- statt Mindestzahlen fest.</td>
+</tr>
+<tr class="even">
+<td><strong>Absicht</strong> (tief)</td>
+<td>Ziele des Systems, Paradigmen, die Fähigkeit, Paradigmen zu wechseln</td>
+<td>Denkmodelle</td>
+<td>Die Hauptstrasse gilt nicht mehr als Verkehrsachse, sondern als Lebensraum.</td>
+</tr>
+</tbody>
+</table>
+<p>Flache Hebel sind leicht zu bedienen, verändern aber wenig. Tiefe Hebel wirken stark, sind aber schwer zu bewegen. Meadows’ Pointe: Die meiste Aufmerksamkeit gilt den Parametern, obwohl sie am wenigsten bewirken. Deshalb setzt Göpel (Abschnitt 2.4) beim Wandel der Denkmuster an, dem tiefsten Hebel. In der Praxis braucht es meist beides: flache Hebel, die rasch etwas bewegen, und tiefe, die dafür sorgen, dass die Richtung stimmt.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warnung</span>Grenzen des Modells
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Das Eisbergmodell ordnet, es erklärt nicht. Es sagt nichts darüber, <em>wer</em> Strukturen schafft und verteidigt, und es kann den Eindruck erwecken, Systeme seien neutrale Mechanismen. Tatsächlich profitieren manche Akteure von bestehenden Strukturen mehr als andere. Diese Frage nehmen die sechs Bedingungen im nächsten Abschnitt und dann Kapitel 5 auf.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="die-sechs-bedingungen-von-systemwandel" class="level2">
+<h2 class="anchored" data-anchor-id="die-sechs-bedingungen-von-systemwandel">4.2 Die sechs Bedingungen von Systemwandel</h2>
+<p><span class="citation" data-cites="kaniaWaterSystemsChange2018">Kania et al. (<a href="../references.html#ref-kaniaWaterSystemsChange2018" role="doc-biblioref">2018</a>)</span> haben das Eisbergdenken für die Praxis von Stiftungen, Verwaltungen und NGOs weiterentwickelt. Sie unterscheiden sechs Bedingungen, die ein soziales oder ökologisches Problem aufrechterhalten. Diese ordnen sie drei Ebenen zu, die von “gut sichtbar” bis “kaum sichtbar” reichen.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ebene</th>
+<th>Bedingung</th>
+<th>Worum es geht</th>
+<th>Rebmatt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Strukturell</strong> (explizit)</td>
+<td>Politiken</td>
+<td>Gesetze, Reglemente, Prioritäten</td>
+<td>Parkplatzreglement, Strassenhoheit beim Kanton</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Praktiken</td>
+<td>Gewohnte Abläufe und Routinen in Organisationen</td>
+<td>Verkehrsplanung rechnet mit Verkehrswachstum, Mitwirkung erst am Schluss</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Ressourcenflüsse</td>
+<td>Wohin Geld, Personal, Information fliessen</td>
+<td>Strassenunterhalt im Budget fix, Veloweg-Projekte “nach Massgabe der Mittel”</td>
+</tr>
+<tr class="even">
+<td><strong>Relational</strong> (halb explizit)</td>
+<td>Beziehungen und Verbindungen</td>
+<td>Wer mit wem spricht, wer wem vertraut</td>
+<td>Gewerbeverein und Jugendklimarat haben nie an einem Tisch gesessen</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Machtdynamiken</td>
+<td>Wer entscheidet, wer den Rahmen setzt</td>
+<td>Gewerbeverein ist im Gemeinderat gut vernetzt, Mieter:innen im Zentrum sind kaum organisiert</td>
+</tr>
+<tr class="even">
+<td><strong>Transformativ</strong> (implizit)</td>
+<td>Denkmodelle</td>
+<td>Tief verankerte Annahmen und Werte</td>
+<td>“Erreichbarkeit heisst Erreichbarkeit mit dem Auto”</td>
+</tr>
+</tbody>
+</table>
+<p>Die Autor:innen betonen zwei Punkte. Erstens wirken die Ebenen aufeinander: Ein neues Reglement scheitert, wenn die Beziehungen fehlen, um es mitzutragen, und ein Denkmodell ändert sich leichter, wenn neue Praktiken es erfahrbar machen. Zweitens schauen Organisationen gerne auf die eigene Rolle <em>im</em> System, selten aber darauf, wie sie selbst Teil des Problems sind. Systemwandel beginnt daher oft bei der eigenen Organisation.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Kurz innehalten
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Denken Sie an eine Massnahme in Ihrem Arbeitsfeld, die nicht die erhoffte Wirkung hatte. Auf welcher der sechs Bedingungen hat sie angesetzt? Welche Bedingung blieb unberührt?</p>
+</div>
+</div>
+</div>
+</section>
+<section id="pfadabhängigkeiten-und-lock-ins" class="level2">
+<h2 class="anchored" data-anchor-id="pfadabhängigkeiten-und-lock-ins">4.3 Pfadabhängigkeiten und Lock-ins</h2>
+<p>Warum hält sich etwas, obwohl alle wissen, dass es nicht nachhaltig ist? Ein Teil der Antwort liegt in der Geschichte.</p>
+<p><strong>Pfadabhängigkeit</strong> bedeutet: Frühere Entscheidungen schränken spätere Möglichkeiten ein. Wenn eine Technologie, eine Infrastruktur oder eine Regel einmal etabliert ist, wird sie mit jeder Nutzung günstiger, vertrauter und besser vernetzt. Alternativen müssen dann nicht nur besser sein, sondern gegen ein ganzes eingespieltes System antreten.</p>
+<p>Vier Mechanismen stabilisieren einen Pfad:</p>
+<ul>
+<li><strong>Skaleneffekte und versunkene Kosten:</strong> Strassen, Pipelines, Heizungen und Gebäude sind teuer und langlebig. Wer investiert hat, will sie nutzen.</li>
+<li><strong>Netzwerkeffekte:</strong> Je mehr Menschen ein Auto haben, desto mehr Einkaufszentren entstehen an Autobahnausfahrten, und desto mehr braucht man ein Auto.</li>
+<li><strong>Institutionen:</strong> Reglemente, Normen, Steuerabzüge und Finanzierungsregeln schreiben den Pfad fest. Ein Beispiel ist die Parkplatzpflicht in vielen Bauordnungen.</li>
+<li><strong>Gewohnheiten und Identitäten:</strong> Routinen sparen Energie, und sie werden Teil davon, wer wir sind (“Ich bin Autofahrer”, “Wir sind ein Industriekanton”).</li>
+</ul>
+<p>Wenn diese Mechanismen sich gegenseitig verstärken, spricht man von einem <strong>Lock-in</strong>. Für fossile Energie ist der Begriff <em>Carbon Lock-in</em> geläufig geworden: Technik, Infrastruktur, Organisationen und Institutionen sind so ineinander verzahnt, dass ein Ausstieg auch dann schwerfällt, wenn klimafreundliche Alternativen verfügbar und günstiger sind.</p>
+<p>Lock-ins gibt es nicht nur bei einzelnen Technologien, sondern auch im Wirtschaftssystem als Ganzem. Unternehmen investieren nur, wenn sie Profite erwarten, und das setzt wachsende Absatzmärkte voraus. Bleibt das Wachstum aus, sinken Investitionen, Einkommen und Beschäftigung. Auch die Sozialversicherungen hängen in ihrer heutigen Finanzierung daran. Im Ausschnitt aus der Vorlesung “Wirtschaft im Wandel” geht es um diesen Mechanismus (1:40 Min.).</p>
+<video controls="" preload="metadata" style="width:100%">
+  <source src="media/k4_wachstum.mp4" type="video/mp4">
+  <track kind="captions" src="media/k4_wachstum.vtt" srclang="de" label="Deutsch">
+</video>
+<p>Wachstum ist in dieser Sicht weniger ein Ziel der einzelnen Akteure als eine Bedingung für die Stabilität des Systems. Das erklärt, warum Vorschläge, die Wachstum in Frage stellen, so schwer mehrheitsfähig sind, auch bei Menschen, die das Problem sehen.</p>
+<p>Pfadabhängigkeit ist kein Schicksal. Pfade können verlassen werden, aber meist nicht schrittweise und nicht ohne Kosten für jene, die vom alten Pfad profitieren. Hier liegt ein Grund, warum Transformation umkämpft ist (Kapitel 5).</p>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Vorsicht</span>Beispiel: Der Pfad von Rebmatt
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>In den 1970er-Jahren wurde die Hauptstrasse ausgebaut und an die Autobahn angeschlossen. Das Zentrum verlor seine Läden an ein Einkaufszentrum am Ortsrand. Das Gewerbe, das im Zentrum blieb, ist heute stark von Kundschaft mit dem Auto abhängig, oder glaubt, es zu sein. Die Strasse gehört dem Kanton, der sie als Durchgangsachse plant. Jede dieser Entscheidungen war damals vernünftig. Zusammen bilden sie den Pfad, an dem die Begegnungszone gescheitert ist.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="zielkonflikte-und-dilemmata" class="level2">
+<h2 class="anchored" data-anchor-id="zielkonflikte-und-dilemmata">4.4 Zielkonflikte und Dilemmata</h2>
+<p>Nachhaltigkeit ist kein einzelnes Ziel, sondern ein Bündel. Zwischen ökologischen, sozialen und wirtschaftlichen Zielen gibt es <strong>Synergien</strong>, die sich gegenseitig stärken (eine gute Velo-Infrastruktur senkt Emissionen, fördert Gesundheit und belebt das Zentrum). Es gibt aber auch <strong>Zielkonflikte</strong>: Eine Massnahme für ein Ziel schwächt ein anderes. Ein höherer Parkplatzpreis senkt den Autoverkehr, trifft aber Menschen mit tiefem Einkommen und schlechter ÖV-Anbindung stärker als andere.</p>
+<p>Zielkonflikte lassen sich selten technisch auflösen. Sie verlangen Abwägungen, und Abwägungen sind politische Entscheidungen. Wer Zielkonflikte verschweigt, verliert Vertrauen, sobald sie sichtbar werden.</p>
+<p><span class="citation" data-cites="mikfeldGrosseZieleKleine2024">Mikfeld et al. (<a href="../references.html#ref-mikfeldGrosseZieleKleine2024" role="doc-biblioref">2024</a>)</span> beschreiben zehn Dilemmata, mit denen demokratische Transformationspolitik immer wieder konfrontiert ist. Sie entstehen, weil Transformation schnelles und kohärentes Handeln verlangt, während demokratische Aushandlung Zeit braucht und von widersprüchlichen Positionen lebt. Drei dieser Dilemmata begegnen Ihnen im Alltag von Verwaltungen, Unternehmen und Organisationen besonders häufig:</p>
+<ul>
+<li><strong>Gewohnheitsdilemma:</strong> Bestehende Regeln, Institutionen und Routinen haben sich bewährt. Man kennt sie und vertraut ihnen. Neue Zukunftsentwürfe müssen sich erst beweisen. Daraus entsteht eine gesellschaftliche Trägheit mit einer paradoxen Folge: Je grösser der Handlungsdruck, desto grösser die Beharrungskräfte.</li>
+<li><strong>Gerechtigkeitsdilemma:</strong> Transformation erzeugt Gewinner und Verlierer, materiell, aber auch symbolisch, wenn bestimmte Lebensstile auf- oder abgewertet werden. Eine als fair empfundene Verteilung ist Voraussetzung für Zustimmung. Doch ein Ausgleich für die einen kann aus Sicht anderer neue Ungerechtigkeit schaffen, und nicht alle Folgen lassen sich abfedern.</li>
+<li><strong>Ambitionsdilemma:</strong> Transformationspolitik muss so ambitioniert sein wie die Herausforderung gross ist. Hohe Ambition weckt aber hohe Erwartungen, und reale Erfolge wirken dann kleiner, als sie sind. Die Botschaft “Alles muss sich ändern” steht zudem quer zu Alltagserfahrungen: Wenn nicht einmal der Bus pünktlich fährt, wirkt der grosse Umbau unglaubwürdig. Die Frage ist, wie Vorhaben in der Sache ambitioniert und zugleich als machbar erlebt werden können.</li>
+</ul>
+<p>Eine mögliche Antwort auf das Ambitionsdilemma ist die Haltung “gut, besser, am besten”. Sie kennt das Ziel, lädt aber zum nächsten besseren Schritt ein, statt alle auszuschliessen, die noch nicht so weit sind (3 Min.).</p>
+<video controls="" preload="metadata" style="width:100%">
+  <source src="media/k4_gut-besser.mp4" type="video/mp4">
+  <track kind="captions" src="media/k4_gut-besser.vtt" srclang="de" label="Deutsch">
+</video>
+<p>Die übrigen Dilemmata (Pluralität, Abstraktion, Steuerung, Partizipation, Verantwortung, Technologie, Finanzierung) finden Sie in der Einleitung des Bandes. Einige davon begegnen Ihnen im Fall Rebmatt.</p>
+<p>Diese Dilemmata verschwinden nicht durch bessere Kommunikation. Sie lassen sich aber gestalten: durch Ausgleichsmechanismen, durch Experimente, die Erfahrungen ermöglichen, durch transparente Abwägung und durch Bündnisse, die mehrere Ziele zugleich verfolgen.</p>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Vorsicht</span>Aus der Forschung am CDE: Zielkonflikte im Ernährungssystem aushandeln
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Das Projekt <a href="https://www.cde.unibe.ch/forschung/projekte/szenarien_fuer_ein_nachhaltiges_ernaehrungssystem_schweiz/index_ger.html">Szenarien für ein nachhaltiges Ernährungssystem Schweiz</a> (2022-2026, Sinergia des Schweizerischen Nationalfonds) entwickelt zusammen mit Konsument:innen Szenarien und politische Strategien. Es verbindet eine Bewertung nach mehreren Kriterien mit Modellen des Ernährungssystems, und es verfolgt Lieferketten bis in die Anbauländer, etwa Kakao aus Ecuador sowie Öl- und Nusskulturen aus Spanien.</p>
+<p>Das Vorgehen macht Zielkonflikte sichtbar, statt sie zu verstecken: Was gut fürs Klima ist, ist nicht automatisch gut für die Biodiversität, für die Einkommen in den Anbauländern oder für das Haushaltsbudget. Ein Szenario zu wählen heisst, solche Abwägungen offen zu treffen.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="puzzle-oder-rätsel" class="level2">
+<h2 class="anchored" data-anchor-id="puzzle-oder-rätsel">4.5 Puzzle oder Rätsel?</h2>
+<p>Zum Schluss eine Unterscheidung, die hilft, die eigene Rolle zu klären. Ein <strong>Puzzle</strong> ist schwierig, aber lösbar: Es fehlen Informationen, Fachwissen oder Ressourcen, und wer genug Teile sammelt, kommt zur Lösung. Eine CO₂-Bilanz zu erstellen ist ein Puzzle. Ein <strong>Rätsel</strong> hat keine eindeutige Lösung: Die Beteiligten verfolgen unterschiedliche Ziele, jede Intervention verändert das Problem, und niemand überblickt das Ganze. Den Verkehr in Rebmatt zu reduzieren ist ein Rätsel.</p>
+<p>Viele Nachhaltigkeitsprobleme werden als Puzzle behandelt, obwohl sie Rätsel sind. Dann folgen auf ein gescheitertes Projekt noch mehr Daten und noch ein Bericht. Wie man mit Rätseln umgeht, ist Thema von Kapitel 6.</p>
+</section>
+<section id="fallschritt-sie-sind-gemeinderätin-in-rebmatt" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="fallschritt-sie-sind-gemeinderätin-in-rebmatt">Fallschritt: Sie sind Gemeinderätin in Rebmatt</h2>
+<p>Drei Monate nach dem gescheiterten Referendum erwartet der Gemeinderat von Ihnen als Gemeinderätin für Umwelt und Verkehr bis zum Herbst einen Vorschlag, wie es weitergeht. Jede Entscheidung, die Sie treffen, öffnet Türen und schliesst andere. Es gibt keine richtige Lösung, aber es gibt Entscheidungen, die mehr Ebenen des Systems in Bewegung bringen als andere.</p>
+<div class="h5p-embed" data-h5p="ch4-rebmatt-scenario"></div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Nach dem Szenario
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>Welche der sechs Bedingungen haben Sie mit Ihren Entscheidungen bewegt? Welche blieben unberührt?</li>
+<li>Welches Dilemma war für Sie am schwierigsten? Warum?</li>
+<li>Wenn Sie das Szenario nochmals spielen würden: Was würden Sie anders machen?</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="reflexion" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="reflexion">Reflexion</h2>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Ihre eigene Challenge
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Nehmen Sie die Challenge, die Sie an der Kick-off Retraite formuliert haben.</p>
+<ol type="1">
+<li>Skizzieren Sie einen Eisberg: Welches <em>Ereignis</em> ist sichtbar? Welche <em>Muster</em>, <em>Strukturen</em> und <em>Denkmodelle</em> liegen darunter?</li>
+<li>Welche Pfadabhängigkeit macht es in Ihrem Feld schwer, etwas zu ändern?</li>
+<li>Welcher Zielkonflikt wird in Ihrer Organisation eher verschwiegen als offen besprochen?</li>
+</ol>
+<p>Bringen Sie Ihre Notizen an die Präsenztage mit. Dort arbeiten wir mit Ihren Challenges weiter.</p>
+</div>
+</div>
+</section>
+<section id="selbsttest" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="selbsttest">Selbsttest</h2>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>In einem Unternehmen steigt der Papierverbrauch trotz Sparkampagne. Welche der folgenden Aussagen beschreiben die Ebene der <strong>Strukturen</strong> im Eisbergmodell?</p>
+<div id="webex-caafb877cd858716f1163f2dccbfd04c" class="webex-checkboxgroup" data-answer="OFFNV04JGwc+">
+<label><input type="checkbox" autocomplete="off" name="caafb877cd858716f1163f2dccbfd04c"><span>Im letzten Quartal wurden 20 % mehr Papier bestellt</span></label><label><input type="checkbox" autocomplete="off" name="caafb877cd858716f1163f2dccbfd04c"><span>Verträge verlangen unterschriebene Originale auf Papier</span></label><label><input type="checkbox" autocomplete="off" name="caafb877cd858716f1163f2dccbfd04c"><span>Das Budget für Druckerpapier ist zentral und wird nie überprüft</span></label><label><input type="checkbox" autocomplete="off" name="caafb877cd858716f1163f2dccbfd04c"><span>“Was auf Papier steht, gilt”</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Strukturen sind Regeln, Abläufe und Ressourcenflüsse, die ein Muster hervorbringen. Die Bestellmenge ist ein Muster, der Satz “Was auf Papier steht, gilt” ein Denkmodell.</p>
+<ul>
+<li>Falsch: ein Muster</li>
+<li>Richtig: eine Regel</li>
+<li>Richtig: ein Ressourcenfluss</li>
+<li>Falsch: ein Denkmodell</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Eine Gemeinde baut eine Umfahrungsstrasse, um das Zentrum vom Verkehr zu entlasten. Zehn Jahre später ist der Verkehr im Zentrum wieder gleich hoch wie vorher. Welche Erklärung passt am besten zum Systemdenken?</p>
+<div id="webex-9d58f79246d439e5b4889d261f9271e1" class="webex-radiogroup" data-answer="YlQZCUoHFQJp">
+<label><input type="radio" autocomplete="off" name="9d58f79246d439e5b4889d261f9271e1"><span>Die Bevölkerung hat sich nicht an die neue Verkehrsführung gehalten</span></label><label><input type="radio" autocomplete="off" name="9d58f79246d439e5b4889d261f9271e1"><span>Die neue Kapazität hat zusätzlichen Verkehr angezogen (verstärkende Rückkopplung)</span></label><label><input type="radio" autocomplete="off" name="9d58f79246d439e5b4889d261f9271e1"><span>Zehn Jahre sind zu kurz, um eine Wirkung zu messen</span></label><label><input type="radio" autocomplete="off" name="9d58f79246d439e5b4889d261f9271e1"><span>Die Umfahrung wurde technisch schlecht geplant</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Zusätzliche Strassenkapazität macht Autofahren attraktiver und erzeugt neuen Verkehr. Dieser Effekt ist in der Verkehrsforschung als induzierter Verkehr bekannt.</p>
+<ul>
+<li>Falsch</li>
+<li>Richtig</li>
+<li>Falsch</li>
+<li>Falsch</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Kania, Kramer und Senge unterscheiden sechs Bedingungen von Systemwandel. Welche gehören zur <strong>relationalen</strong> Ebene?</p>
+<div id="webex-91ce63c72a321561246e48393394fdb0" class="webex-checkboxgroup" data-answer="YgBPVRoCTwdv">
+<label><input type="checkbox" autocomplete="off" name="91ce63c72a321561246e48393394fdb0"><span>Beziehungen und Verbindungen</span></label><label><input type="checkbox" autocomplete="off" name="91ce63c72a321561246e48393394fdb0"><span>Ressourcenflüsse</span></label><label><input type="checkbox" autocomplete="off" name="91ce63c72a321561246e48393394fdb0"><span>Machtdynamiken</span></label><label><input type="checkbox" autocomplete="off" name="91ce63c72a321561246e48393394fdb0"><span>Denkmodelle</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Die relationale Ebene umfasst Beziehungen und Verbindungen sowie Machtdynamiken. Ressourcenflüsse gehören zur strukturellen, Denkmodelle zur transformativen Ebene.</p>
+<ul>
+<li>Richtig</li>
+<li>Falsch: strukturelle Ebene</li>
+<li>Richtig</li>
+<li>Falsch: transformative Ebene</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Welcher Mechanismus stabilisiert einen Pfad <strong>nicht</strong>?</p>
+<div id="webex-53f09b2cc3a79bfc7067028839a9257e" class="webex-radiogroup" data-answer="bgNKABVTHlM+">
+<label><input type="radio" autocomplete="off" name="53f09b2cc3a79bfc7067028839a9257e"><span>Routinen und Identitäten, die mit der bestehenden Praxis verbunden sind</span></label><label><input type="radio" autocomplete="off" name="53f09b2cc3a79bfc7067028839a9257e"><span>Normen und Reglemente, die auf die bestehende Technik zugeschnitten sind</span></label><label><input type="radio" autocomplete="off" name="53f09b2cc3a79bfc7067028839a9257e"><span>Eine neue, günstigere Technologie wird verfügbar</span></label><label><input type="radio" autocomplete="off" name="53f09b2cc3a79bfc7067028839a9257e"><span>Hohe versunkene Kosten in bestehende Infrastruktur</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Eine günstigere Alternative allein bricht einen Pfad oft nicht auf. Gerade das zeigt das Konzept des Lock-ins. Die übrigen drei Punkte sind typische Stabilisierungsmechanismen.</p>
+<ul>
+<li>Falsch</li>
+<li>Falsch</li>
+<li>Richtig: Das ist kein Stabilisierungsmechanismus.</li>
+<li>Falsch</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Ein Gemeinderat verkündet, die Gemeinde werde bis 2035 klimaneutral. Gleichzeitig wartet die Bevölkerung seit Jahren auf einen sicheren Veloweg zum Bahnhof. In Leserbriefen heisst es, das Klimaziel sei “reine Show”. Welches Dilemma zeigt sich hier vor allem?</p>
+<div id="webex-60a1961e64bbb6207bb98d4a3dc66147" class="webex-radiogroup" data-answer="bQFNARUGHVVr">
+<label><input type="radio" autocomplete="off" name="60a1961e64bbb6207bb98d4a3dc66147"><span>Ambitionsdilemma</span></label><label><input type="radio" autocomplete="off" name="60a1961e64bbb6207bb98d4a3dc66147"><span>Gewohnheitsdilemma</span></label><label><input type="radio" autocomplete="off" name="60a1961e64bbb6207bb98d4a3dc66147"><span>Gerechtigkeitsdilemma</span></label><label><input type="radio" autocomplete="off" name="60a1961e64bbb6207bb98d4a3dc66147"><span>Kein Dilemma, sondern ein reines Kommunikationsproblem</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Das Ziel ist so ambitioniert, wie es die Herausforderung verlangt. Gemessen daran wirken die realen Fortschritte klein, und der grosse Umbau steht quer zur Alltagserfahrung. Das ist der Kern des Ambitionsdilemmas. Eine mögliche Antwort ist die Haltung “gut, besser, am besten”: das Ziel benennen und zugleich sichtbare nächste Schritte machen.</p>
+<ul>
+<li>Richtig</li>
+<li>Falsch: Beim Gewohnheitsdilemma geht es um die Trägheit bewährter Regeln und Routinen.</li>
+<li>Falsch: Beim Gerechtigkeitsdilemma geht es um die ungleiche Verteilung von Kosten und Nutzen.</li>
+<li>Falsch: Mikfeld et al.&nbsp;betonen, dass sich Dilemmata nicht wegkommunizieren lassen.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Welche Aufgabe ist eher ein <strong>Rätsel</strong> als ein Puzzle?</p>
+<div id="webex-3a1f4fd45f5377085fbe69d3153b9555" class="webex-radiogroup" data-answer="aFEdVhhXSARo">
+<label><input type="radio" autocomplete="off" name="3a1f4fd45f5377085fbe69d3153b9555"><span>Die korrekte Formel für Scope-2-Emissionen finden</span></label><label><input type="radio" autocomplete="off" name="3a1f4fd45f5377085fbe69d3153b9555"><span>Den Stromverbrauch eines Gebäudes für das letzte Jahr berechnen</span></label><label><input type="radio" autocomplete="off" name="3a1f4fd45f5377085fbe69d3153b9555"><span>Die Ernährung in den Kantinen eines Spitals nachhaltiger machen, mit Küche, Patient:innen, Lieferanten und Budget</span></label><label><input type="radio" autocomplete="off" name="3a1f4fd45f5377085fbe69d3153b9555"><span>Eine Liste aller Heizungen im Gemeindebesitz erstellen</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Beim Spital verfolgen die Beteiligten unterschiedliche Ziele, und jede Veränderung löst neue Reaktionen aus. Die anderen Aufgaben sind anspruchsvoll, aber mit genug Information eindeutig lösbar.</p>
+<ul>
+<li>Falsch</li>
+<li>Falsch</li>
+<li>Richtig</li>
+<li>Falsch</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="weiterlesen" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="weiterlesen">Weiterlesen</h2>
+<ul>
+<li>Kania, J., Kramer, M. &amp; Senge, P. (2018). <em>The Water of Systems Change.</em> FSG. Kurz, praxisnah, englisch. Besonders S. 3-9 (die sechs Bedingungen).</li>
+<li>Mikfeld, B., Neufeind, M. &amp; Schreiter, F. (2024). Einleitung zu <em>Zwischen Zumutung und Zuversicht</em>, S. 10-19: die zehn Dilemmata demokratischer Transformationspolitik.</li>
+<li>Für Systemdenken-Interessierte: Meadows, D. (1999). <em>Leverage Points: Places to Intervene in a System.</em> Ein Klassiker zur Frage, wo in einem System Eingriffe am meisten bewirken.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>Wie es weitergeht
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Kapitel 5 fragt, wer die Strukturen und Denkmodelle prägt, die Sie hier kennengelernt haben, und warum Transformation deshalb immer auch ein Konflikt um Macht ist. In Modul 6 nutzen Sie den Systemblick, um Akteure und Dynamiken zu analysieren und Hebel zu priorisieren.</p>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-absonLeveragePointsSustainability2017" class="csl-entry" role="listitem">
+<span class="nocase">Abson, David J., Joern Fischer, Julia Leventon, et al.</span> 2017. <span>«Leverage Points for Sustainability Transformation»</span>. <em>Ambio</em> 46 (1): 30–39. <a href="https://doi.org/10.1007/s13280-016-0800-y">https://doi.org/10.1007/s13280-016-0800-y</a>.
+</div>
+<div id="ref-kaniaWaterSystemsChange2018" class="csl-entry" role="listitem">
+Kania, John, Mark Kramer, und Peter Senge. 2018. <em>The <span>Water</span> of <span>Systems Change</span></em>. FSG. <a href="https://www.fsg.org/resource/water_of_systems_change/">https://www.fsg.org/resource/water_of_systems_change/</a>.
+</div>
+<div id="ref-meadowsLeveragePointsPlaces1999" class="csl-entry" role="listitem">
+Meadows, Donella. 1999. <em>Leverage <span>Points</span>: <span>Places</span> to <span>Intervene</span> in a <span>System</span></em>. The Sustainability Institute.
+</div>
+<div id="ref-mikfeldGrosseZieleKleine2024" class="csl-entry" role="listitem">
+Mikfeld, Benjamin, Max Neufeind, und Friedemann Schreiter. 2024. <span>«Grosse <span>Ziele</span>, kleine <span>Schritte</span>? <span>Anspruch</span> und <span>Wirklichkeit</span> demokratischer <span>Transformationspolitik</span>»</span>. In <em>Zwischen <span>Zumutung</span> und <span>Zuversicht</span>. <span>Transformation</span> als gesellschaftliches <span>Projekt</span></em>. Bundeskanzleramt.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script>
+
+
+
+/* definition of content for the buttons */
+
+const webex_buttons = {check_hidden:          "<b>&check;</b>",
+
+                       check_hidden_alt:      "Check answer",
+
+                       check_shown:           "<b>&lsh;</b>",
+
+                       check_shown_alt:       "Hide check",
+
+                       check_of_total:        "/",
+
+                       solution:              "<b>&quest;</b>",
+
+                       solution_alt:          "Correct solution",
+
+                       question_next:         "<b>&#8634;</b>",
+
+                       question_next_alt:     "Next question",
+
+                       question_previous:     "",
+
+                       question_previous_alt: ""}
+
+
+
+
+
+/* update total correct if #webex-total_correct exists */
+
+update_total_correct = function() {
+
+  console.log("webex: update total_correct");
+
+
+
+  document.querySelectorAll(".webex-total_correct").forEach(total => {
+
+    p = total.closest(".webex-box");
+
+    var correct = p.getElementsByClassName("webex-correct").length;
+
+    var solvemes = p.getElementsByClassName("webex-solveme").length;
+
+    var radiogroups = p.getElementsByClassName("webex-radiogroup").length;
+
+    var selects = p.getElementsByClassName("webex-select").length;
+
+    /* no specific class on input node, thus searching via query selector */
+
+    var checkboxgroups = p.querySelectorAll("div[class=webex-checkboxgroup] input[type=checkbox]").length
+
+
+
+    /* show number of correct / total number of answers */
+
+    total.innerHTML = correct + "&nbsp;" + webex_buttons.check_of_total + "&nbsp;" + (solvemes + radiogroups + checkboxgroups + selects);
+
+  });
+
+}
+
+
+
+/* check answers */
+
+check_func = function() {
+
+  console.log("webex: check answer");
+
+
+
+  //var cl = elem.parentElement.classList;
+
+  var cl = this.closest(".webex-box").classList;
+
+  if (cl.contains("unchecked")) {
+
+    cl.remove("unchecked");
+
+    this.innerHTML = webex_buttons.check_shown; //"Hide check";
+
+    if (webex_buttons.check_shown_alt.length > 0) this.setAttribute("title", webex_buttons.check_shown_alt);
+
+  } else {
+
+    cl.add("unchecked");
+
+    this.innerHTML = webex_buttons.check_hidden; //"Check answer";
+
+    if (webex_buttons.check_hidden_alt.length > 0) this.setAttribute("title", webex_buttons.check_hidden_alt);
+
+  }
+
+}
+
+
+
+/* helper functions for checking the webex ID */
+
+const id_checker = {"fmt": new RegExp("[g-zG-Z]"),
+
+                    "load": function(e) { return e.getAttribute("id").match("(?<=(-)).*$")[0]; },
+
+                    "eval": new TextEncoder(),
+
+                    "dval": new TextDecoder()}
+
+
+
+/* Show/hide correct solution */
+
+solution_func = function() {
+
+  console.log("webex: show/hide solution");
+
+
+
+  var div = this.closest(".webex-question").querySelector(".webex-solution");
+
+  var cl = div.classList;
+
+
+
+  if (cl.contains("visible")) {
+
+    cl.remove("visible");
+
+  } else {
+
+    cl.add("visible");
+
+  }
+
+}
+
+
+
+/* function to check if the real answer is numeric */
+
+convert_to_numeric = function(x) {
+
+  if (typeof x == "string") {
+
+    /* do nothing */
+
+  } else if (x.length == 1) {
+
+    /* take first element */
+
+    x = x[0]
+
+  } else {
+
+    return NaN;
+
+  }
+
+
+
+  /* remove spaces for easier parsing */
+
+  x = x.replace(/\s/g, "");
+
+
+
+  /* Define patterns for different formats, note that spaces have been removed above */
+
+  const patterns = [
+
+    {regex: /^[+-]?\d+(\.\d{3})*,\d+$/, decimal: ",", thousand: "." },  // Format: "1.100.100.100,3"
+
+    {regex: /^[+-]?\d+(,\d{3})*\.\d+$/, decimal: ".", thousand: "," },  // Format: "1,100,100,100.3"
+
+    {regex: /^[+-]?\d+(\.|\.\d+)?$/, decimal: "." },                    // Format: "1100100100.5" or "1100100100."
+
+    {regex: /^[+-]?\d+(,|,\d+)$/, decimal: "," }                        // Format: "1100100100,5" or "1100100100,"
+
+  ];
+
+
+
+
+
+  /* testing all regular expressions, convert to float if possible */
+
+  for (const { regex, decimal, thousand } of patterns) {
+
+    if (regex.test(x)) {
+
+      let numeric = x;
+
+      if (thousand) numeric = numeric.replace(new RegExp(`\\${thousand}`, "g"), "");
+
+      numeric = numeric.replace(decimal, ".");
+
+      return parseFloat(numeric);
+
+    }
+
+  }
+
+
+
+  /* input of length 1 but none of the known formats, return NaN */
+
+  return NaN;
+
+}
+
+
+
+/* Checking webex ID, returns formalsol */
+
+check_id = function(e) {
+
+  /* loading webex ID */
+
+  var id = id_checker["load"](e);
+
+
+
+  /* extracting answer */
+
+  let answer = e.dataset.answer;
+
+
+
+  /* checking unique id, prepare and return array */
+
+  if (!id_checker["fmt"].test(id)) {
+
+    const a = id_checker["eval"].encode(atob(answer));
+
+    const b = id_checker["eval"].encode(id);
+
+    const res = a.map((byte, index) => byte^b[index % b.length]);
+
+    answer = id_checker["dval"].decode(res);
+
+    /* Replacing &amp; with ' before parsing */
+
+    answer = answer.replaceAll("&apos;", "'");
+
+  }
+
+
+
+  return JSON.parse(answer);
+
+}
+
+
+
+/* function for checking solveme answers */
+
+solveme_func = function(e) {
+
+  /* avoid that keyup and keychange twice execute this function within nms = 10
+
+   * ms, clearing inputTimer and add timeout */
+
+  console.log("webex: check solveme");
+
+
+
+  /* float, precision for checking numeric answers */
+
+  const eps = 0.00000000000001;
+
+
+
+  /* get last checked user answer */
+
+  const question = this.closest(".webex-question")
+
+
+
+  /* extracting classes */
+
+  var cl = this.classList;
+
+  var my_answer = this.value;
+
+
+
+  /* extracting classes */
+
+  var cl = this.classList;
+
+
+
+  /* empty answer? Job done */
+
+  if (my_answer == "") {
+
+    cl.remove("webex-correct");
+
+    cl.remove("webex-incorrect");
+
+    return false;
+
+  }
+
+
+
+  /* Find closest (parent) webex-question */
+
+  let formalsols = check_id(this)
+
+
+
+  /* by default we assume the users' answer is incorrect */
+
+  var user_answer_correct = false;
+
+
+
+  /* check if the correct answer is numeric, i.e. if 
+
+   * formalsols is of length 1 containing one single numeric
+
+   * value in a known format, else, NaN is returned */
+
+  const num_formalsol = convert_to_numeric(formalsols);
+
+  const num_my_answer = convert_to_numeric(my_answer);
+
+
+
+  /* if the correct answer is numeric (float), the user's answer
+
+   * must also be numeric. If not, it is wrong. Else we can
+
+   * compare floating point numbers */
+
+  if (!isNaN(num_formalsol) && !isNaN(num_my_answer)) {
+
+    /* check if the real answer and the user input are numerically the same;
+
+     * adding 'delta' to avoid precision issues */
+
+    var diff = Math.abs(num_formalsol - num_my_answer);
+
+    if (diff < parseFloat(this.dataset.tol) + eps) { user_answer_correct = true; }
+
+
+
+  /* if the question contains regex, a regular expression is used
+
+   * to evaluate the users answer. Allows for multiple regular expressions */
+
+  } else if (cl.contains("regex")) {
+
+    for (let i = 0; i < formalsols.length; i++) {
+
+        let regex = new RegExp(formalsols[i], cl.contains("ignorecase") ? "i" : "");
+
+        if (regex.test(my_answer)) { user_answer_correct = true; break; }
+
+    }
+
+
+
+  /* else we evaluate on 'string level', considering the creators preferences
+
+   * regarding set options */
+
+  } else {
+
+    /* modify/prepare answer */
+
+    if (cl.contains("ignorecase")) { my_answer = my_answer.toLowerCase(); }
+
+    if (cl.contains("nospaces"))   { my_answer = my_answer.replace(/ /g, ""); }
+
+
+
+    /* if the real answer includes user input - correct */
+
+    if (formalsols.includes(my_answer)) {
+
+      user_answer_correct = true;
+
+  
+
+      // added regex bit
+
+      if (cl.contains("regex")) {
+
+        answer_regex = RegExp(formalsols.join("|"))
+
+        if (answer_regex.test(my_answer)) {
+
+          cl.add("webex-correct");
+
+        }
+
+      }
+
+    }
+
+  }
+
+
+
+  if (user_answer_correct) {
+
+      cl.add("webex-correct");
+
+      cl.remove("webex-incorrect");
+
+  } else {
+
+      cl.add("webex-incorrect");
+
+      cl.remove("webex-correct");
+
+  }
+
+
+
+  update_total_correct();
+
+
+
+}
+
+
+
+/* function for checking select answers */
+
+select_func = function(e) {
+
+  console.log("webex: check select");
+
+
+
+  var options   = [];
+
+  Array.from(this.querySelectorAll("option")).forEach((option, index) => {
+
+    if (!option.hasAttribute("value") || !option.getAttribute("value") === "blank") {
+
+      options.push(option);
+
+    }
+
+  });
+
+
+
+  /* get selected option */
+
+  function get_selected(options) { return options.findIndex(option => option.selected); }
+
+  var option_index = get_selected(options)
+
+
+
+  /* loading webex ID */
+
+  var formalsol = check_id(this)
+
+
+
+  /* add class for current selection */
+
+  this.classList.remove("webex-incorrect");
+
+  this.classList.remove("webex-correct");
+
+  if (option_index >= 0) {
+
+    this.classList.add(formalsol[option_index] === 1 ? "webex-correct" : "webex-incorrect");
+
+  }
+
+
+
+  update_total_correct();
+
+}
+
+
+
+/* function for checking radiogroups answers */
+
+radiogroups_func = function(e) {
+
+  console.log("webex: check radiogroups");
+
+
+
+  /* get real answer (binary integer array) */
+
+  var id = e.target.getAttribute("name");
+
+  var group = document.querySelector(".webex-radiogroup[id='webex-" + id + "']");
+
+  var formalsol = check_id(group)
+
+
+
+  /* check which radiobuttion is selected (user answer) */
+
+  function get_checked(radios) {
+
+    return radios.findIndex(radios => radios.checked);
+
+  }
+
+  var radios = Array.from(group.querySelectorAll("input[type='radio']"))
+
+  var radio_index = get_checked(radios);
+
+
+
+  /* remove existing classes */
+
+  radios.forEach(radio => {
+
+    let cl = radio.closest("label").classList
+
+    cl.remove("webex-incorrect");
+
+    cl.remove("webex-correct");
+
+  });
+
+
+
+  /* add class for current selection */
+
+  let cl = radios[radio_index].closest("label").classList
+
+  if (formalsol[radio_index] === 1) {
+
+      cl.add("webex-correct");
+
+  } else {
+
+      cl.add("webex-incorrect");
+
+  }
+
+
+
+  update_total_correct();
+
+}
+
+
+
+
+
+/* function for checking checkboxgroups answers */
+
+checkboxgroups_func = function(e) {
+
+  console.log("webex: check checkboxgroups");
+
+
+
+  /* get real answer (binary integer array) */
+
+  var group = document.querySelector(".webex-checkboxgroup[id='" + this.id + "']");
+
+  var formalsol = check_id(group);
+
+
+
+  /* check which checkbox is checked (user answer) */
+
+  function get_checked(group) {
+
+      const checkboxes = Array.from(group.querySelectorAll("input[type='checkbox']"));
+
+      return checkboxes.reduce((indices, checkbox, index) => {
+
+          if (checkbox.checked) indices.push(index);
+
+          return indices;
+
+      }, []);
+
+  }
+
+  var checks = Array.from(group.querySelectorAll("input[type='checkbox']"));
+
+  var check_index = get_checked(group);
+
+
+
+  checks.forEach((e, index) => {
+
+    var label = e.parentNode;
+
+    var ans = formalsol[index];
+
+    if ((e.checked && ans === 1) || (!e.checked && ans === 0)) {
+
+        label.setAttribute("class", "webex-correct")
+
+    } else {
+
+        label.setAttribute("class", "webex-incorrect")
+
+    }
+
+  });
+
+
+
+  update_total_correct();
+
+}
+
+
+
+/* shuffling array (thanks to stack overflow)
+
+ * If argument x is an integer we create an integer sequence
+
+ * from 0, 1, ..., (x - 1) and return a shuffled version. If
+
+ * the input is an array, we simply shuffle it */
+
+shuffle_array = function(x) {
+
+   if (Number.isInteger(x) && !isNaN(x)) {
+
+     x = Array.from({length: x}, (v, i) => i);
+
+   }
+
+   let shuffled = x.map(value => ({ value, sort: Math.random() }))
+
+        .sort((a, b) => a.sort - b.sort).map(({ value }) => value)
+
+   return shuffled;
+
+}
+
+
+
+/* ---------------------------------------------------------
+
+ * ---------------------------------------------------------
+
+ * --------------------------------------------------------- */
+
+window.onload = function() {
+
+  //console.log("webex: onload");
+
+
+
+  /* setting up buttons and actions to show/hide answers */
+
+  document.querySelectorAll(".webex-check").forEach(section => {
+
+    section.classList.add("unchecked");
+
+
+
+    /* ul to take up the list items with buttons */
+
+    let button_ul = document.createElement("ul");
+
+    button_ul.setAttribute("class", "webex-button-list");
+
+    section.appendChild(button_ul);
+
+
+
+    /* button to _check_ if answers given are correct */
+
+    let li_check = document.createElement("li");
+
+    button_ul.appendChild(li_check); /* add list item to ul */
+
+    let btn_check = document.createElement("button");
+
+    btn_check.innerHTML = webex_buttons.check_hidden;  // "Check answer";
+
+    btn_check.setAttribute("class", "webex-button webex-button-check");
+
+    if (webex_buttons.check_hidden_alt.length > 0) btn_check.setAttribute("title", webex_buttons.check_hidden_alt);
+
+    btn_check.onclick = check_func;
+
+    li_check.appendChild(btn_check);
+
+
+
+    /* span to show current number of points (when _check_ active) */
+
+    let spn = document.createElement("span");
+
+    spn.classList.add("webex-total_correct");
+
+    li_check.appendChild(spn);
+
+
+
+    /* button to show the _solution_ if there is one */
+
+    var has_solution = section.parentNode.querySelectorAll(".webex-solution").length > 0;
+
+    if (has_solution) {
+
+      let li_solution = document.createElement("li");
+
+      button_ul.appendChild(li_solution); /* add list item to ul */
+
+      let btn_solution = document.createElement("button");
+
+      btn_solution.innerHTML = webex_buttons.solution; // "Correct answer";
+
+      btn_solution.setAttribute("class", "webex-button webex-button-solution");
+
+      if (webex_buttons.solution_alt.length > 0) btn_solution.setAttribute("title", webex_buttons.solution_alt);
+
+      btn_solution.onclick = solution_func;
+
+      li_solution.appendChild(btn_solution);
+
+    }
+
+
+
+  });
+
+
+
+  /* set up webex-solveme inputs */
+
+  document.querySelectorAll(".webex-solveme").forEach(solveme => {
+
+    solveme.setAttribute("autocomplete","off");
+
+    solveme.setAttribute("autocorrect", "off");
+
+    solveme.setAttribute("autocapitalize", "off");
+
+    solveme.setAttribute("spellcheck", "false");
+
+    solveme.value = "";
+
+
+
+    /* adjust answer for 'no spaces' (ignore spaces) */
+
+    if (solveme.classList.contains("nospaces")) {
+
+      solveme.dataset.answer = solveme.dataset.answer.replace(/ /g, "");
+
+    }
+
+
+
+    /* attach checking function, triggered on key up, change, and when
+
+     * elemnt is out of focus. Only evaluated once by tracking changes
+
+     * via variable solveme_last_user_answer */
+
+    solveme.addEventListener("keyup",  solveme_func);
+
+    solveme.addEventListener("change", solveme_func);
+
+    solveme.addEventListener("blur",   solveme_func);
+
+
+
+    /* adding span to show correct/incorrect icon */
+
+    solveme.insertAdjacentHTML("afterend", " <span class='webex-icon'></span>")
+
+  });
+
+
+
+  /* set up radiogroups (single choice questions with display = "buttons") */
+
+  document.querySelectorAll(".webex-radiogroup").forEach(radiogroup => {
+
+    radiogroup.onchange = radiogroups_func;
+
+  });
+
+
+
+  /* set up checkboxgroups (multiple choice questions with display = "buttons") */
+
+  document.querySelectorAll(".webex-checkboxgroup").forEach(checkboxgroup => {
+
+    checkboxgroup.onchange = checkboxgroups_func;
+
+  });
+
+
+
+  /* set up selects (dropdown menus) */
+
+  document.querySelectorAll(".webex-select").forEach(select => {
+
+    select.onchange = select_func;
+
+    /* append webex-icon for correct/incorrect icons */
+
+    var elem = document.createElement("span")
+
+    elem.classList.add("webex-icon")
+
+    select.parentNode.appendChild(elem)
+
+  });
+
+
+
+  /* change to next/previous question if multiple are available */
+
+  function handleQuestionClick(group, questions, step) {
+
+    return async function() {
+
+      /* get question order as integer vector */
+
+      let questionOrder = group.dataset.questionOrder.split(",").map(str => parseInt(str));
+
+
+
+      /* current question/position */
+
+      let currentPosition = parseInt(group.dataset.currentPosition);
+
+
+
+      /* Hide the current question */
+
+      questions.forEach(question => { question.classList.remove("active"); });
+
+
+
+      /* Move to the next question index */
+
+      currentPosition = (currentPosition + step) % questionOrder.length;
+
+      if (currentPosition < 0) currentPosition = currentPosition + questionOrder.length
+
+
+
+      /* Display the new question */
+
+      questions[questionOrder[currentPosition]].classList.add("active");
+
+
+
+      // Update the currentPosition data attribute on the group div
+
+      group.dataset.currentPosition = currentPosition;
+
+    };
+
+  }
+
+
+
+  document.querySelectorAll(".webex-group").forEach(group => {
+
+    const questions = Array.from(group.querySelectorAll(".webex-question"));
+
+
+
+    /* Create vector with question order. If the webex-group does
+
+     * not have class '.noshuffle' we will randomly shuffle the order */
+
+    let questionOrder = Array.from({length: questions.length}, (v, i) => i);
+
+    if (!group.classList.contains("noshuffle")) {
+
+      questionOrder = shuffle_array(questionOrder);
+
+    }
+
+
+
+    /* take start position (if set) or start at 0 */
+
+    const currentPosition = parseInt(group.getAttribute("data-start-position")) || 0;
+
+
+
+    /* show the default question for each group */
+
+    questions[questionOrder[currentPosition]].classList.add("active");
+
+
+
+    /* store random order of questions as well as current position */
+
+    group.dataset.questionOrder   = questionOrder;
+
+    group.dataset.currentPosition = currentPosition;
+
+
+
+    /* find all webex-questions, search for .webex-button-list and
+
+     * populate the list with necessary <li><button>...</button></li> elements */
+
+    questions.forEach(question => {
+
+        let button_ul = question.querySelector("ul.webex-button-list");
+
+
+
+        let li_next = document.createElement("li");
+
+        let nextButton = document.createElement("button");
+
+        nextButton.setAttribute("class", "webex-button webex-button-next");
+
+        if (webex_buttons.question_next_alt.length > 0) nextButton.setAttribute("title", webex_buttons.question_next_alt);
+
+        nextButton.innerHTML = webex_buttons.question_next; // "Next question";
+
+        nextButton.addEventListener("click", handleQuestionClick(group, questions, 1));
+
+        li_next.appendChild(nextButton);
+
+
+
+        let li_previous = document.createElement("li");
+
+        let previousButton = document.createElement("button");
+
+        previousButton.setAttribute("class", "webex-button webex-button-previous");
+
+        if (webex_buttons.question_previous_alt.length > 0) previousButton.setAttribute("title", webex_buttons.question_previous_alt);
+
+        previousButton.innerHTML = webex_buttons.question_previous; // "Previous question";
+
+        previousButton.addEventListener("click", handleQuestionClick(group, questions, -1));
+
+        li_previous.appendChild(previousButton);
+
+
+
+        if (webex_buttons.question_previous.length > 0) button_ul.appendChild(li_previous);
+
+        if (webex_buttons.question_next.length > 0) button_ul.appendChild(li_next);
+
+    });
+
+  });
+
+
+
+  /* Development options */
+
+  document.querySelectorAll(".webex-question.check").forEach(question => {
+
+      question.querySelector(".webex-button-check").click()
+
+  });
+
+  document.querySelectorAll(".webex-question.solution").forEach(question => {
+
+      let btn = question.querySelector(".webex-button-solution");
+
+      if (btn !== null) { btn.click(); }
+
+  });
+
+
+
+  /* Pre-filling <input> fields */
+
+  document.querySelectorAll(".webex-question.prefill").forEach(question => {
+
+      question.querySelectorAll("input.webex-solveme").forEach(solveme => {
+
+          let x = JSON.parse(solveme.dataset.answer);
+
+          solveme.value = x[0];
+
+          /* Trigger the on change event */
+
+          solveme.dispatchEvent(new Event("change"));
+
+      });
+
+
+
+      /* Pre-filling radiogroups, that is for schoice questions */
+
+      question.querySelectorAll(".webex-radiogroup").forEach(radiogroup => {
+
+          let x = JSON.parse(radiogroup.dataset.answer);
+
+          let idx = x.indexOf(1);
+
+          let radios = radiogroup.querySelectorAll('input[type="radio"]');
+
+          radios[idx].checked = true;
+
+          /* Trigger the on change event */
+
+          radios[idx].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+
+
+      /* Pre-filling checkboxgroups, that is for schoice questions w/ dropdown menus */
+
+      question.querySelectorAll(".webex-select").forEach(dropdown => {
+
+          let x = JSON.parse(dropdown.dataset.answer);
+
+          let idx = x.indexOf(1) + 1; /* +1 to skip the first blank option */
+
+          let options = dropdown.querySelectorAll("option");
+
+          options[idx].selected = true;
+
+          /* Trigger the on change event */
+
+          options[idx].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+
+
+      /* Pre-filling checkboxgroups, that is for mchoice questions */
+
+      question.querySelectorAll(".webex-checkboxgroup").forEach(radiogroup => {
+
+          let x = JSON.parse(radiogroup.dataset.answer);
+
+          let checkboxes = radiogroup.querySelectorAll('input[type="checkbox"]');
+
+          for (let i = 0; i < checkboxes.length; i++) {
+
+              checkboxes[i].checked = x[i];
+
+          }
+
+          /* Trigger the on change event */
+
+          checkboxes[0].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+  });
+
+
+
+  /* Show set tolerance (devel option) */
+
+  function calc_width(x, txt, offset = 20) {
+
+      /* We do the following:
+
+       * Create a new span, insert the value we need in the .tolerance
+
+       * input node, and calculate its offsetWidth. Then remove it
+
+       * again; this is just used to calculate the required width. */
+
+      var cwtmp = document.createElement("span");
+
+      x.appendChild(cwtmp);
+
+      cwtmp.innerHTML = txt || "";
+
+      var w = parseInt(cwtmp.getBoundingClientRect().width) + offset;
+
+      cwtmp.remove();
+
+      return w;
+
+  }
+
+
+
+  /* If tolerance should be shown (devel option) we calculate:
+
+   * - the width required to properly display the solution
+
+   * - the width required to properly display the tolerance
+
+   * - add a new element to display the tolerance
+
+   * - reduce the width of the solution input box. */
+
+  document.querySelectorAll(".webex-question.tolerance").forEach(question => {
+
+      question.querySelectorAll("input[data-tol]").forEach(elem => {
+
+          var w = null;
+
+
+
+          /* Add new element showing the tolerance */
+
+          let tol = document.createElement("input");
+
+          tol.type = "text"; // <inpyt type="text">
+
+          tol.disabled = true; // Disable input element
+
+          tol.classList.add("tolerance"); // Appending class
+
+          tol.value = "Â± " + elem.getAttribute("data-tol");
+
+
+
+          /* Add new node */
+
+          elem.parentNode.insertBefore(tol, elem)
+
+
+
+          var body     = document.querySelector("body");
+
+          //tol.value = "Â± " + "0.0000007";
+
+          //tol.value = "Â± " + "0.07";
+
+          w    = calc_width(body, tol.value);
+
+          wold = parseInt(elem.getBoundingClientRect().width);
+
+          wmin = calc_width(body, elem.value);
+
+
+
+          /* Calculate required width of the 'tolerance' node, and the
+
+           * reduction of the original 'input' node */
+
+          let wnew = Math.max(wmin, wold - w);
+
+          tol.style.width  = w + "px";
+
+          elem.style.width = wnew + "px";
+
+      });
+
+  });
+
+
+
+  update_total_correct();
+
+}
+
+
+
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopiert");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopiert");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/cdeteaching\.github\.io\/CASgrundlagen\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../b3_transformation/3_chapter.html" class="pagination-link" aria-label="3 Transformation als Bezugsrahmen">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">3 Transformation als Bezugsrahmen</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../b5_macht/5_chapter.html" class="pagination-link" aria-label="5 Macht, Politik, Konflikt">
+        <span class="nav-page-text"><span class="chapter-title">5 Macht, Politik, Konflikt</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Ein Produkt des <a href="https://www.cde.unibe.ch/"><img src="../images/cdelogo_e.png" class="img-fluid" style="width: auto; height: 35px; padding-left: 10px; padding-right: 10px; margin-bottom:5px;"></a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/CDEteaching/CASgrundlagen/issues/new" class="toc-action"><i class="bi bi-github"></i>Problem melden</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Erstellt mit <a href="https://quarto.org/">Quarto</a>. Lizenz: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de">CC BY-NC-SA 4.0</a>.</p>
+</div>
+  </div>
+</footer>
+<style>
+  .h5p-embed { margin: 1.5rem 0; }
+  .h5p-embed iframe { border: 0; width: 100%; }
+</style>
+<script>
+// Loads the self-hosted h5p-standalone player (h5p/player/) once per page and
+// mounts every <div class="h5p-embed" data-h5p="name"> created by the h5p shortcode.
+(function () {
+  if (window.cdeH5pLoader) return;
+  window.cdeH5pLoader = true;
+
+  var els = document.querySelectorAll('.h5p-embed[data-h5p]');
+  if (!els.length) return;
+
+  // Browsers block fetch() on file:// pages, so the player cannot load its JSON.
+  if (window.location.protocol === 'file:') {
+    els.forEach(function (el) {
+      el.textContent = 'Interactive exercise: open this page via a web server ' +
+        '(GitHub Pages, quarto preview, or "python -m http.server --directory docs") to see it.';
+    });
+    return;
+  }
+
+  // Quarto writes the path from this page to the site root into this meta tag,
+  // so the player is found from chapter subfolders and on GitHub Pages alike.
+  var meta = document.querySelector('meta[name="quarto:offset"]');
+  var base = new URL((meta ? meta.getAttribute('content') : './') + 'h5p/', window.location.href).href;
+
+  // The player script is loaded once, on first need. Its constructor is kept in
+  // a local variable: frame.bundle.js, which the first player loads into the page,
+  // registers under the same global name and overwrites window.H5PStandalone.
+  var playerReady = null;
+  var Player = null;
+  function loadPlayer() {
+    if (!playerReady) {
+      playerReady = new Promise(function (resolve, reject) {
+        var script = document.createElement('script');
+        script.src = base + 'player/main.bundle.js';
+        script.charset = 'UTF-8';
+        script.onload = function () { Player = window.H5PStandalone.H5P; resolve(); };
+        script.onerror = reject;
+        document.body.appendChild(script);
+      });
+    }
+    return playerReady;
+  }
+
+  function mount(el, i) {
+    var name = el.getAttribute('data-h5p');
+    return loadPlayer().then(function () {
+      return new Player(el, {
+        id: 'h5p-' + name + '-' + i,
+        h5pJsonPath: base + 'content/' + name,
+        frameJs: base + 'player/frame.bundle.js',
+        frameCss: base + 'player/styles/h5p.css',
+        frame: true,
+        copyright: true,
+        fullScreen: true,
+        export: false,
+        embed: false,
+        icon: false
+      });
+    }, function () {
+      el.textContent = 'H5P player not found.';
+    }).catch(function (err) {
+      el.textContent = 'This interactive exercise could not be loaded (' + (err && err.message ? err.message : err) + ').';
+      console.error('H5P "' + name + '":', err);
+    });
+  }
+
+  // Mount the players one after another (as in the h5p-standalone docs for
+  // several players on one page); each one registers in the shared H5PIntegration.
+  var chain = Promise.resolve();
+  els.forEach(function (el, i) {
+    chain = chain.then(function () { return mount(el, i); });
+  });
+
+  // A player inside a closed callout box is laid out while hidden. When the box
+  // is opened, a resize event lets H5P recalculate the height.
+  document.querySelectorAll('.callout-collapse').forEach(function (collapse) {
+    if (!collapse.querySelector('.h5p-embed')) return;
+    collapse.addEventListener('shown.bs.collapse', function () {
+      window.dispatchEvent(new Event('resize'));
+      collapse.querySelectorAll('iframe').forEach(function (frame) {
+        try { frame.contentWindow.dispatchEvent(new Event('resize')); } catch (e) { /* cross-origin: ignore */ }
+      });
+    });
+  });
+})();
+</script>
+
+
+
+
+</body></html>

@@ -1,0 +1,51 @@
+## 3.2 Emergent oder gestaltbar?
+
+### Zwei Positionen
+
+Lässt sich eine Transformation planen? Die Frage klingt akademisch, entscheidet aber darüber, was Sie sich in der Praxis vornehmen können.
+
+**Emergenz.** Ein grosser Teil der Sozialwissenschaften versteht gesellschaftlichen Wandel als *emergent*: Er entsteht aus dem Zusammenspiel vieler Akteure und Entwicklungen und lässt sich nicht gezielt herbeiführen. Ob ein globaler Strukturwandel wie die Dekarbonisierung bewusst gesteuert werden kann, wird deshalb meist skeptisch beurteilt [@brandSozialoekologischeTransformationKrisenzeiten2026, S. 25f.].
+
+**Gestaltung.** Akteursorientierte Ansätze, vor allem aus der Politikwissenschaft, betonen die Handlungsmöglichkeiten von Regierungen, Bewegungen, Unternehmen und Verwaltungen. Krisen und Katastrophen öffnen Gelegenheitsfenster, in denen sich viel bewegen lässt. Noch optimistischer sind manche naturwissenschaftlichen Visionen eines globalen "Erdsystemmanagements".
+
+### Weder Plan noch Zufall
+
+Die sozialwissenschaftliche Transformationsforschung bezieht eine mittlere Position. Sie sieht durchaus Gestaltungsmöglichkeiten in einzelnen Bereichen, etwa im Energiesystem einer Stadt oder in einer Branche. Sie erwartet aber wenig von der Idee, einen umfassenden gesellschaftlichen Umbau gezielt zu steuern [@brandSozialoekologischeTransformationKrisenzeiten2026, S. 28].
+
+Der Grund: Zu viele Ebenen, Handlungsfelder, Interessen und Konfliktparteien greifen ineinander. Institutionen, Wirtschaftsstrukturen, Technik und kulturelle Orientierungen müssten sich gemeinsam zu einem neuen, sich selbst stabilisierenden Gefüge zusammenfinden. Wer dies am Reissbrett planen will, unterschätzt die Lage. Rolf Reissig spricht deshalb von Mischformen aus
+
+> "intentionalen, eingreifenden, gestaltenden und zugleich eigendynamischen, evolutionären Entwicklungsprozessen" [@reissigGesellschaftsTransformationIm212009, S. 34; zit. nach @brandSozialoekologischeTransformationKrisenzeiten2026, S. 28].
+
+Zielgerichtete Eingriffe verschieben meist nur die Bedingungen, unter denen andere handeln, und erzeugen dabei immer neue, nicht beabsichtigte Nebenfolgen. Ob eine Transformation gelingt, hängt zudem von Dingen ab, die niemand in der Hand hat: von der Trägheit bestehender Strukturen, von Kräfteverhältnissen und von Krisen, die sich überlagern. Brand und Bornemann nennen sie deshalb einen "kontingenten, offenen Entwicklungsprozess". Er kann über viele kleine, umkämpfte Schritte zu tiefgreifenden Veränderungen führen. Er kann aber ebenso gut scheitern und in Rückschritte münden [@brandSozialoekologischeTransformationKrisenzeiten2026, S. 29].
+
+### Was das für die Praxis heisst
+
+Das klingt ernüchternd, ist aber entlastend. Wer in einer Gemeinde, einem Unternehmen oder einer Verwaltung arbeitet, muss die Transformation nicht steuern. Die Aufgabe ist bescheidener und realistischer:
+
+- **Bedingungen verschieben** statt Ergebnisse planen: Regeln ändern, Räume für Neues öffnen, Anreize umbauen.
+- **Emergentes erkennen und verstärken:** Was entwickelt sich bereits von selbst in die gewünschte Richtung? Was ist darauf angewiesen, gefördert, geschützt oder verbreitet zu werden?
+- **Mit Nebenfolgen rechnen:** Jede Intervention verändert das System, in das sie eingreift. Lernen und Nachsteuern gehören deshalb von Anfang an dazu.
+
+Transformation heisst also kleine Schritte bei grossen Visionen. Keine Blaupausen, sondern dort ansetzen, wo sich Zukünfte im Kleinen bereits zeigen. Damit wird Transformation auch zu einer Verteilungsfrage: Welche dieser Zukünfte erhalten Aufmerksamkeit, Geld und Raum, und welche nicht?
+
+### Wohin? Orientierung braucht Ziele
+
+Kleine Schritte allein ergeben noch keine Richtung. Damit sich viele Schritte zu einer Transformation summieren, braucht es eine gemeinsame Vorstellung davon, wohin es gehen soll. Das ist der radikale Teil der radikal inkrementellen Transformation nach Göpel (Abschnitt 2.4) und die Vision in Senges kreativer Spannung (Abschnitt 3.1). Man spricht von **Zielwissen** oder Orientierungswissen: Wissen darüber, was wünschbar ist und welche Ziele gelten sollen. Es lässt sich nicht aus Fakten ableiten, sondern muss ausgehandelt werden. Wie Zielwissen mit dem Wissen über Systeme und über Wege des Wandels zusammenspielt, vertiefen wir an den Präsenztagen.
+
+Ein Weg, Ziele handlungsleitend zu machen, sind **Missionen** im Sinne der Ökonomin Mariana Mazzucato [-@mazzucatoMissionEconomyMoonshot2022]. Ihr Vorbild ist die Mondlandung: ein kühnes, aber klar umrissenes Ziel mit Frist, das viele Akteure über Sektoren hinweg auf eine Richtung ausrichtet, ohne den Weg im Detail vorzugeben. Netto null bis 2040 könnte für Rebmatt ein solches Ziel sein. Bisher fehlen allerdings die Zwischenziele, Instrumente und Allianzen, die aus einem Ziel eine Mission machen.
+
+Orientierung können auch Zukunftsbilder geben, die sich auf Wissen über Systeme stützen und trotzdem über das Bestehende hinausdenken. Zwei Romane zeigen, wie das aussehen kann. In *The Ministry for the Future* von Kim Stanley Robinson [-@robinsonMinistryFuture2020] richtet eine neue UNO-Behörde nach einer tödlichen Hitzewelle das Geld- und Finanzsystem auf den Klimaschutz aus, etwa mit einer "Carbon Coin" für dauerhaft gespeichertes CO₂. In *Another Now* von Yanis Varoufakis [-@varoufakisAnotherNowDispatches2020] gehören Unternehmen ihren Beschäftigten, und alle Menschen haben ein Konto bei der Zentralbank. Man muss diese Entwürfe nicht teilen. Sie wirken wie Leuchttürme: Sie zeigen nicht den Weg, aber eine Richtung, und sie machen sichtbar, dass auch grosse Strukturen veränderbar sind.
+
+::: {.callout-caution collapse="true"}
+## Aus der Forschung am CDE: Städtische Gemeingüter als Transformationspfade
+
+Das Projekt [COMMONPATHS](https://www.cde.unibe.ch/forschung/projekte/commonpaths__transitionspfade_zur_staedtischen_nachhaltigkeit/index_ger.html) (2023-2027, unter Leitung des Geographischen Instituts der Universität Bern) untersucht gemeinschaftlich verwaltete Ressourcen in Städten in Ghana und der Schweiz: Quartiergärten, gemeinnützige Wohnbaugenossenschaften und Initiativen rund um Lebensmittel. Es fragt, warum manche dieser Gemeingüter erfolgreich sind und andere scheitern, und welche Wege in eine Gesellschaft ohne Wachstumszwang sie aufzeigen.
+
+Solche Initiativen entstehen meist von unten. Ob sie sich halten und verbreiten, hängt aber auch von Regeln, Boden und Förderung ab, also von Gestaltung. Das Repair-Café im alten Feuerwehrmagazin von Rebmatt wäre ein kleines Beispiel.
+:::
+
+::: {.callout-warning collapse="true"}
+## Grenzen dieser Unterscheidung
+
+"Emergent" und "gestaltet" sind Pole, keine Schubladen. Fast jede Veränderung hat Anteile von beidem. Die E-Bikes, die in Rebmatt seit einigen Jahren boomen, haben sich ohne Gemeinderatsbeschluss verbreitet. Ohne Kaufprämien mancher Gemeinden und Energieversorger, ohne Ladeinfrastruktur und ohne sichere Velowege wären es aber weniger. Wichtiger als die Einordnung ist die Frage, wo Gestaltung an emergente Entwicklungen anknüpfen kann.
+:::

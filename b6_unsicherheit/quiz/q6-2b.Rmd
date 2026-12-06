@@ -1,0 +1,28 @@
+Question
+========
+Welche Zuordnungen nach Stirling (2010) treffen zu?
+
+Answerlist
+----------
+* Risiko: Mögliche Folgen und ihre Wahrscheinlichkeiten sind bekannt
+* Mehrdeutigkeit: Umstritten ist, was überhaupt als Nutzen oder Schaden zählt
+* Unwissen: Weder die möglichen Folgen noch ihre Wahrscheinlichkeiten sind bekannt
+* Unsicherheit lässt sich mit einer klassischen Risikoanalyse vollständig erfassen
+
+Solution
+========
+Stirlings Kritik: In der Praxis wird fast jedes Problem wie ein Risiko behandelt. Für Unsicherheit eignen sich eher Szenarien und Entscheidungsregeln, für Mehrdeutigkeit Beteiligung, für Unwissen Beobachtung, Umkehrbarkeit und Vielfalt.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Richtig
+* Falsch: Bei Unsicherheit fehlen gerade die Wahrscheinlichkeiten, die eine Risikoanalyse braucht.
+
+Meta-information
+================
+exname: Stirling Matrix
+extype: mchoice
+exsolution: 1110
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+Im Eisbergmodell liegen unter den sichtbaren Ereignissen drei weitere Ebenen. Welche Ebene liegt am tiefsten?
+
+Answerlist
+----------
+* Denkmodelle
+* Strukturen
+* Muster
+* Massnahmen
+
+Solution
+========
+Die Reihenfolge von oben nach unten lautet: Ereignisse, Muster, Strukturen, Denkmodelle. Denkmodelle sind am wenigsten sichtbar und am schwersten zu verändern.
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch
+* Falsch: "Massnahmen" ist keine Ebene des Eisbergmodells.
+
+Meta-information
+================
+exname: Eisberg tiefste Ebene
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

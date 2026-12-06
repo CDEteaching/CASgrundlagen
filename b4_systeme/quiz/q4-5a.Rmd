@@ -1,0 +1,28 @@
+Question
+========
+Welche Aufgabe ist eher ein **Rätsel** als ein Puzzle?
+
+Answerlist
+----------
+* Die Ernährung in den Kantinen eines Spitals nachhaltiger machen, mit Küche, Patient:innen, Lieferanten und Budget
+* Den Stromverbrauch eines Gebäudes für das letzte Jahr berechnen
+* Die korrekte Formel für Scope-2-Emissionen finden
+* Eine Liste aller Heizungen im Gemeindebesitz erstellen
+
+Solution
+========
+Beim Spital verfolgen die Beteiligten unterschiedliche Ziele, und jede Veränderung löst neue Reaktionen aus. Die anderen Aufgaben sind anspruchsvoll, aber mit genug Information eindeutig lösbar.
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch
+* Falsch
+
+Meta-information
+================
+exname: Puzzle oder Raetsel
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

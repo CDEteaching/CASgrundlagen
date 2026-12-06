@@ -1,0 +1,28 @@
+Question
+========
+Was kennzeichnet ein **vertracktes Problem** (wicked problem)?
+
+Answerlist
+----------
+* Das Wissen ist unsicher, und die Beteiligten sind sich über Ziele und Werte nicht einig
+* Es ist technisch sehr anspruchsvoll, aber mit genug Fachwissen lösbar
+* Es betrifft nur wenige Menschen
+* Alle sind sich über die Lösung einig, aber es fehlt das Geld
+
+Solution
+========
+Vertrackte Probleme verbinden unsicheres Wissen mit umstrittenen Werten. Darum lassen sie sich nicht abschliessend lösen, sondern nur besser oder schlechter bearbeiten.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Das wäre ein kompliziertes Problem oder ein Puzzle.
+* Falsch
+* Falsch: Hier fehlen Ressourcen, nicht Wissen oder Einigkeit.
+
+Meta-information
+================
+exname: Vertrackte Probleme Vorwissen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

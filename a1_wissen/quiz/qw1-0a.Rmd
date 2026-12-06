@@ -1,0 +1,28 @@
+Question
+========
+Was zeichnet wissenschaftliches Wissen in erster Linie aus?
+
+Answerlist
+----------
+* Es ist mit offengelegten Methoden erzeugt und damit überprüfbar
+* Es ist endgültig bewiesen und kann nicht mehr widerlegt werden
+* Es stammt von Personen mit einem Doktortitel
+* Es wurde in einer Zeitung veröffentlicht
+
+Solution
+========
+Wissenschaftliche Aussagen müssen nachvollziehbar und überprüfbar sein. Ihre Stärke liegt darin, dass sie begründet widerlegt werden können, nicht in endgültiger Gewissheit.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Wissenschaftliches Wissen ist vorläufig und wird weiterentwickelt.
+* Falsch: Entscheidend ist das Vorgehen, nicht der Titel.
+* Falsch
+
+Meta-information
+================
+exname: Wissenschaftliches Wissen
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

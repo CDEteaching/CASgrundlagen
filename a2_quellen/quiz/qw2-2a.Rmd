@@ -1,0 +1,28 @@
+Question
+========
+Welche Frage eignet sich am besten, um die Wirkung des Pilotsommers in Rebmatt zu untersuchen?
+
+Answerlist
+----------
+* Wie verändern sich Passant:innenfrequenzen und Umsätze an der Hauptstrasse während des Pilotsommers im Vergleich zum Vorjahr?
+* Warum stärkt die Begegnungszone das Gewerbe?
+* Ist der Pilotsommer gut?
+* Was denken alle Menschen in der Schweiz über Begegnungszonen?
+
+Solution
+========
+Eine gute Frage ist präzise, bearbeitbar, offen formuliert und zielklar. Die erste Frage nennt Gegenstand, Ort und Zeitraum und nimmt die Antwort nicht vorweg.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Die Frage setzt die Antwort voraus.
+* Falsch: Unklar, was "gut" heisst und woran man es misst.
+* Falsch: Zu breit und mit den vorhandenen Mitteln nicht bearbeitbar.
+
+Meta-information
+================
+exname: Gute Frage
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

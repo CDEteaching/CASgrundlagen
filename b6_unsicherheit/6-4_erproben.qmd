@@ -1,0 +1,58 @@
+## 6.4 Erproben, lernen, Optionen offenhalten
+
+### Handeln, um zu wissen
+
+Wenn Nichtwissen der Normalfall ist, verändert sich die Frage. Sie lautet nicht mehr "Wie bekommen wir Gewissheit, bevor wir handeln?", sondern "Wie handeln wir so, dass wir dabei lernen und Fehler korrigieren können?" @mikfeldGrosseZieleKleine2024 [S. 16] halten fest, dass Transformation "ohne die Bereitschaft, neue und innovative Formen des Politikmachens auszuprobieren, [...] kaum zu machen sein" wird.
+
+Fünf Strategien haben sich bewährt. Sie entsprechen weitgehend den Methoden, die Stirling für die Felder jenseits des Risikos empfiehlt.
+
+| Strategie | Was sie bedeutet | Hilft vor allem bei |
+|---|---|---|
+| **Erproben und lernen** | Massnahmen zeitlich und räumlich begrenzt ausprobieren, systematisch beobachten, nachsteuern. | Unsicherheit |
+| **Umkehrbar entscheiden** | Schritte wählen, die sich rückgängig machen lassen, und Festlegungen vermeiden, die neue Pfadabhängigkeiten schaffen (Kapitel 4). | Unsicherheit, Unwissen |
+| **Vielfalt erhalten** | Nicht alles auf eine Lösung setzen, sondern mehrere Optionen parallel verfolgen. | Unwissen |
+| **Beteiligen** | Betroffene einbeziehen: Sie bringen Erfahrungswissen ein, und sie bringen unterschiedliche Vorstellungen davon mit, was als Erfolg gilt. | Mehrdeutigkeit |
+| **Zukünfte denken** | Mit Szenarien mehrere mögliche Entwicklungen durchspielen, statt auf eine Prognose zu setzen. | Unsicherheit, Mehrdeutigkeit |
+
+### Reallabore
+
+Ein Ansatz, der mehrere dieser Strategien verbindet, ist das **Reallabor**. Wissenschaft, Verwaltung, Unternehmen und Zivilgesellschaft stossen gemeinsam eine Veränderung an, beobachten deren Wirkungen und lernen daraus. Uwe Schneidewind beschreibt Reallabore als Kern einer "transformativen Wissenschaft", die nicht nur beschreibt, sondern Wandel mitgestaltet und dabei reflektiert [@schneidewindGrosseTransformationEinfuhrung2018]. In der Sprache von Kapitel 3 sind Reallabore geschützte Nischen, in denen sich Neues bewähren kann, bevor es mit dem Regime konkurriert.
+
+Der Unterschied zu einem gewöhnlichen Pilotprojekt liegt im Anspruch: Ein Reallabor fragt nicht nur "Funktioniert es?", sondern auch "Was lernen wir daraus, und für wen?"
+
+::: {.callout-caution collapse="true"}
+## Aus der Forschung am CDE: Reallabore in der Schweiz
+
+- [Lokale Energie-Transitions-Experimente für eine klimaneutrale Gesellschaft](https://www.cde.unibe.ch/forschung/projekte/lokale_energie_transitions_experimente_fuer_eine_klimaneutrale_gesellschaft/index_ger.html) (2021-2024): In der Region Oberland-Ost erarbeiteten regionale Akteure mit einem CDE-Team eine Vision, Transitionspfade und erste Experimente für eine klimaneutrale Tourismusregion (mehr dazu in Kapitel W4).
+- [Klimalandschaft Köniz](https://www.cde.unibe.ch/forschung/projekte/klimalandschaft_koeniz/index_ger.html) (2026-2029): Die Gemeinde Köniz will bis 2045 netto null erreichen. In einem dreistufigen Realexperiment mit Beteiligungsprozessen und Demonstrationsflächen werden Landnutzungen erprobt, die bei der Anpassung an den Klimawandel helfen und Kohlenstoff binden. Ziel sind lokale Regeln für die Kompensation von Emissionen.
+- [SWEET Lantern](https://www.cde.unibe.ch/research/projects/sweet_lantern_living_labs__interfaces_for_the_energy_transition/index_eng.html) (2022-2030): In Living Labs in mehreren Schweizer Städten entwickeln Forschende und lokale Akteure Lösungen für eine dekarbonisierte, suffizienzorientierte Schweiz. Das CDE untersucht dabei, wie neue Arbeitsmodelle den Energieverbrauch verändern.
+
+Köniz ist für Rebmatt ein naheliegender Vergleich: eine Agglomerationsgemeinde mit Netto-null-Ziel, die bewusst mit einem Experiment beginnt.
+:::
+
+### Experimente sind nicht unpolitisch
+
+Erproben klingt pragmatisch und harmlos. In der Praxis wirft jedes Experiment Fragen auf, die mit Macht und Werten zu tun haben:
+
+- **Wer legt fest, was als Erfolg gilt?** Wer nur den Umsatz misst, hat das Ergebnis schon halb vorweggenommen. Das ist die Mehrdeutigkeit aus Abschnitt 6.2.
+- **Wer trägt das Risiko?** Wenn ein Versuch scheitert, trifft es nicht alle gleich. Ein kleiner Laden verkraftet einen schlechten Sommer schlechter als eine Kette.
+- **Was kann ein Versuch nicht zeigen?** Gewohnheiten ändern sich langsam. Ein Sommer zeigt, wie Menschen auf eine neue Situation reagieren, aber nicht, wie sie in drei Jahren leben.
+- **Wird gelernt oder nur aufgeschoben?** Endlose Pilotprojekte können auch ein Mittel sein, eine Entscheidung zu vermeiden. Gute Experimente vereinbaren vorher, was nach dem Versuch geschieht.
+
+### Zukünfte statt Zukunft
+
+Szenarien sind keine Prognosen. Sie spielen mehrere mögliche Entwicklungen durch, damit man vorbereitet ist. @daheimForesightUndTransformation2024 empfehlen, dabei nicht auf ein einziges Leitbild hinzuarbeiten, sondern auf
+
+> "das Bild eines Mosaiks vieler (zum Teil auch gegensätzlicher) Zukunftsvorstellungen und -wünsche [...], die nebeneinander stehen können." [@daheimForesightUndTransformation2024, S. 196]
+
+Für Rebmatt könnte das heissen: Vielleicht wollen der Gewerbeverein und der Jugendklimarat beide ein Zentrum, in dem man sich gerne aufhält, und streiten vor allem über den Weg dorthin.
+
+::: {.callout-tip}
+## Drei Fragen für Ihr Team
+
+Klarheit entsteht bei Rätseln nicht durch eine einfache Antwort, sondern durch ehrliche Fragen:
+
+1. Was ist momentan gesichert?
+2. Was ist derzeit unsicher?
+3. Was müssen wir bis auf Weiteres als unsicher aushalten, und wie kommen wir durch kluges Erproben trotzdem weiter?
+:::

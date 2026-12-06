@@ -1,0 +1,2830 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de-CH" xml:lang="de-CH"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>6 Unsicherheit als Normalfall – Grundlagen der Nachhaltigkeitstransformation</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../a1_wissen/w1_chapter.html" rel="next">
+<link href="../b5_macht/5_chapter.html" rel="prev">
+<link href="../images/cdelogo_e.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ba9251a36266078a9541147684c04502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-7a71dccf7913d4dcf1cbe071b9ef3f19.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-ba9251a36266078a9541147684c04502.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../webex.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../b0_orientierung/0_chapter.html">Nachhaltigkeit und Transformation</a></li><li class="breadcrumb-item"><a href="../b6_unsicherheit/6_chapter.html"><span class="chapter-title">6 Unsicherheit als Normalfall</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Suchen" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../images/cdelogo_e.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../images/cdelogo_e.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Grundlagen der Nachhaltigkeitstransformation</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/CDEteaching/CASgrundlagen/issues/new" title="Fehler melden" class="quarto-navigation-tool px-1" aria-label="Fehler melden"><i class="bi bi-bug"></i></a>
+    <a href="https://github.com/CDEteaching/CASgrundlagen" title="Quellcode" class="quarto-navigation-tool px-1" aria-label="Quellcode"><i class="bi bi-github"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Dunkelmodus umschalten"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Lesemodus umschalten">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Suchen"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Willkommen</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Nachhaltigkeit und Transformation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b0_orientierung/0_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">0 Orientierung</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b1_nachhaltigkeit/1_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 Nachhaltigkeit: Herkunft und Debatten</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b2_grenzen/2_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2 Warum “besser” nicht reicht</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b3_transformation/3_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3 Transformation als Bezugsrahmen</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b4_systeme/4_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4 Systeme, Pfade, Zielkonflikte</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b5_macht/5_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5 Macht, Politik, Konflikt</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../b6_unsicherheit/6_chapter.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">6 Unsicherheit als Normalfall</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Wissenschaftliches Arbeiten</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a1_wissen/w1_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W1 Wissenschaftliches Wissen und Praxiswissen</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a2_quellen/w2_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W2 Quellen finden, lesen und beurteilen</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a3_belegen/w3_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W3 Belegen, zitieren, redlich arbeiten</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../a4_idtd/w4_chapter.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">W4 Ausblick: inter- und transdisziplinär arbeiten</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Literatur</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Inhaltsverzeichnis</h2>
+   
+  <ul>
+  <li><a href="#einstieg" id="toc-einstieg" class="nav-link active" data-scroll-target="#einstieg">Einstieg</a></li>
+  <li><a href="#wenn-fakten-unsicher-und-werte-umstritten-sind" id="toc-wenn-fakten-unsicher-und-werte-umstritten-sind" class="nav-link" data-scroll-target="#wenn-fakten-unsicher-und-werte-umstritten-sind">6.1 Wenn Fakten unsicher und Werte umstritten sind</a>
+  <ul class="collapse">
+  <li><a href="#zwei-achsen" id="toc-zwei-achsen" class="nav-link" data-scroll-target="#zwei-achsen">Zwei Achsen</a></li>
+  <li><a href="#vertrackte-probleme" id="toc-vertrackte-probleme" class="nav-link" data-scroll-target="#vertrackte-probleme">Vertrackte Probleme</a></li>
+  <li><a href="#post-normale-wissenschaft" id="toc-post-normale-wissenschaft" class="nav-link" data-scroll-target="#post-normale-wissenschaft">Post-normale Wissenschaft</a></li>
+  </ul></li>
+  <li><a href="#was-wir-wissen-und-was-nicht" id="toc-was-wir-wissen-und-was-nicht" class="nav-link" data-scroll-target="#was-wir-wissen-und-was-nicht">6.2 Was wir wissen und was nicht</a>
+  <ul class="collapse">
+  <li><a href="#vier-felder-des-wissens" id="toc-vier-felder-des-wissens" class="nav-link" data-scroll-target="#vier-felder-des-wissens">Vier Felder des Wissens</a></li>
+  <li><a href="#risiko-ist-nur-ein-sonderfall" id="toc-risiko-ist-nur-ein-sonderfall" class="nav-link" data-scroll-target="#risiko-ist-nur-ein-sonderfall">Risiko ist nur ein Sonderfall</a></li>
+  </ul></li>
+  <li><a href="#vorsorge-handeln-bevor-man-sicher-ist" id="toc-vorsorge-handeln-bevor-man-sicher-ist" class="nav-link" data-scroll-target="#vorsorge-handeln-bevor-man-sicher-ist">6.3 Vorsorge: handeln, bevor man sicher ist</a>
+  <ul class="collapse">
+  <li><a href="#mehr-wissen-führt-nicht-automatisch-zum-handeln" id="toc-mehr-wissen-führt-nicht-automatisch-zum-handeln" class="nav-link" data-scroll-target="#mehr-wissen-führt-nicht-automatisch-zum-handeln">Mehr Wissen führt nicht automatisch zum Handeln</a></li>
+  <li><a href="#das-vorsorgeprinzip" id="toc-das-vorsorgeprinzip" class="nav-link" data-scroll-target="#das-vorsorgeprinzip">Das Vorsorgeprinzip</a></li>
+  <li><a href="#warten-ist-auch-eine-entscheidung" id="toc-warten-ist-auch-eine-entscheidung" class="nav-link" data-scroll-target="#warten-ist-auch-eine-entscheidung">Warten ist auch eine Entscheidung</a></li>
+  </ul></li>
+  <li><a href="#erproben-lernen-optionen-offenhalten" id="toc-erproben-lernen-optionen-offenhalten" class="nav-link" data-scroll-target="#erproben-lernen-optionen-offenhalten">6.4 Erproben, lernen, Optionen offenhalten</a>
+  <ul class="collapse">
+  <li><a href="#handeln-um-zu-wissen" id="toc-handeln-um-zu-wissen" class="nav-link" data-scroll-target="#handeln-um-zu-wissen">Handeln, um zu wissen</a></li>
+  <li><a href="#reallabore" id="toc-reallabore" class="nav-link" data-scroll-target="#reallabore">Reallabore</a></li>
+  <li><a href="#experimente-sind-nicht-unpolitisch" id="toc-experimente-sind-nicht-unpolitisch" class="nav-link" data-scroll-target="#experimente-sind-nicht-unpolitisch">Experimente sind nicht unpolitisch</a></li>
+  <li><a href="#zukünfte-statt-zukunft" id="toc-zukünfte-statt-zukunft" class="nav-link" data-scroll-target="#zukünfte-statt-zukunft">Zukünfte statt Zukunft</a></li>
+  </ul></li>
+  <li><a href="#fallschritt-ein-pilotsommer-für-rebmatt" id="toc-fallschritt-ein-pilotsommer-für-rebmatt" class="nav-link" data-scroll-target="#fallschritt-ein-pilotsommer-für-rebmatt">Fallschritt: Ein Pilotsommer für Rebmatt</a></li>
+  <li><a href="#reflexion" id="toc-reflexion" class="nav-link" data-scroll-target="#reflexion">Reflexion</a></li>
+  <li><a href="#selbsttest" id="toc-selbsttest" class="nav-link" data-scroll-target="#selbsttest">Selbsttest</a></li>
+  <li><a href="#weiterlesen" id="toc-weiterlesen" class="nav-link" data-scroll-target="#weiterlesen">Weiterlesen</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/CDEteaching/CASgrundlagen/issues/new" class="toc-action"><i class="bi bi-github"></i>Problem melden</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../b0_orientierung/0_chapter.html">Nachhaltigkeit und Transformation</a></li><li class="breadcrumb-item"><a href="../b6_unsicherheit/6_chapter.html"><span class="chapter-title">6 Unsicherheit als Normalfall</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">6 Unsicherheit als Normalfall</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>In diesem Kapitel
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Zeitbedarf:</strong> ca. 75 Minuten, plus optionale Vertiefung</p>
+<p>Nach diesem Kapitel können Sie</p>
+<ul>
+<li>erklären, warum viele Nachhaltigkeitsprobleme vertrackt sind: Das Wissen ist unsicher, und die Werte sind umstritten,</li>
+<li>verschiedene Arten von Nichtwissen unterscheiden und je passende Umgangsweisen zuordnen,</li>
+<li>das Vorsorgeprinzip erklären und begründen, warum Warten keine neutrale Option ist,</li>
+<li>Strategien für das Handeln trotz Nichtwissen beschreiben, von Experimenten bis zu Szenarien, und ihre Grenzen benennen.</li>
+</ul>
+</div>
+</div>
+<section id="einstieg" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="einstieg">Einstieg</h2>
+<p>Ein halbes Jahr nach der Abstimmung trifft sich der Gemeinderat von Rebmatt zu einer Sondersitzung. Auf dem Tisch liegt eine Petition des Jugendklimarats mit 900 Unterschriften: Die Gemeinde soll die Begegnungszone im kommenden Sommer probeweise einführen.</p>
+<p>Der Präsident des Gewerbevereins, als Gast eingeladen, winkt ab: “Eine Begegnungszone kostet uns ein Drittel des Umsatzes. Das weiss jeder, der ein Geschäft führt.” Die Vertreterin des Jugendklimarats hält dagegen: “Studien aus anderen Städten zeigen das Gegenteil. Wer zu Fuss oder mit dem Velo kommt, kauft öfter ein.” Die Leiterin der Bauverwaltung blättert im Verkehrsgutachten: “Wir wissen genau, wie viele Autos durchfahren. Was mit dem Umsatz passiert, steht hier nicht.”</p>
+<p>Schliesslich sagt der Gemeindepräsident: “Dann warten wir, bis wir es wissen.” Alle nicken erleichtert.</p>
+<p>Klingt vernünftig. Aber wie lange müsste Rebmatt warten? Und was geschieht in der Zwischenzeit?</p>
+<p><strong>Dieses Kapitel zeigt, dass Nichtwissen in Transformationen kein Betriebsunfall ist, sondern der Normalfall, und dass Warten auch eine Entscheidung ist.</strong> Kapitel 4 hat zwischen Puzzles und Rätseln unterschieden. Hier geht es darum, welche Arten von Nichtwissen es gibt und wie man trotzdem verantwortungsvoll handeln kann.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Gedankenexperiment: Was wissen Sie wirklich?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Nehmen Sie Ihre eigene Challenge und notieren Sie:</p>
+<ul>
+<li>eine Aussage dazu, die Sie sicher wissen,</li>
+<li>eine Frage, von der Sie wissen, dass Sie die Antwort nicht kennen,</li>
+<li>eine Überzeugung, die in Ihrem Umfeld als selbstverständlich gilt. Woher stammt sie eigentlich?</li>
+</ul>
+<p>Und dann: Was könnte geschehen, woran heute niemand denkt? Wenn Ihnen nichts einfällt, ist das kein Versagen. Es liegt in der Natur dieser Frage, wie Sie in Abschnitt 6.2 sehen werden.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>Was wissen Sie schon? Kurzer Check zum Einstieg
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Beantworten Sie die drei Fragen. Wenn alle richtig sind, können Sie Abschnitt 6.1 überfliegen. Die Abschnitte 6.2 bis 6.4 sollten Sie in jedem Fall lesen.</p>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Was kennzeichnet ein <strong>vertracktes Problem</strong> (wicked problem)?</p>
+<div id="webex-6fe28a269cfdce5a5523820bebbee5fd" class="webex-radiogroup" data-answer="bVZJAxRRHgZk">
+<label><input type="radio" autocomplete="off" name="6fe28a269cfdce5a5523820bebbee5fd"><span>Alle sind sich über die Lösung einig, aber es fehlt das Geld</span></label><label><input type="radio" autocomplete="off" name="6fe28a269cfdce5a5523820bebbee5fd"><span>Das Wissen ist unsicher, und die Beteiligten sind sich über Ziele und Werte nicht einig</span></label><label><input type="radio" autocomplete="off" name="6fe28a269cfdce5a5523820bebbee5fd"><span>Es betrifft nur wenige Menschen</span></label><label><input type="radio" autocomplete="off" name="6fe28a269cfdce5a5523820bebbee5fd"><span>Es ist technisch sehr anspruchsvoll, aber mit genug Fachwissen lösbar</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Vertrackte Probleme verbinden unsicheres Wissen mit umstrittenen Werten. Darum lassen sie sich nicht abschliessend lösen, sondern nur besser oder schlechter bearbeiten.</p>
+<ul>
+<li>Falsch: Hier fehlen Ressourcen, nicht Wissen oder Einigkeit.</li>
+<li>Richtig</li>
+<li>Falsch</li>
+<li>Falsch: Das wäre ein kompliziertes Problem oder ein Puzzle.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Was besagt das <strong>Vorsorgeprinzip</strong>?</p>
+<div id="webex-2f875c48c82fcf0db4daad1c9c153bc1" class="webex-radiogroup" data-answer="aVYUBxlSGAg+">
+<label><input type="radio" autocomplete="off" name="2f875c48c82fcf0db4daad1c9c153bc1"><span>Vorsorge bedeutet, finanzielle Reserven für Schäden anzulegen</span></label><label><input type="radio" autocomplete="off" name="2f875c48c82fcf0db4daad1c9c153bc1"><span>Man soll erst handeln, wenn ein Schaden wissenschaftlich bewiesen ist</span></label><label><input type="radio" autocomplete="off" name="2f875c48c82fcf0db4daad1c9c153bc1"><span>Drohen schwere oder nicht umkehrbare Schäden, ist fehlende wissenschaftliche Gewissheit kein Grund, Massnahmen aufzuschieben</span></label><label><input type="radio" autocomplete="off" name="2f875c48c82fcf0db4daad1c9c153bc1"><span>Jede neue Technologie ist zu verbieten, solange ihre Folgen nicht vollständig bekannt sind</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Das Vorsorgeprinzip verschiebt die Beweislast: Nicht wer warnt, muss den Schaden beweisen. In der Schweiz ist es im Umweltschutzgesetz (Art. 1 Abs. 2) verankert.</p>
+<ul>
+<li>Falsch</li>
+<li>Falsch: Das ist gerade die Haltung, die das Vorsorgeprinzip korrigieren will.</li>
+<li>Richtig</li>
+<li>Falsch: Das wäre eine sehr strenge Auslegung, die auch kritisiert wird. Das Prinzip verlangt Verhältnismässigkeit.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Eine Fachperson sagt: “Es gibt keine Hinweise darauf, dass der neue Stoff schädlich ist.” Welche Schlussfolgerung ist zulässig?</p>
+<div id="webex-f957ce3d143561136abc6a9827eebf25" class="webex-radiogroup" data-answer="PQkZB09UH1Rs">
+<label><input type="radio" autocomplete="off" name="f957ce3d143561136abc6a9827eebf25"><span>Weitere Untersuchungen sind überflüssig</span></label><label><input type="radio" autocomplete="off" name="f957ce3d143561136abc6a9827eebf25"><span>Der Stoff ist nachweislich unschädlich</span></label><label><input type="radio" autocomplete="off" name="f957ce3d143561136abc6a9827eebf25"><span>Es wurde bisher kein Schaden nachgewiesen. Das heisst nicht, dass es keinen gibt</span></label><label><input type="radio" autocomplete="off" name="f957ce3d143561136abc6a9827eebf25"><span>Der Stoff ist wahrscheinlich schädlich</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>“Absence of evidence of harm is not the same as evidence of absence of harm” (Stirling 2010). Ob weiter geforscht oder vorgesorgt werden soll, hängt davon ab, wie gross und wie umkehrbar ein möglicher Schaden wäre.</p>
+<ul>
+<li>Falsch</li>
+<li>Falsch: Fehlende Belege für einen Schaden sind kein Beleg für Unschädlichkeit.</li>
+<li>Richtig</li>
+<li>Falsch: Auch das lässt sich aus der Aussage nicht ableiten.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="wenn-fakten-unsicher-und-werte-umstritten-sind" class="level2">
+<h2 class="anchored" data-anchor-id="wenn-fakten-unsicher-und-werte-umstritten-sind">6.1 Wenn Fakten unsicher und Werte umstritten sind</h2>
+<section id="zwei-achsen" class="level3">
+<h3 class="anchored" data-anchor-id="zwei-achsen">Zwei Achsen</h3>
+<p>Kapitel 4 hat Puzzles und Rätsel unterschieden: Ein Puzzle ist schwierig, aber lösbar, ein Rätsel hat keine eindeutige Lösung. Woran liegt es, dass ein Problem zum Rätsel wird? Es hilft, zwei Fragen getrennt zu stellen:</p>
+<ol type="1">
+<li><strong>Wie sicher ist unser Wissen?</strong> Wissen wir, wie das Problem entsteht und was eine Massnahme bewirkt?</li>
+<li><strong>Wie einig sind wir uns?</strong> Teilen die Beteiligten die Vorstellung davon, was überhaupt das Problem ist und was eine gute Lösung wäre?</li>
+</ol>
+<p>Kombiniert man die beiden Fragen, ergeben sich vier Typen von Problemen (<a href="#fig-vertrackt" class="quarto-xref">Abbildung&nbsp;<span>7.1</span></a>):</p>
+<ul>
+<li><em>Einfach:</em> Ein Velo hat einen Platten. Alle wissen, was zu tun ist, und niemand streitet darüber.</li>
+<li><em>Kompliziert:</em> Ausstieg aus der Kernenergie. Wie man ein Kraftwerk abschaltet, ist bekannt. Umstritten ist, was danach kommen soll.</li>
+<li><em>Komplex:</em> Verkehrsstau. Alle wollen weniger Stau, aber jede Massnahme verändert das Verhalten, und die Wirkung ist schwer vorherzusagen.</li>
+<li><em>Vertrackt:</em> Die meisten Nachhaltigkeitsfragen, etwa Klimawandel und Dekarbonisierung. Das Wissen ist unsicher, und die Werte sind umstritten.</li>
+</ul>
+<div id="fig-vertrackt" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Vierfeldermatrix. Horizontale Achse: Unsicherheit, also Komplexität des erforderlichen Wissens, von tief bis hoch. Vertikale Achse: gesellschaftliche Meinungsverschiedenheiten, also Komplexität des Verhaltens, von tief bis hoch. Unten links einfache Probleme (Reifenpanne), oben links komplizierte Probleme (Ausstieg aus der Kernenergie), unten rechts komplexe Probleme (Verkehrsstaus, Obdachlosigkeit), oben rechts vertrackte Probleme (Klimawandel, Dekarbonisierung).">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-vertrackt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/vertrackte_probleme.png" class="img-fluid figure-img" style="width:80.0%" alt="Vierfeldermatrix. Horizontale Achse: Unsicherheit, also Komplexität des erforderlichen Wissens, von tief bis hoch. Vertikale Achse: gesellschaftliche Meinungsverschiedenheiten, also Komplexität des Verhaltens, von tief bis hoch. Unten links einfache Probleme (Reifenpanne), oben links komplizierte Probleme (Ausstieg aus der Kernenergie), unten rechts komplexe Probleme (Verkehrsstaus, Obdachlosigkeit), oben rechts vertrackte Probleme (Klimawandel, Dekarbonisierung).">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-vertrackt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;7.1: Nachhaltigkeitsherausforderungen als vertrackte Probleme. Quelle: Eigene Darstellung CDE basierend auf <span class="citation" data-cites="rothTheoryPracticeResearch1996">Roth und Senge (<a href="../references.html#ref-rothTheoryPracticeResearch1996" role="doc-biblioref">1996</a>)</span>.
+</figcaption>
+</figure>
+</div>
+<p>In der Vorlesung zu Nachhaltigkeitswissenschaften wird die Matrix mit diesen Beispielen erklärt (3:30 Min.).</p>
+<video controls="" preload="metadata" style="width:100%">
+  <source src="media/k6_vertrackt.mp4" type="video/mp4">
+  <track kind="captions" src="media/k6_vertrackt.vtt" srclang="de" label="Deutsch">
+</video>
+</section>
+<section id="vertrackte-probleme" class="level3">
+<h3 class="anchored" data-anchor-id="vertrackte-probleme">Vertrackte Probleme</h3>
+<p>Den Begriff haben die Planungstheoretiker Horst Rittel und Melvin Webber 1973 geprägt <span class="citation" data-cites="rittelDilemmasGeneralTheory1973">(<a href="../references.html#ref-rittelDilemmasGeneralTheory1973" role="doc-biblioref">Rittel und Webber 1973</a>)</span>. Sie stellten fest, dass sich viele Aufgaben der Stadtplanung und Sozialpolitik nicht wie technische Probleme lösen lassen. Sie nannten sie <em>wicked problems</em>, auf Deutsch meist “vertrackte” oder “bösartige” Probleme. Einige ihrer Merkmale:</p>
+<ul>
+<li><strong>Es gibt keine abschliessende Formulierung.</strong> Wie man das Problem beschreibt, hängt davon ab, welche Lösung man im Kopf hat. Ist das Problem in Rebmatt der Verkehr, das Lädelisterben oder die Frage, wem der öffentliche Raum gehört?</li>
+<li><strong>Es gibt kein Ende.</strong> Man hört nicht auf, weil das Problem gelöst ist, sondern weil Zeit, Geld oder Geduld ausgehen.</li>
+<li><strong>Lösungen sind nicht richtig oder falsch, sondern besser oder schlechter,</strong> und zwar je nachdem, wen man fragt.</li>
+<li><strong>Jeder Versuch zählt.</strong> Man kann nicht folgenlos ausprobieren. Eine gebaute Strasse, ein geschlossener Laden, eine verlorene Abstimmung verändern die Ausgangslage für alle weiteren Versuche.</li>
+</ul>
+</section>
+<section id="post-normale-wissenschaft" class="level3">
+<h3 class="anchored" data-anchor-id="post-normale-wissenschaft">Post-normale Wissenschaft</h3>
+<p>Was heisst das für die Rolle von Wissenschaft und Expertise? Die Wissenschaftsphilosophen Silvio Funtowicz und Jerome Ravetz haben dafür den Begriff der <strong>post-normalen Wissenschaft</strong> vorgeschlagen <span class="citation" data-cites="funtowiczSciencePostnormalAge1993">(<a href="../references.html#ref-funtowiczSciencePostnormalAge1993" role="doc-biblioref">Funtowicz und Ravetz 1993</a>)</span>. Er gilt für Situationen, in denen</p>
+<blockquote class="blockquote">
+<p>“facts are uncertain, values in dispute, stakes high and decisions urgent” <span class="citation" data-cites="funtowiczSciencePostnormalAge1993">(<a href="../references.html#ref-funtowiczSciencePostnormalAge1993" role="doc-biblioref">Funtowicz und Ravetz 1993, 744</a>)</span></p>
+</blockquote>
+<p>In solchen Situationen kann Wissenschaft keine eindeutige Antwort liefern, die man nur noch umsetzen müsste. Sie kann Optionen aufzeigen, Annahmen offenlegen und Unsicherheiten benennen. Funtowicz und Ravetz fordern deshalb eine “erweiterte Gemeinschaft” von Prüfenden: Neben Fachleuten sollen auch Betroffene beurteilen, ob das Wissen für die anstehende Entscheidung taugt. Sie bringen Erfahrungswissen ein, das in keinem Gutachten steht.</p>
+<p>Das hat eine unbequeme Konsequenz. Politik und Öffentlichkeit erwarten von der Wissenschaft oft Eindeutigkeit: Sollen wir das tun oder nicht? In der Covid-Pandemie zeigte sich, wie schnell Vertrauen verloren geht, wenn Empfehlungen sich ändern. Dabei ist es normal, dass Wissen sich mit neuen Erkenntnissen verändert. Wer bei vertrackten Problemen einfache Gewissheit verspricht, verspricht mehr, als Wissenschaft halten kann.</p>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Vorsicht</span>Rebmatt: ein vertracktes Problem
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Ob die Begegnungszone dem Gewerbe schadet, ist unsicheres Wissen. Ob ein Zentrum vor allem Durchfahrtsraum, Einkaufsort oder Aufenthaltsraum sein soll, ist eine Wertfrage. Beides lässt sich nicht trennen: Wer eine Messung zum Umsatz in Auftrag gibt, hat schon entschieden, dass der Umsatz das wichtigste Kriterium ist. Darauf kommen wir im Fallschritt zurück.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="was-wir-wissen-und-was-nicht" class="level2">
+<h2 class="anchored" data-anchor-id="was-wir-wissen-und-was-nicht">6.2 Was wir wissen und was nicht</h2>
+<section id="vier-felder-des-wissens" class="level3">
+<h3 class="anchored" data-anchor-id="vier-felder-des-wissens">Vier Felder des Wissens</h3>
+<p>“Wir wissen zu wenig” ist selten eine präzise Diagnose. Es lohnt sich, genauer hinzuschauen, denn je nachdem, welche Art von Nichtwissen vorliegt, braucht es einen anderen Umgang. Ein einfaches Raster unterscheidet, ob wir etwas wissen oder nicht wissen, und ob wir uns dessen bewusst sind oder nicht. Die Vorlesung führt es ein (2:55 Min.).</p>
+<video controls="" preload="metadata" style="width:100%">
+  <source src="media/k6_wissen.mp4" type="video/mp4">
+  <track kind="captions" src="media/k6_wissen.vtt" srclang="de" label="Deutsch">
+</video>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Was es ist</th>
+<th>Beispiel Klima</th>
+<th>Beispiel Rebmatt</th>
+<th>Umgang</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Gewusstes Wissen</strong> (<em>known knowns</em>)</td>
+<td>Gesichertes Wissen</td>
+<td>Die Erde erwärmt sich, und der Mensch ist die Ursache.</td>
+<td>Auf der Hauptstrasse fahren an Werktagen rund 9000 Fahrzeuge.</td>
+<td>Handeln. Mehr Wissen ändert hier wenig.</td>
+</tr>
+<tr class="even">
+<td><strong>Gewusstes Nichtwissen</strong> (<em>known unknowns</em>)</td>
+<td>Wir kennen die Frage, aber nicht die Antwort.</td>
+<td>Ob und wann die grosse Atlantikströmung (AMOC) einen Kipppunkt erreicht.</td>
+<td>Was eine Begegnungszone mit dem Umsatz der Läden macht.</td>
+<td>Forschen, messen, erproben. Bei hohem Schadenspotenzial: vorsorgen (Abschnitt 6.3).</td>
+</tr>
+<tr class="odd">
+<td><strong>Ungewusstes Wissen</strong> (<em>unknown knowns</em>)</td>
+<td>Annahmen und Denkmodelle, die unser Handeln leiten, ohne dass wir sie bemerken.</td>
+<td>Die Vorstellung, dass Wachstum selbstverständlich ist.</td>
+<td>“Unsere Kundschaft kommt mit dem Auto.” Gezählt hat das noch niemand.</td>
+<td>Annahmen sichtbar machen und prüfen. Das Eisbergmodell aus Kapitel 4 hilft.</td>
+</tr>
+<tr class="even">
+<td><strong>Ungewusstes Nichtwissen</strong> (<em>unknown unknowns</em>)</td>
+<td>Wir wissen nicht einmal, welche Fragen wir stellen müssten.</td>
+<td>Unerwartete Rückkopplungen, siehe Clip unten.</td>
+<td>Wer hätte 2019 vorausgesagt, dass eine Pandemie das Pendeln dauerhaft verändert?</td>
+<td>Lässt sich nicht erforschen, nur abfedern: aufmerksam bleiben, umkehrbar entscheiden, Vielfalt erhalten.</td>
+</tr>
+</tbody>
+</table>
+<p>Das dritte Feld wird oft übersehen und ist für die Praxis besonders wichtig. Wir brauchen Vereinfachungen und Gewohnheiten, sonst könnten wir kaum handeln. Problematisch wird es, wenn ungeprüfte Annahmen wichtige Entscheidungen prägen. In Rebmatt ist die Überzeugung, dass die Kundschaft mit dem Auto kommt, ein solches ungewusstes Wissen: Sie fühlt sich wie Wissen an, ist aber eine Annahme.</p>
+<p>Das vierte Feld lässt sich per Definition erst im Rückblick füllen. Ein Beispiel aus der Klimaforschung zeigt, wie eine gut gemeinte Regel unerwartete Folgen hatte (2:05 Min.).</p>
+<video controls="" preload="metadata" style="width:100%">
+  <source src="media/k6_unbekannt.mp4" type="video/mp4">
+  <track kind="captions" src="media/k6_unbekannt.vtt" srclang="de" label="Deutsch">
+</video>
+</section>
+<section id="risiko-ist-nur-ein-sonderfall" class="level3">
+<h3 class="anchored" data-anchor-id="risiko-ist-nur-ein-sonderfall">Risiko ist nur ein Sonderfall</h3>
+<p>Der Wissenschaftsforscher Andy Stirling, dem Sie in Kapitel 5 begegnet sind, schlägt eine zweite Unterscheidung vor <span class="citation" data-cites="stirlingKeepItComplex2010">(<a href="../references.html#ref-stirlingKeepItComplex2010" role="doc-biblioref">Stirling 2010</a>)</span>. Er fragt: Wissen wir, <em>welche</em> Folgen möglich sind? Und wissen wir, <em>wie wahrscheinlich</em> sie sind? Daraus ergeben sich vier Zustände unvollständigen Wissens:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th><strong>Mögliche Folgen: klar</strong></th>
+<th><strong>Mögliche Folgen: unklar oder umstritten</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Wahrscheinlichkeiten: bekannt</strong></td>
+<td><strong>Risiko.</strong> Man kann rechnen. <em>Rebmatt:</em> Wie sich Tempo 20 auf die Zahl der Unfälle auswirkt, lässt sich aus Erfahrungen anderer Orte recht gut abschätzen.</td>
+<td><strong>Mehrdeutigkeit.</strong> Man ist sich nicht einig, was als Nutzen oder Schaden zählt. <em>Rebmatt:</em> Was ist ein “lebendiges Zentrum”? Mehr Umsatz, mehr Aufenthaltsqualität, mehr Ruhe?</td>
+</tr>
+<tr class="even">
+<td><strong>Wahrscheinlichkeiten: unbekannt</strong></td>
+<td><strong>Unsicherheit.</strong> Die möglichen Folgen sind bekannt, ihre Wahrscheinlichkeit nicht. <em>Rebmatt:</em> Der Umsatz kann sinken, gleich bleiben oder steigen.</td>
+<td><strong>Unwissen.</strong> Weder Folgen noch Wahrscheinlichkeiten sind bekannt. <em>Rebmatt:</em> Folgen, an die heute niemand denkt.</td>
+</tr>
+</tbody>
+</table>
+<p>Stirlings Pointe: Nur im ersten Feld passt die klassische Risikoanalyse. In der Praxis wird trotzdem fast jedes Problem so behandelt, als liesse es sich berechnen. Stirling spricht vom Versuch, jedes Problem als “risk nail” zu behandeln, “to be reduced by a probabilistic hammer” <span class="citation" data-cites="stirlingKeepItComplex2010">(<a href="../references.html#ref-stirlingKeepItComplex2010" role="doc-biblioref">Stirling 2010, 1030</a>)</span>. Das erzeugt Scheinsicherheit. Für die anderen drei Felder gibt es passendere Methoden:</p>
+<ul>
+<li>bei <strong>Unsicherheit</strong>: Szenarien, Sensitivitätsanalysen, Entscheidungsregeln (etwa: Welche Option bereuen wir im schlechtesten Fall am wenigsten?),</li>
+<li>bei <strong>Mehrdeutigkeit</strong>: Beteiligung und Aushandlung, weil unterschiedliche Perspektiven zu unterschiedlichen, gleichermassen begründeten Antworten führen,</li>
+<li>bei <strong>Unwissen</strong>: Beobachtung, Umkehrbarkeit, Flexibilität und Vielfalt.</li>
+</ul>
+<p>Ein Satz von Stirling eignet sich als Merksatz für jede Sitzung, in der jemand sagt, es gebe “keine Hinweise” auf ein Problem: “absence of evidence of harm is not the same as evidence of absence of harm” <span class="citation" data-cites="stirlingKeepItComplex2010">(<a href="../references.html#ref-stirlingKeepItComplex2010" role="doc-biblioref">Stirling 2010, 1030</a>)</span>. Dass niemand einen Schaden nachgewiesen hat, heisst nicht, dass es keinen gibt.</p>
+</section>
+</section>
+<section id="vorsorge-handeln-bevor-man-sicher-ist" class="level2">
+<h2 class="anchored" data-anchor-id="vorsorge-handeln-bevor-man-sicher-ist">6.3 Vorsorge: handeln, bevor man sicher ist</h2>
+<section id="mehr-wissen-führt-nicht-automatisch-zum-handeln" class="level3">
+<h3 class="anchored" data-anchor-id="mehr-wissen-führt-nicht-automatisch-zum-handeln">Mehr Wissen führt nicht automatisch zum Handeln</h3>
+<p>Eine verbreitete Vorstellung lautet: Zuerst klärt die Wissenschaft, was Sache ist, dann handelt die Politik. Wenn nicht gehandelt wird, fehlt es eben noch an Wissen. Diese Vorstellung ist bequem und meistens falsch. Beim Klimawandel ist das Grundlagenwissen seit über 30 Jahren vorhanden. Gehandelt wurde trotzdem nur zögerlich.</p>
+<p>Mit wissenschaftlichen Erkenntnissen kann eine Gesellschaft grob drei Dinge tun: sie ignorieren, sich an die Folgen anpassen oder Schäden verhindern. Welcher Weg gewählt wird, entscheidet nicht die Wissenschaft, sondern die gesellschaftliche Aushandlung, mit allen Interessen und Machtverhältnissen, die Kapitel 5 beschrieben hat. Die Forderung nach “mehr Wissen” kann deshalb auch eine Strategie sein, Entscheidungen hinauszuschieben. In der Schweiz kommt oft ein zweites Argument dazu: “Wir sind ohnehin zu klein, zuerst müssen die anderen handeln.”</p>
+</section>
+<section id="das-vorsorgeprinzip" class="level3">
+<h3 class="anchored" data-anchor-id="das-vorsorgeprinzip">Das Vorsorgeprinzip</h3>
+<p>Für Situationen, in denen schwere Schäden drohen, das Wissen aber unvollständig ist, gibt es eine bewährte Antwort: das <strong>Vorsorgeprinzip</strong>. Seine bekannteste Formulierung steht in der Rio-Erklärung der UNO von 1992 (Grundsatz 15). Sinngemäss heisst es dort: Drohen schwerwiegende oder nicht umkehrbare Schäden, darf fehlende wissenschaftliche Gewissheit kein Grund sein, wirksame Massnahmen aufzuschieben.</p>
+<p>In der Schweiz ist das Prinzip im Umweltschutzgesetz verankert:</p>
+<blockquote class="blockquote">
+<p>“Im Sinne der Vorsorge sind Einwirkungen, die schädlich oder lästig werden könnten, frühzeitig zu begrenzen.” (Umweltschutzgesetz, Art. 1 Abs. 2)</p>
+</blockquote>
+<p>Die Idee ist älter. Hans Jonas, dem Sie in Kapitel 1 begegnet sind, forderte, bei Unsicherheit der schlechteren Prognose mehr Gewicht zu geben als der besseren <span class="citation" data-cites="jonasPrinzipVerantwortungVersuch1987">(<a href="../references.html#ref-jonasPrinzipVerantwortungVersuch1987" role="doc-biblioref">Jonas [1979] 1987</a>)</span>.</p>
+<p>Was ohne Vorsorge geschehen kann, zeigt die Geschichte des Asbests. Erste Warnungen vor den Gesundheitsfolgen gab es um 1900. Verboten wurde Asbest in der Schweiz erst 1990, nach Jahrzehnten, in denen Hersteller und Behörden auf fehlende Beweise verwiesen. Viele Menschen erkranken noch heute an den Folgen.</p>
+</section>
+<section id="warten-ist-auch-eine-entscheidung" class="level3">
+<h3 class="anchored" data-anchor-id="warten-ist-auch-eine-entscheidung">Warten ist auch eine Entscheidung</h3>
+<p>Das Vorsorgeprinzip verschiebt die Beweislast. Nicht wer warnt, muss den Schaden beweisen, sondern wer abwartet, muss begründen, warum das Risiko tragbar ist. Damit macht es etwas sichtbar, das sonst leicht übersehen wird: <strong>Nicht handeln hat ebenfalls Folgen.</strong> Sie sind nur weniger sichtbar, weil niemand dafür einen Entscheid gefällt hat.</p>
+<p>Das Prinzip hat aber Grenzen, und es wird auch kritisiert:</p>
+<ul>
+<li><strong>Es sagt nicht, was zu tun ist.</strong> Es sagt nur, dass Nichtwissen kein Grund zum Warten ist. Welche Massnahme angemessen ist, muss trotzdem ausgehandelt werden.</li>
+<li><strong>Es kann in beide Richtungen gewendet werden.</strong> Auch neue Technologien oder Massnahmen haben ungewisse Folgen. Wer Vorsorge streng auslegt, kann damit auch Innovation blockieren.</li>
+<li><strong>Es braucht Verhältnismässigkeit.</strong> Wie gross ist der mögliche Schaden, wie umkehrbar, und was kostet die Vorsorge?</li>
+</ul>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Vorsicht</span>Rebmatt: Vorsorge für wen?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Im Streit um die Begegnungszone berufen sich beide Seiten, ohne das Wort zu benutzen, auf Vorsorge. Der Gewerbeverein will die Läden vor einem möglichen Umsatzeinbruch schützen, der für einzelne Betriebe existenzbedrohend wäre. Der Jugendklimarat will Emissionen senken, bevor die Folgen des Klimawandels noch teurer werden. Beide Sorgen sind berechtigt. Das Vorsorgeprinzip entscheidet diesen Konflikt nicht. Es zeigt aber, dass “Warten, bis wir es wissen” keine neutrale Position ist, sondern eine, die das eine Risiko höher gewichtet als das andere.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="erproben-lernen-optionen-offenhalten" class="level2">
+<h2 class="anchored" data-anchor-id="erproben-lernen-optionen-offenhalten">6.4 Erproben, lernen, Optionen offenhalten</h2>
+<section id="handeln-um-zu-wissen" class="level3">
+<h3 class="anchored" data-anchor-id="handeln-um-zu-wissen">Handeln, um zu wissen</h3>
+<p>Wenn Nichtwissen der Normalfall ist, verändert sich die Frage. Sie lautet nicht mehr “Wie bekommen wir Gewissheit, bevor wir handeln?”, sondern “Wie handeln wir so, dass wir dabei lernen und Fehler korrigieren können?” <span class="citation" data-cites="mikfeldGrosseZieleKleine2024">Mikfeld et al. (<a href="../references.html#ref-mikfeldGrosseZieleKleine2024" role="doc-biblioref">2024, 16</a>)</span> halten fest, dass Transformation “ohne die Bereitschaft, neue und innovative Formen des Politikmachens auszuprobieren, […] kaum zu machen sein” wird.</p>
+<p>Fünf Strategien haben sich bewährt. Sie entsprechen weitgehend den Methoden, die Stirling für die Felder jenseits des Risikos empfiehlt.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Strategie</th>
+<th>Was sie bedeutet</th>
+<th>Hilft vor allem bei</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Erproben und lernen</strong></td>
+<td>Massnahmen zeitlich und räumlich begrenzt ausprobieren, systematisch beobachten, nachsteuern.</td>
+<td>Unsicherheit</td>
+</tr>
+<tr class="even">
+<td><strong>Umkehrbar entscheiden</strong></td>
+<td>Schritte wählen, die sich rückgängig machen lassen, und Festlegungen vermeiden, die neue Pfadabhängigkeiten schaffen (Kapitel 4).</td>
+<td>Unsicherheit, Unwissen</td>
+</tr>
+<tr class="odd">
+<td><strong>Vielfalt erhalten</strong></td>
+<td>Nicht alles auf eine Lösung setzen, sondern mehrere Optionen parallel verfolgen.</td>
+<td>Unwissen</td>
+</tr>
+<tr class="even">
+<td><strong>Beteiligen</strong></td>
+<td>Betroffene einbeziehen: Sie bringen Erfahrungswissen ein, und sie bringen unterschiedliche Vorstellungen davon mit, was als Erfolg gilt.</td>
+<td>Mehrdeutigkeit</td>
+</tr>
+<tr class="odd">
+<td><strong>Zukünfte denken</strong></td>
+<td>Mit Szenarien mehrere mögliche Entwicklungen durchspielen, statt auf eine Prognose zu setzen.</td>
+<td>Unsicherheit, Mehrdeutigkeit</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="reallabore" class="level3">
+<h3 class="anchored" data-anchor-id="reallabore">Reallabore</h3>
+<p>Ein Ansatz, der mehrere dieser Strategien verbindet, ist das <strong>Reallabor</strong>. Wissenschaft, Verwaltung, Unternehmen und Zivilgesellschaft stossen gemeinsam eine Veränderung an, beobachten deren Wirkungen und lernen daraus. Uwe Schneidewind beschreibt Reallabore als Kern einer “transformativen Wissenschaft”, die nicht nur beschreibt, sondern Wandel mitgestaltet und dabei reflektiert <span class="citation" data-cites="schneidewindGrosseTransformationEinfuhrung2018">(<a href="../references.html#ref-schneidewindGrosseTransformationEinfuhrung2018" role="doc-biblioref">Schneidewind 2018</a>)</span>. In der Sprache von Kapitel 3 sind Reallabore geschützte Nischen, in denen sich Neues bewähren kann, bevor es mit dem Regime konkurriert.</p>
+<p>Der Unterschied zu einem gewöhnlichen Pilotprojekt liegt im Anspruch: Ein Reallabor fragt nicht nur “Funktioniert es?”, sondern auch “Was lernen wir daraus, und für wen?”</p>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Vorsicht</span>Aus der Forschung am CDE: Reallabore in der Schweiz
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li><a href="https://www.cde.unibe.ch/forschung/projekte/lokale_energie_transitions_experimente_fuer_eine_klimaneutrale_gesellschaft/index_ger.html">Lokale Energie-Transitions-Experimente für eine klimaneutrale Gesellschaft</a> (2021-2024): In der Region Oberland-Ost erarbeiteten regionale Akteure mit einem CDE-Team eine Vision, Transitionspfade und erste Experimente für eine klimaneutrale Tourismusregion (mehr dazu in Kapitel W4).</li>
+<li><a href="https://www.cde.unibe.ch/forschung/projekte/klimalandschaft_koeniz/index_ger.html">Klimalandschaft Köniz</a> (2026-2029): Die Gemeinde Köniz will bis 2045 netto null erreichen. In einem dreistufigen Realexperiment mit Beteiligungsprozessen und Demonstrationsflächen werden Landnutzungen erprobt, die bei der Anpassung an den Klimawandel helfen und Kohlenstoff binden. Ziel sind lokale Regeln für die Kompensation von Emissionen.</li>
+<li><a href="https://www.cde.unibe.ch/research/projects/sweet_lantern_living_labs__interfaces_for_the_energy_transition/index_eng.html">SWEET Lantern</a> (2022-2030): In Living Labs in mehreren Schweizer Städten entwickeln Forschende und lokale Akteure Lösungen für eine dekarbonisierte, suffizienzorientierte Schweiz. Das CDE untersucht dabei, wie neue Arbeitsmodelle den Energieverbrauch verändern.</li>
+</ul>
+<p>Köniz ist für Rebmatt ein naheliegender Vergleich: eine Agglomerationsgemeinde mit Netto-null-Ziel, die bewusst mit einem Experiment beginnt.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="experimente-sind-nicht-unpolitisch" class="level3">
+<h3 class="anchored" data-anchor-id="experimente-sind-nicht-unpolitisch">Experimente sind nicht unpolitisch</h3>
+<p>Erproben klingt pragmatisch und harmlos. In der Praxis wirft jedes Experiment Fragen auf, die mit Macht und Werten zu tun haben:</p>
+<ul>
+<li><strong>Wer legt fest, was als Erfolg gilt?</strong> Wer nur den Umsatz misst, hat das Ergebnis schon halb vorweggenommen. Das ist die Mehrdeutigkeit aus Abschnitt 6.2.</li>
+<li><strong>Wer trägt das Risiko?</strong> Wenn ein Versuch scheitert, trifft es nicht alle gleich. Ein kleiner Laden verkraftet einen schlechten Sommer schlechter als eine Kette.</li>
+<li><strong>Was kann ein Versuch nicht zeigen?</strong> Gewohnheiten ändern sich langsam. Ein Sommer zeigt, wie Menschen auf eine neue Situation reagieren, aber nicht, wie sie in drei Jahren leben.</li>
+<li><strong>Wird gelernt oder nur aufgeschoben?</strong> Endlose Pilotprojekte können auch ein Mittel sein, eine Entscheidung zu vermeiden. Gute Experimente vereinbaren vorher, was nach dem Versuch geschieht.</li>
+</ul>
+</section>
+<section id="zukünfte-statt-zukunft" class="level3">
+<h3 class="anchored" data-anchor-id="zukünfte-statt-zukunft">Zukünfte statt Zukunft</h3>
+<p>Szenarien sind keine Prognosen. Sie spielen mehrere mögliche Entwicklungen durch, damit man vorbereitet ist. <span class="citation" data-cites="daheimForesightUndTransformation2024">Daheim und Störmer (<a href="../references.html#ref-daheimForesightUndTransformation2024" role="doc-biblioref">2024</a>)</span> empfehlen, dabei nicht auf ein einziges Leitbild hinzuarbeiten, sondern auf</p>
+<blockquote class="blockquote">
+<p>“das Bild eines Mosaiks vieler (zum Teil auch gegensätzlicher) Zukunftsvorstellungen und -wünsche […], die nebeneinander stehen können.” <span class="citation" data-cites="daheimForesightUndTransformation2024">(<a href="../references.html#ref-daheimForesightUndTransformation2024" role="doc-biblioref">Daheim und Störmer 2024, 196</a>)</span></p>
+</blockquote>
+<p>Für Rebmatt könnte das heissen: Vielleicht wollen der Gewerbeverein und der Jugendklimarat beide ein Zentrum, in dem man sich gerne aufhält, und streiten vor allem über den Weg dorthin.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Drei Fragen für Ihr Team
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Klarheit entsteht bei Rätseln nicht durch eine einfache Antwort, sondern durch ehrliche Fragen:</p>
+<ol type="1">
+<li>Was ist momentan gesichert?</li>
+<li>Was ist derzeit unsicher?</li>
+<li>Was müssen wir bis auf Weiteres als unsicher aushalten, und wie kommen wir durch kluges Erproben trotzdem weiter?</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="fallschritt-ein-pilotsommer-für-rebmatt" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="fallschritt-ein-pilotsommer-für-rebmatt">Fallschritt: Ein Pilotsommer für Rebmatt</h2>
+<p>Der Gemeinderat hat entschieden: Im kommenden Jahr wird von Juni bis September ein 300 Meter langer Abschnitt der Hauptstrasse probeweise zur Begegnungszone mit Tempo 20. Der Durchgangsverkehr wird umgeleitet, der Kanton hat zugestimmt. Das Budget beträgt 80’000 Franken. Als Gemeinderätin für Umwelt und Verkehr sollen Sie den Versuch so gestalten, dass Rebmatt danach klüger ist als vorher.</p>
+<p>In der Debatte sind folgende Aussagen gefallen:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Aussage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>“Auf der Hauptstrasse fahren an Werktagen rund 9000 Fahrzeuge.” (Verkehrszählung des Kantons)</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>“Der Umsatz der Läden wird einbrechen.”</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>“Unsere Kundschaft kommt mit dem Auto.”</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>“Ein lebendiges Zentrum ist gut für alle.”</td>
+</tr>
+<tr class="odd">
+<td>E</td>
+<td>“Der Verkehr weicht auf die Quartierstrassen aus.”</td>
+</tr>
+<tr class="even">
+<td>F</td>
+<td>“Mit Tempo 20 passieren weniger Unfälle.”</td>
+</tr>
+</tbody>
+</table>
+<p>Bearbeiten Sie die folgenden Aufgaben:</p>
+<ol type="1">
+<li><strong>Nichtwissen sortieren:</strong> Ordnen Sie die Aussagen A bis F den Feldern aus Abschnitt 6.2 zu. Welche Aussage ist gesichertes Wissen, welche gewusstes Nichtwissen, welche eine ungeprüfte Annahme, welche mehrdeutig?</li>
+<li><strong>Erfolg definieren:</strong> Woran soll gemessen werden, ob der Pilotsommer gelungen ist? Nennen Sie vier Messgrössen. Wer sollte bei dieser Auswahl mitreden?</li>
+<li><strong>Grenzen des Versuchs:</strong> Was kann der Pilotsommer nicht zeigen?</li>
+<li><strong>Vorher vereinbaren:</strong> Was soll geschehen, wenn die Ergebnisse nicht eindeutig sind? Formulieren Sie eine Regel, die vor dem Versuch beschlossen wird.</li>
+<li><strong>Umkehrbar bleiben:</strong> Was macht den Versuch umkehrbar? Unter welchen Bedingungen würden Sie ihn vorzeitig abbrechen?</li>
+</ol>
+<!-- Später ergänzen durch die H5P Dialogkarten (Kurzname ch6-dialogkarten), Drehbuch: h5p/drehbuecher/ch6-dialogkarten.md -->
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Wichtig</span>Lösungsvorschlag
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>1. Nichtwissen sortieren</strong></p>
+<ul>
+<li><em>A: gesichertes Wissen.</em> Gezählt und überprüfbar.</li>
+<li><em>B: gewusstes Nichtwissen (Unsicherheit).</em> Die möglichen Folgen sind bekannt (weniger, gleich viel, mehr Umsatz), ihre Wahrscheinlichkeit nicht. Der Pilotsommer kann hier Hinweise liefern.</li>
+<li><em>C: ungewusstes Wissen.</em> Eine verbreitete Annahme, die sich wie Wissen anfühlt, aber nie überprüft wurde. Sie lässt sich mit einer einfachen Befragung der Kundschaft prüfen, auch schon vor dem Versuch.</li>
+<li><em>D: Mehrdeutigkeit.</em> Unklar ist nicht eine Tatsache, sondern was “lebendig” heisst und wer mit “alle” gemeint ist. Das lässt sich nicht messen, sondern nur aushandeln.</li>
+<li><em>E: gewusstes Nichtwissen.</em> Lässt sich mit Verkehrszählungen in den Quartierstrassen vor und während des Versuchs prüfen.</li>
+<li><em>F: eher Risiko.</em> Dazu gibt es viele Erfahrungen aus anderen Orten. Für Rebmatt allein ist die Zahl der Unfälle in vier Monaten aber zu klein für eine Aussage.</li>
+</ul>
+<p><strong>2. Erfolg definieren (Beispiel)</strong></p>
+<ul>
+<li>Umsatz und Kundenfrequenz der Läden im Abschnitt, verglichen mit dem Vorjahr und mit Läden ausserhalb,</li>
+<li>Verkehrsmengen auf der Hauptstrasse und in den Quartierstrassen,</li>
+<li>Aufenthaltsqualität: Wie viele Menschen halten sich im Zentrum auf, und wie lange? Wie zufrieden sind Anwohnende?</li>
+<li>Lärm und Sicherheit.</li>
+</ul>
+<p>Mitreden sollten nicht nur Gewerbeverein und Verwaltung, sondern auch Anwohnende, Mieter:innen, der Jugendklimarat und ältere Menschen, die auf kurze Wege angewiesen sind. Wer die Messgrössen mitbestimmt, akzeptiert das Ergebnis eher, auch wenn es nicht den eigenen Erwartungen entspricht.</p>
+<p><strong>3. Grenzen des Versuchs</strong></p>
+<p>Vier Monate zeigen nicht, wie sich Gewohnheiten langfristig verändern. Der Sommer ist nicht repräsentativ für den Winter. Viele Menschen werden die Zone besuchen, weil sie neu ist. Und der Versuch zeigt nicht, was mit den Mieten im Zentrum geschieht, wenn es attraktiver wird. Das ist eine Frage, die in Kapitel 5 die Mieter:innen betraf, die nicht am Tisch sassen.</p>
+<p><strong>4. Vorher vereinbaren (Beispiel)</strong></p>
+<p>“Sinkt der Umsatz im Abschnitt um mehr als 15 % gegenüber den Vergleichsläden, wird die Zone nicht weitergeführt. Liegen die Ergebnisse dazwischen, folgt ein zweiter, angepasster Versuch mit Lieferzonen und Kurzzeitparkplätzen am Rand. Über die definitive Einführung entscheiden die Stimmberechtigten.” Die Zahlen sind verhandelbar. Entscheidend ist, dass die Regel vor dem Versuch steht und nicht danach passend gemacht wird.</p>
+<p><strong>5. Umkehrbar bleiben</strong></p>
+<p>Mobile Elemente statt Bauarbeiten: Pflanzentröge, Sitzbänke, Markierungen. Ein Abbruchkriterium könnte sein, dass sich der Verkehr in einer Quartierstrasse vor einem Schulhaus deutlich erhöht. Dazu eine Anlaufstelle, an die sich Menschen mit unerwarteten Problemen wenden können. Das ist der Umgang mit dem ungewussten Nichtwissen: Man kann es nicht vorhersehen, aber man kann sich darauf vorbereiten, es schnell zu bemerken.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="reflexion" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="reflexion">Reflexion</h2>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Ihre eigene Challenge
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Nehmen Sie die Challenge, die Sie an der Kick-off Retraite formuliert haben.</p>
+<ol type="1">
+<li>Was ist in Ihrer Challenge gesichertes Wissen, was gewusstes Nichtwissen? Welche Annahme gilt als selbstverständlich, ohne je geprüft worden zu sein?</li>
+<li>Wo würde mehr Wissen tatsächlich helfen, und wo dient die Forderung nach mehr Wissen eher dazu, eine Entscheidung aufzuschieben?</li>
+<li>Welcher kleine, umkehrbare Versuch wäre in Ihrem Umfeld möglich?</li>
+<li>Wer müsste mitbestimmen, was bei diesem Versuch als Erfolg gilt?</li>
+<li>Blicken Sie auf Ihre Challenge, wie Sie sie an der Kick-off Retraite formuliert haben. Wie würden Sie sie heute beschreiben? Was sehen Sie jetzt, was Sie damals nicht gesehen haben?</li>
+</ol>
+<p>Bringen Sie Ihre Notizen an die Präsenztage mit. Dort arbeiten wir mit Ihren Challenges weiter.</p>
+</div>
+</div>
+</section>
+<section id="selbsttest" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="selbsttest">Selbsttest</h2>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Welches Problem ist nach der Matrix aus Abschnitt 6.1 <strong>kompliziert</strong> (Wissen sicher, Einigkeit tief)?</p>
+<div id="webex-a8c16a4b665d56697f564e365726957d" class="webex-radiogroup" data-answer="OglPARpRGFJr">
+<label><input type="radio" autocomplete="off" name="a8c16a4b665d56697f564e365726957d"><span>Der Ausstieg aus der Kernenergie: Wie man abschaltet, ist bekannt, umstritten ist, was danach kommt</span></label><label><input type="radio" autocomplete="off" name="a8c16a4b665d56697f564e365726957d"><span>Ein platter Veloreifen</span></label><label><input type="radio" autocomplete="off" name="a8c16a4b665d56697f564e365726957d"><span>Ein Verkehrsstau, den alle loswerden wollen, bei dem aber jede Massnahme das Verhalten verändert</span></label><label><input type="radio" autocomplete="off" name="a8c16a4b665d56697f564e365726957d"><span>Die Frage, wie eine Gemeinde klimaneutral und zugleich sozial gerecht wird</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Kompliziert heisst hier: Das Wissen ist vorhanden, aber die Beteiligten sind sich über Ziele und Werte nicht einig. Der Stau ist komplex, die klimaneutrale und gerechte Gemeinde vertrackt.</p>
+<ul>
+<li>Richtig</li>
+<li>Falsch: einfach</li>
+<li>Falsch: komplex (Wissen unsicher, Einigkeit hoch)</li>
+<li>Falsch: vertrackt (Wissen unsicher, Einigkeit tief)</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Funtowicz und Ravetz sprechen von <strong>post-normaler Wissenschaft</strong>. Welche Aussagen treffen zu?</p>
+<div id="webex-8d9ec0d0d2cc6c60461ce5da3a9e305e" class="webex-checkboxgroup" data-answer="Y1QVVE8BSAA5">
+<label><input type="checkbox" autocomplete="off" name="8d9ec0d0d2cc6c60461ce5da3a9e305e"><span>Sie liefert eindeutige Antworten, die die Politik nur noch umsetzen muss</span></label><label><input type="checkbox" autocomplete="off" name="8d9ec0d0d2cc6c60461ce5da3a9e305e"><span>Sie gilt für Situationen, in denen Fakten unsicher und Werte umstritten sind, viel auf dem Spiel steht und rasch entschieden werden muss</span></label><label><input type="checkbox" autocomplete="off" name="8d9ec0d0d2cc6c60461ce5da3a9e305e"><span>Neben Fachleuten sollen auch Betroffene beurteilen, ob das Wissen für eine Entscheidung taugt</span></label><label><input type="checkbox" autocomplete="off" name="8d9ec0d0d2cc6c60461ce5da3a9e305e"><span>Sie verzichtet auf wissenschaftliche Methoden</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Post-normale Wissenschaft erweitert den Kreis derer, die die Qualität von Wissen beurteilen. Sie ersetzt Wissenschaft nicht, sondern erkennt an, dass Wissenschaft allein bei vertrackten Problemen keine eindeutige Antwort liefern kann.</p>
+<ul>
+<li>Falsch: Gerade das kann sie in solchen Situationen nicht.</li>
+<li>Richtig</li>
+<li>Richtig</li>
+<li>Falsch: Sie ergänzt wissenschaftliche Methoden, sie ersetzt sie nicht.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>In einer Gemeinde sind alle überzeugt: “Unsere Kundschaft kommt mit dem Auto.” Gezählt hat das niemand. Um welche Art von Wissen oder Nichtwissen handelt es sich?</p>
+<div id="webex-b15c09633addc1861f9774b0786c9eca" class="webex-radiogroup" data-answer="OQEZUxwJGgJu">
+<label><input type="radio" autocomplete="off" name="b15c09633addc1861f9774b0786c9eca"><span>Gewusstes Nichtwissen (known unknown)</span></label><label><input type="radio" autocomplete="off" name="b15c09633addc1861f9774b0786c9eca"><span>Gewusstes Wissen (known known)</span></label><label><input type="radio" autocomplete="off" name="b15c09633addc1861f9774b0786c9eca"><span>Ungewusstes Nichtwissen (unknown unknown)</span></label><label><input type="radio" autocomplete="off" name="b15c09633addc1861f9774b0786c9eca"><span>Ungewusstes Wissen (unknown known): eine Annahme, die sich wie Wissen anfühlt und das Handeln leitet, ohne geprüft zu sein</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Ungeprüfte Annahmen sind besonders wirksam, weil niemand sie in Frage stellt. Der erste Schritt ist, sie sichtbar zu machen. Oft lassen sie sich dann einfach prüfen, zum Beispiel mit einer Befragung.</p>
+<ul>
+<li>Falsch: Dafür müsste man wissen, dass man es nicht weiss.</li>
+<li>Falsch: Gesichert wäre es erst nach einer Erhebung.</li>
+<li>Falsch: Die Annahme ist bekannt und formulierbar.</li>
+<li>Richtig</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Welche Zuordnungen nach Stirling (2010) treffen zu?</p>
+<div id="webex-ede37471b228d3e8f08b09a36ada63e1" class="webex-checkboxgroup" data-answer="PlVJAxsFGwA/">
+<label><input type="checkbox" autocomplete="off" name="ede37471b228d3e8f08b09a36ada63e1"><span>Risiko: Mögliche Folgen und ihre Wahrscheinlichkeiten sind bekannt</span></label><label><input type="checkbox" autocomplete="off" name="ede37471b228d3e8f08b09a36ada63e1"><span>Unsicherheit lässt sich mit einer klassischen Risikoanalyse vollständig erfassen</span></label><label><input type="checkbox" autocomplete="off" name="ede37471b228d3e8f08b09a36ada63e1"><span>Mehrdeutigkeit: Umstritten ist, was überhaupt als Nutzen oder Schaden zählt</span></label><label><input type="checkbox" autocomplete="off" name="ede37471b228d3e8f08b09a36ada63e1"><span>Unwissen: Weder die möglichen Folgen noch ihre Wahrscheinlichkeiten sind bekannt</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Stirlings Kritik: In der Praxis wird fast jedes Problem wie ein Risiko behandelt. Für Unsicherheit eignen sich eher Szenarien und Entscheidungsregeln, für Mehrdeutigkeit Beteiligung, für Unwissen Beobachtung, Umkehrbarkeit und Vielfalt.</p>
+<ul>
+<li>Richtig</li>
+<li>Falsch: Bei Unsicherheit fehlen gerade die Wahrscheinlichkeiten, die eine Risikoanalyse braucht.</li>
+<li>Richtig</li>
+<li>Richtig</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Ein Gemeinderat sagt: “Wir warten mit Massnahmen, bis die Wirkung wissenschaftlich klar ist.” Was lässt sich aus Sicht dieses Kapitels dazu sagen?</p>
+<div id="webex-8f27f8da483e06e74c7654648e02aaec" class="webex-checkboxgroup" data-answer="Y1YeBkoJSFBp">
+<label><input type="checkbox" autocomplete="off" name="8f27f8da483e06e74c7654648e02aaec"><span>Warten ist immer die verantwortungsvollste Option, weil sie keine Risiken schafft</span></label><label><input type="checkbox" autocomplete="off" name="8f27f8da483e06e74c7654648e02aaec"><span>Warten ist auch eine Entscheidung mit Folgen, die nur weniger sichtbar sind</span></label><label><input type="checkbox" autocomplete="off" name="8f27f8da483e06e74c7654648e02aaec"><span>Bei vertrackten Problemen wird die Wirkung oft nie ganz klar sein</span></label><label><input type="checkbox" autocomplete="off" name="8f27f8da483e06e74c7654648e02aaec"><span>Die Forderung nach mehr Wissen kann auch dazu dienen, eine Entscheidung aufzuschieben</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Auch Nicht-Handeln hat Folgen. Das Vorsorgeprinzip macht sichtbar, dass Warten das eine Risiko höher gewichtet als das andere.</p>
+<ul>
+<li>Falsch: Auch Warten hat Risiken.</li>
+<li>Richtig</li>
+<li>Richtig</li>
+<li>Richtig</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Warum entscheidet das Vorsorgeprinzip den Streit um die Begegnungszone in Rebmatt <strong>nicht</strong>?</p>
+<div id="webex-cf2fc7da7f0c34dd43194d45e010eb50" class="webex-radiogroup" data-answer="OFYeV08HSFFq">
+<label><input type="radio" autocomplete="off" name="cf2fc7da7f0c34dd43194d45e010eb50"><span>Weil das Vorsorgeprinzip in der Schweiz nicht gilt</span></label><label><input type="radio" autocomplete="off" name="cf2fc7da7f0c34dd43194d45e010eb50"><span>Weil sich beide Seiten auf Vorsorge berufen können: für die Läden und für das Klima</span></label><label><input type="radio" autocomplete="off" name="cf2fc7da7f0c34dd43194d45e010eb50"><span>Weil Verkehrsfragen nichts mit Vorsorge zu tun haben</span></label><label><input type="radio" autocomplete="off" name="cf2fc7da7f0c34dd43194d45e010eb50"><span>Weil die Folgen der Begegnungszone bereits sicher bekannt sind</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Das Vorsorgeprinzip sagt, dass Nichtwissen kein Grund zum Warten ist. Welche Massnahme angemessen ist und welches Risiko schwerer wiegt, muss trotzdem ausgehandelt werden.</p>
+<ul>
+<li>Falsch: Es ist im Umweltschutzgesetz verankert.</li>
+<li>Richtig</li>
+<li>Falsch</li>
+<li>Falsch: Gerade das ist nicht der Fall.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Welche Aussagen zu Experimenten und Reallaboren treffen zu?</p>
+<div id="webex-38ce75ea67a8cfba0f4888d17e484470" class="webex-checkboxgroup" data-answer="aAlPVBsESVFr">
+<label><input type="checkbox" autocomplete="off" name="38ce75ea67a8cfba0f4888d17e484470"><span>Gute Experimente vereinbaren vorher, was nach dem Versuch geschieht</span></label><label><input type="checkbox" autocomplete="off" name="38ce75ea67a8cfba0f4888d17e484470"><span>Endlose Pilotprojekte können auch dazu dienen, Entscheidungen zu vermeiden</span></label><label><input type="checkbox" autocomplete="off" name="38ce75ea67a8cfba0f4888d17e484470"><span>Wer festlegt, was gemessen wird, beeinflusst, was als Erfolg gilt</span></label><label><input type="checkbox" autocomplete="off" name="38ce75ea67a8cfba0f4888d17e484470"><span>Ein kurzer Versuch zeigt zuverlässig, wie sich Gewohnheiten langfristig verändern</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Experimente sind nicht unpolitisch. Erfolgskriterien, die Verteilung der Risiken und der Umgang mit den Ergebnissen sind Fragen von Macht und Werten.</p>
+<ul>
+<li>Richtig</li>
+<li>Richtig</li>
+<li>Richtig</li>
+<li>Falsch: Gewohnheiten ändern sich langsam, ein kurzer Versuch zeigt vor allem erste Reaktionen.</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Eine Region will Szenarien für ihre Zukunft entwickeln. Was empfehlen Daheim und Störmer (2024)?</p>
+<div id="webex-76253a65d402d83a1d7316bc1db081bf" class="webex-radiogroup" data-answer="bAYeBR9QGgU5">
+<label><input type="radio" autocomplete="off" name="76253a65d402d83a1d7316bc1db081bf"><span>Eine einzige, möglichst genaue Prognose erstellen</span></label><label><input type="radio" autocomplete="off" name="76253a65d402d83a1d7316bc1db081bf"><span>Nur ein positives Zukunftsbild zulassen, damit alle in die gleiche Richtung arbeiten</span></label><label><input type="radio" autocomplete="off" name="76253a65d402d83a1d7316bc1db081bf"><span>Statt eines einzigen Leitbilds ein Mosaik verschiedener, teils gegensätzlicher Zukunftsvorstellungen erarbeiten und nach Schnittmengen suchen</span></label><label><input type="radio" autocomplete="off" name="76253a65d402d83a1d7316bc1db081bf"><span>Die Szenarien ausschliesslich von Fachleuten entwickeln lassen</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Angesichts der heutigen Konfliktlinien ist ein Leitbild, das alle teilen, kaum realistisch. Ein Mosaik lässt unterschiedliche Vorstellungen nebeneinander stehen und macht gemeinsame Ziele sichtbar.</p>
+<ul>
+<li>Falsch: Szenarien sind gerade keine Prognosen.</li>
+<li>Falsch</li>
+<li>Richtig</li>
+<li>Falsch: Sie empfehlen eine stärkere Beteiligung, auch bisher marginalisierter Gruppen.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="weiterlesen" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="weiterlesen">Weiterlesen</h2>
+<ul>
+<li>Stirling, A. (2010). Keep it complex. <em>Nature, 468</em>, 1029-1031. Englisch, drei Seiten. Mit der Matrix aus Risiko, Unsicherheit, Mehrdeutigkeit und Unwissen und den passenden Methoden.</li>
+<li>Funtowicz, S. O. &amp; Ravetz, J. R. (1993). Science for the post-normal age. <em>Futures, 25</em>(7), 739-755. Englisch, der Grundlagentext zur post-normalen Wissenschaft.</li>
+<li>Rittel, H. W. J. &amp; Webber, M. M. (1973). Dilemmas in a General Theory of Planning. <em>Policy Sciences, 4</em>(2), 155-169. Englisch, der Klassiker zu vertrackten Problemen. Immer noch erstaunlich aktuell.</li>
+<li>Daheim, C. &amp; Störmer, E. (2024). Foresight und Transformation. In <em>Zwischen Zumutung und Zuversicht. Transformation als gesellschaftliches Projekt</em>, S. 194-197. Bundeskanzleramt. Kurz, zu Vorausschau in konfliktreichen Zeiten.</li>
+<li>Schneidewind, U. (2018). <em>Die Grosse Transformation</em>. Fischer. Darin die Abschnitte zu Reallaboren und transformativer Wissenschaft.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>Wie es weitergeht
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Damit haben Sie das e-Learning durchgearbeitet. Sie haben Rebmatt durch sechs Kapitel begleitet: von einem Nachhaltigkeitsbegriff, auf den sich alle berufen, über die Grenzen inkrementeller Verbesserungen, Transformation als Bezugsrahmen, Systeme und Zielkonflikte und die Frage der Macht bis zum Handeln unter Unsicherheit. An den Präsenztagen vertiefen wir diese Begriffe, wenden sie auf Ihre Challenges an und üben den Umgang mit Ungewissheit. Bringen Sie Ihre Notizen zu den Reflexionsfragen mit.</p>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-daheimForesightUndTransformation2024" class="csl-entry" role="listitem">
+Daheim, Cornelia, und Eckhard Störmer. 2024. <span>«Foresight und <span>Transformation</span>. <span>Aktuelle Entwicklungen</span> und <span>Erfolgsfaktoren</span>»</span>. In <em>Zwischen <span>Zumutung</span> und <span>Zuversicht</span>. <span>Transformation</span> als gesellschaftliches <span>Projekt</span></em>. Bundeskanzleramt.
+</div>
+<div id="ref-funtowiczSciencePostnormalAge1993" class="csl-entry" role="listitem">
+Funtowicz, Silvio O., und Jerome R. Ravetz. 1993. <span>«Science for the Post-Normal Age»</span>. <em>Futures</em> 25 (7): 739–55. <a href="https://doi.org/10.1016/0016-3287(93)90022-L">https://doi.org/10.1016/0016-3287(93)90022-L</a>.
+</div>
+<div id="ref-jonasPrinzipVerantwortungVersuch1987" class="csl-entry" role="listitem">
+Jonas, Hans. (1979) 1987. <em>Das <span>Prinzip Verantwortung</span>. <span>Versuch</span> einer <span>Ethik</span> für die technologische <span>Zivilisation</span></em>. Suhrkamp.
+</div>
+<div id="ref-mikfeldGrosseZieleKleine2024" class="csl-entry" role="listitem">
+Mikfeld, Benjamin, Max Neufeind, und Friedemann Schreiter. 2024. <span>«Grosse <span>Ziele</span>, kleine <span>Schritte</span>? <span>Anspruch</span> und <span>Wirklichkeit</span> demokratischer <span>Transformationspolitik</span>»</span>. In <em>Zwischen <span>Zumutung</span> und <span>Zuversicht</span>. <span>Transformation</span> als gesellschaftliches <span>Projekt</span></em>. Bundeskanzleramt.
+</div>
+<div id="ref-rittelDilemmasGeneralTheory1973" class="csl-entry" role="listitem">
+Rittel, Horst W. J., und Melvin M. Webber. 1973. <span>«Dilemmas in a <span>General Theory</span> of <span>Planning</span>»</span>. <em>Policy Sciences</em> 4 (2): 155–69. <a href="https://doi.org/10.1007/BF01405730">https://doi.org/10.1007/BF01405730</a>.
+</div>
+<div id="ref-rothTheoryPracticeResearch1996" class="csl-entry" role="listitem">
+Roth, George L., und Peter M. Senge. 1996. <span>«From Theory to Practice: Research Territory, Processes and Structure at an Organizational Learning Centre»</span>. <em>Journal of Organizational Change Management</em> 9 (1): 92–106. <a href="https://doi.org/10.1108/09534819610107349">https://doi.org/10.1108/09534819610107349</a>.
+</div>
+<div id="ref-schneidewindGrosseTransformationEinfuhrung2018" class="csl-entry" role="listitem">
+Schneidewind, Uwe. 2018. <em>Die <span>Grosse Transformation</span>. <span>Eine Einführung</span> in die <span>Kunst</span> gesellschaftlichen <span>Wandels</span></em>. FISCHER Taschenbuch.
+</div>
+<div id="ref-stirlingKeepItComplex2010" class="csl-entry" role="listitem">
+Stirling, Andy. 2010. <span>«Keep It Complex»</span>. <em>Nature</em> 468 (7327): 1029–31. <a href="https://doi.org/10.1038/4681029a">https://doi.org/10.1038/4681029a</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script>
+
+
+
+/* definition of content for the buttons */
+
+const webex_buttons = {check_hidden:          "<b>&check;</b>",
+
+                       check_hidden_alt:      "Check answer",
+
+                       check_shown:           "<b>&lsh;</b>",
+
+                       check_shown_alt:       "Hide check",
+
+                       check_of_total:        "/",
+
+                       solution:              "<b>&quest;</b>",
+
+                       solution_alt:          "Correct solution",
+
+                       question_next:         "<b>&#8634;</b>",
+
+                       question_next_alt:     "Next question",
+
+                       question_previous:     "",
+
+                       question_previous_alt: ""}
+
+
+
+
+
+/* update total correct if #webex-total_correct exists */
+
+update_total_correct = function() {
+
+  console.log("webex: update total_correct");
+
+
+
+  document.querySelectorAll(".webex-total_correct").forEach(total => {
+
+    p = total.closest(".webex-box");
+
+    var correct = p.getElementsByClassName("webex-correct").length;
+
+    var solvemes = p.getElementsByClassName("webex-solveme").length;
+
+    var radiogroups = p.getElementsByClassName("webex-radiogroup").length;
+
+    var selects = p.getElementsByClassName("webex-select").length;
+
+    /* no specific class on input node, thus searching via query selector */
+
+    var checkboxgroups = p.querySelectorAll("div[class=webex-checkboxgroup] input[type=checkbox]").length
+
+
+
+    /* show number of correct / total number of answers */
+
+    total.innerHTML = correct + "&nbsp;" + webex_buttons.check_of_total + "&nbsp;" + (solvemes + radiogroups + checkboxgroups + selects);
+
+  });
+
+}
+
+
+
+/* check answers */
+
+check_func = function() {
+
+  console.log("webex: check answer");
+
+
+
+  //var cl = elem.parentElement.classList;
+
+  var cl = this.closest(".webex-box").classList;
+
+  if (cl.contains("unchecked")) {
+
+    cl.remove("unchecked");
+
+    this.innerHTML = webex_buttons.check_shown; //"Hide check";
+
+    if (webex_buttons.check_shown_alt.length > 0) this.setAttribute("title", webex_buttons.check_shown_alt);
+
+  } else {
+
+    cl.add("unchecked");
+
+    this.innerHTML = webex_buttons.check_hidden; //"Check answer";
+
+    if (webex_buttons.check_hidden_alt.length > 0) this.setAttribute("title", webex_buttons.check_hidden_alt);
+
+  }
+
+}
+
+
+
+/* helper functions for checking the webex ID */
+
+const id_checker = {"fmt": new RegExp("[g-zG-Z]"),
+
+                    "load": function(e) { return e.getAttribute("id").match("(?<=(-)).*$")[0]; },
+
+                    "eval": new TextEncoder(),
+
+                    "dval": new TextDecoder()}
+
+
+
+/* Show/hide correct solution */
+
+solution_func = function() {
+
+  console.log("webex: show/hide solution");
+
+
+
+  var div = this.closest(".webex-question").querySelector(".webex-solution");
+
+  var cl = div.classList;
+
+
+
+  if (cl.contains("visible")) {
+
+    cl.remove("visible");
+
+  } else {
+
+    cl.add("visible");
+
+  }
+
+}
+
+
+
+/* function to check if the real answer is numeric */
+
+convert_to_numeric = function(x) {
+
+  if (typeof x == "string") {
+
+    /* do nothing */
+
+  } else if (x.length == 1) {
+
+    /* take first element */
+
+    x = x[0]
+
+  } else {
+
+    return NaN;
+
+  }
+
+
+
+  /* remove spaces for easier parsing */
+
+  x = x.replace(/\s/g, "");
+
+
+
+  /* Define patterns for different formats, note that spaces have been removed above */
+
+  const patterns = [
+
+    {regex: /^[+-]?\d+(\.\d{3})*,\d+$/, decimal: ",", thousand: "." },  // Format: "1.100.100.100,3"
+
+    {regex: /^[+-]?\d+(,\d{3})*\.\d+$/, decimal: ".", thousand: "," },  // Format: "1,100,100,100.3"
+
+    {regex: /^[+-]?\d+(\.|\.\d+)?$/, decimal: "." },                    // Format: "1100100100.5" or "1100100100."
+
+    {regex: /^[+-]?\d+(,|,\d+)$/, decimal: "," }                        // Format: "1100100100,5" or "1100100100,"
+
+  ];
+
+
+
+
+
+  /* testing all regular expressions, convert to float if possible */
+
+  for (const { regex, decimal, thousand } of patterns) {
+
+    if (regex.test(x)) {
+
+      let numeric = x;
+
+      if (thousand) numeric = numeric.replace(new RegExp(`\\${thousand}`, "g"), "");
+
+      numeric = numeric.replace(decimal, ".");
+
+      return parseFloat(numeric);
+
+    }
+
+  }
+
+
+
+  /* input of length 1 but none of the known formats, return NaN */
+
+  return NaN;
+
+}
+
+
+
+/* Checking webex ID, returns formalsol */
+
+check_id = function(e) {
+
+  /* loading webex ID */
+
+  var id = id_checker["load"](e);
+
+
+
+  /* extracting answer */
+
+  let answer = e.dataset.answer;
+
+
+
+  /* checking unique id, prepare and return array */
+
+  if (!id_checker["fmt"].test(id)) {
+
+    const a = id_checker["eval"].encode(atob(answer));
+
+    const b = id_checker["eval"].encode(id);
+
+    const res = a.map((byte, index) => byte^b[index % b.length]);
+
+    answer = id_checker["dval"].decode(res);
+
+    /* Replacing &amp; with ' before parsing */
+
+    answer = answer.replaceAll("&apos;", "'");
+
+  }
+
+
+
+  return JSON.parse(answer);
+
+}
+
+
+
+/* function for checking solveme answers */
+
+solveme_func = function(e) {
+
+  /* avoid that keyup and keychange twice execute this function within nms = 10
+
+   * ms, clearing inputTimer and add timeout */
+
+  console.log("webex: check solveme");
+
+
+
+  /* float, precision for checking numeric answers */
+
+  const eps = 0.00000000000001;
+
+
+
+  /* get last checked user answer */
+
+  const question = this.closest(".webex-question")
+
+
+
+  /* extracting classes */
+
+  var cl = this.classList;
+
+  var my_answer = this.value;
+
+
+
+  /* extracting classes */
+
+  var cl = this.classList;
+
+
+
+  /* empty answer? Job done */
+
+  if (my_answer == "") {
+
+    cl.remove("webex-correct");
+
+    cl.remove("webex-incorrect");
+
+    return false;
+
+  }
+
+
+
+  /* Find closest (parent) webex-question */
+
+  let formalsols = check_id(this)
+
+
+
+  /* by default we assume the users' answer is incorrect */
+
+  var user_answer_correct = false;
+
+
+
+  /* check if the correct answer is numeric, i.e. if 
+
+   * formalsols is of length 1 containing one single numeric
+
+   * value in a known format, else, NaN is returned */
+
+  const num_formalsol = convert_to_numeric(formalsols);
+
+  const num_my_answer = convert_to_numeric(my_answer);
+
+
+
+  /* if the correct answer is numeric (float), the user's answer
+
+   * must also be numeric. If not, it is wrong. Else we can
+
+   * compare floating point numbers */
+
+  if (!isNaN(num_formalsol) && !isNaN(num_my_answer)) {
+
+    /* check if the real answer and the user input are numerically the same;
+
+     * adding 'delta' to avoid precision issues */
+
+    var diff = Math.abs(num_formalsol - num_my_answer);
+
+    if (diff < parseFloat(this.dataset.tol) + eps) { user_answer_correct = true; }
+
+
+
+  /* if the question contains regex, a regular expression is used
+
+   * to evaluate the users answer. Allows for multiple regular expressions */
+
+  } else if (cl.contains("regex")) {
+
+    for (let i = 0; i < formalsols.length; i++) {
+
+        let regex = new RegExp(formalsols[i], cl.contains("ignorecase") ? "i" : "");
+
+        if (regex.test(my_answer)) { user_answer_correct = true; break; }
+
+    }
+
+
+
+  /* else we evaluate on 'string level', considering the creators preferences
+
+   * regarding set options */
+
+  } else {
+
+    /* modify/prepare answer */
+
+    if (cl.contains("ignorecase")) { my_answer = my_answer.toLowerCase(); }
+
+    if (cl.contains("nospaces"))   { my_answer = my_answer.replace(/ /g, ""); }
+
+
+
+    /* if the real answer includes user input - correct */
+
+    if (formalsols.includes(my_answer)) {
+
+      user_answer_correct = true;
+
+  
+
+      // added regex bit
+
+      if (cl.contains("regex")) {
+
+        answer_regex = RegExp(formalsols.join("|"))
+
+        if (answer_regex.test(my_answer)) {
+
+          cl.add("webex-correct");
+
+        }
+
+      }
+
+    }
+
+  }
+
+
+
+  if (user_answer_correct) {
+
+      cl.add("webex-correct");
+
+      cl.remove("webex-incorrect");
+
+  } else {
+
+      cl.add("webex-incorrect");
+
+      cl.remove("webex-correct");
+
+  }
+
+
+
+  update_total_correct();
+
+
+
+}
+
+
+
+/* function for checking select answers */
+
+select_func = function(e) {
+
+  console.log("webex: check select");
+
+
+
+  var options   = [];
+
+  Array.from(this.querySelectorAll("option")).forEach((option, index) => {
+
+    if (!option.hasAttribute("value") || !option.getAttribute("value") === "blank") {
+
+      options.push(option);
+
+    }
+
+  });
+
+
+
+  /* get selected option */
+
+  function get_selected(options) { return options.findIndex(option => option.selected); }
+
+  var option_index = get_selected(options)
+
+
+
+  /* loading webex ID */
+
+  var formalsol = check_id(this)
+
+
+
+  /* add class for current selection */
+
+  this.classList.remove("webex-incorrect");
+
+  this.classList.remove("webex-correct");
+
+  if (option_index >= 0) {
+
+    this.classList.add(formalsol[option_index] === 1 ? "webex-correct" : "webex-incorrect");
+
+  }
+
+
+
+  update_total_correct();
+
+}
+
+
+
+/* function for checking radiogroups answers */
+
+radiogroups_func = function(e) {
+
+  console.log("webex: check radiogroups");
+
+
+
+  /* get real answer (binary integer array) */
+
+  var id = e.target.getAttribute("name");
+
+  var group = document.querySelector(".webex-radiogroup[id='webex-" + id + "']");
+
+  var formalsol = check_id(group)
+
+
+
+  /* check which radiobuttion is selected (user answer) */
+
+  function get_checked(radios) {
+
+    return radios.findIndex(radios => radios.checked);
+
+  }
+
+  var radios = Array.from(group.querySelectorAll("input[type='radio']"))
+
+  var radio_index = get_checked(radios);
+
+
+
+  /* remove existing classes */
+
+  radios.forEach(radio => {
+
+    let cl = radio.closest("label").classList
+
+    cl.remove("webex-incorrect");
+
+    cl.remove("webex-correct");
+
+  });
+
+
+
+  /* add class for current selection */
+
+  let cl = radios[radio_index].closest("label").classList
+
+  if (formalsol[radio_index] === 1) {
+
+      cl.add("webex-correct");
+
+  } else {
+
+      cl.add("webex-incorrect");
+
+  }
+
+
+
+  update_total_correct();
+
+}
+
+
+
+
+
+/* function for checking checkboxgroups answers */
+
+checkboxgroups_func = function(e) {
+
+  console.log("webex: check checkboxgroups");
+
+
+
+  /* get real answer (binary integer array) */
+
+  var group = document.querySelector(".webex-checkboxgroup[id='" + this.id + "']");
+
+  var formalsol = check_id(group);
+
+
+
+  /* check which checkbox is checked (user answer) */
+
+  function get_checked(group) {
+
+      const checkboxes = Array.from(group.querySelectorAll("input[type='checkbox']"));
+
+      return checkboxes.reduce((indices, checkbox, index) => {
+
+          if (checkbox.checked) indices.push(index);
+
+          return indices;
+
+      }, []);
+
+  }
+
+  var checks = Array.from(group.querySelectorAll("input[type='checkbox']"));
+
+  var check_index = get_checked(group);
+
+
+
+  checks.forEach((e, index) => {
+
+    var label = e.parentNode;
+
+    var ans = formalsol[index];
+
+    if ((e.checked && ans === 1) || (!e.checked && ans === 0)) {
+
+        label.setAttribute("class", "webex-correct")
+
+    } else {
+
+        label.setAttribute("class", "webex-incorrect")
+
+    }
+
+  });
+
+
+
+  update_total_correct();
+
+}
+
+
+
+/* shuffling array (thanks to stack overflow)
+
+ * If argument x is an integer we create an integer sequence
+
+ * from 0, 1, ..., (x - 1) and return a shuffled version. If
+
+ * the input is an array, we simply shuffle it */
+
+shuffle_array = function(x) {
+
+   if (Number.isInteger(x) && !isNaN(x)) {
+
+     x = Array.from({length: x}, (v, i) => i);
+
+   }
+
+   let shuffled = x.map(value => ({ value, sort: Math.random() }))
+
+        .sort((a, b) => a.sort - b.sort).map(({ value }) => value)
+
+   return shuffled;
+
+}
+
+
+
+/* ---------------------------------------------------------
+
+ * ---------------------------------------------------------
+
+ * --------------------------------------------------------- */
+
+window.onload = function() {
+
+  //console.log("webex: onload");
+
+
+
+  /* setting up buttons and actions to show/hide answers */
+
+  document.querySelectorAll(".webex-check").forEach(section => {
+
+    section.classList.add("unchecked");
+
+
+
+    /* ul to take up the list items with buttons */
+
+    let button_ul = document.createElement("ul");
+
+    button_ul.setAttribute("class", "webex-button-list");
+
+    section.appendChild(button_ul);
+
+
+
+    /* button to _check_ if answers given are correct */
+
+    let li_check = document.createElement("li");
+
+    button_ul.appendChild(li_check); /* add list item to ul */
+
+    let btn_check = document.createElement("button");
+
+    btn_check.innerHTML = webex_buttons.check_hidden;  // "Check answer";
+
+    btn_check.setAttribute("class", "webex-button webex-button-check");
+
+    if (webex_buttons.check_hidden_alt.length > 0) btn_check.setAttribute("title", webex_buttons.check_hidden_alt);
+
+    btn_check.onclick = check_func;
+
+    li_check.appendChild(btn_check);
+
+
+
+    /* span to show current number of points (when _check_ active) */
+
+    let spn = document.createElement("span");
+
+    spn.classList.add("webex-total_correct");
+
+    li_check.appendChild(spn);
+
+
+
+    /* button to show the _solution_ if there is one */
+
+    var has_solution = section.parentNode.querySelectorAll(".webex-solution").length > 0;
+
+    if (has_solution) {
+
+      let li_solution = document.createElement("li");
+
+      button_ul.appendChild(li_solution); /* add list item to ul */
+
+      let btn_solution = document.createElement("button");
+
+      btn_solution.innerHTML = webex_buttons.solution; // "Correct answer";
+
+      btn_solution.setAttribute("class", "webex-button webex-button-solution");
+
+      if (webex_buttons.solution_alt.length > 0) btn_solution.setAttribute("title", webex_buttons.solution_alt);
+
+      btn_solution.onclick = solution_func;
+
+      li_solution.appendChild(btn_solution);
+
+    }
+
+
+
+  });
+
+
+
+  /* set up webex-solveme inputs */
+
+  document.querySelectorAll(".webex-solveme").forEach(solveme => {
+
+    solveme.setAttribute("autocomplete","off");
+
+    solveme.setAttribute("autocorrect", "off");
+
+    solveme.setAttribute("autocapitalize", "off");
+
+    solveme.setAttribute("spellcheck", "false");
+
+    solveme.value = "";
+
+
+
+    /* adjust answer for 'no spaces' (ignore spaces) */
+
+    if (solveme.classList.contains("nospaces")) {
+
+      solveme.dataset.answer = solveme.dataset.answer.replace(/ /g, "");
+
+    }
+
+
+
+    /* attach checking function, triggered on key up, change, and when
+
+     * elemnt is out of focus. Only evaluated once by tracking changes
+
+     * via variable solveme_last_user_answer */
+
+    solveme.addEventListener("keyup",  solveme_func);
+
+    solveme.addEventListener("change", solveme_func);
+
+    solveme.addEventListener("blur",   solveme_func);
+
+
+
+    /* adding span to show correct/incorrect icon */
+
+    solveme.insertAdjacentHTML("afterend", " <span class='webex-icon'></span>")
+
+  });
+
+
+
+  /* set up radiogroups (single choice questions with display = "buttons") */
+
+  document.querySelectorAll(".webex-radiogroup").forEach(radiogroup => {
+
+    radiogroup.onchange = radiogroups_func;
+
+  });
+
+
+
+  /* set up checkboxgroups (multiple choice questions with display = "buttons") */
+
+  document.querySelectorAll(".webex-checkboxgroup").forEach(checkboxgroup => {
+
+    checkboxgroup.onchange = checkboxgroups_func;
+
+  });
+
+
+
+  /* set up selects (dropdown menus) */
+
+  document.querySelectorAll(".webex-select").forEach(select => {
+
+    select.onchange = select_func;
+
+    /* append webex-icon for correct/incorrect icons */
+
+    var elem = document.createElement("span")
+
+    elem.classList.add("webex-icon")
+
+    select.parentNode.appendChild(elem)
+
+  });
+
+
+
+  /* change to next/previous question if multiple are available */
+
+  function handleQuestionClick(group, questions, step) {
+
+    return async function() {
+
+      /* get question order as integer vector */
+
+      let questionOrder = group.dataset.questionOrder.split(",").map(str => parseInt(str));
+
+
+
+      /* current question/position */
+
+      let currentPosition = parseInt(group.dataset.currentPosition);
+
+
+
+      /* Hide the current question */
+
+      questions.forEach(question => { question.classList.remove("active"); });
+
+
+
+      /* Move to the next question index */
+
+      currentPosition = (currentPosition + step) % questionOrder.length;
+
+      if (currentPosition < 0) currentPosition = currentPosition + questionOrder.length
+
+
+
+      /* Display the new question */
+
+      questions[questionOrder[currentPosition]].classList.add("active");
+
+
+
+      // Update the currentPosition data attribute on the group div
+
+      group.dataset.currentPosition = currentPosition;
+
+    };
+
+  }
+
+
+
+  document.querySelectorAll(".webex-group").forEach(group => {
+
+    const questions = Array.from(group.querySelectorAll(".webex-question"));
+
+
+
+    /* Create vector with question order. If the webex-group does
+
+     * not have class '.noshuffle' we will randomly shuffle the order */
+
+    let questionOrder = Array.from({length: questions.length}, (v, i) => i);
+
+    if (!group.classList.contains("noshuffle")) {
+
+      questionOrder = shuffle_array(questionOrder);
+
+    }
+
+
+
+    /* take start position (if set) or start at 0 */
+
+    const currentPosition = parseInt(group.getAttribute("data-start-position")) || 0;
+
+
+
+    /* show the default question for each group */
+
+    questions[questionOrder[currentPosition]].classList.add("active");
+
+
+
+    /* store random order of questions as well as current position */
+
+    group.dataset.questionOrder   = questionOrder;
+
+    group.dataset.currentPosition = currentPosition;
+
+
+
+    /* find all webex-questions, search for .webex-button-list and
+
+     * populate the list with necessary <li><button>...</button></li> elements */
+
+    questions.forEach(question => {
+
+        let button_ul = question.querySelector("ul.webex-button-list");
+
+
+
+        let li_next = document.createElement("li");
+
+        let nextButton = document.createElement("button");
+
+        nextButton.setAttribute("class", "webex-button webex-button-next");
+
+        if (webex_buttons.question_next_alt.length > 0) nextButton.setAttribute("title", webex_buttons.question_next_alt);
+
+        nextButton.innerHTML = webex_buttons.question_next; // "Next question";
+
+        nextButton.addEventListener("click", handleQuestionClick(group, questions, 1));
+
+        li_next.appendChild(nextButton);
+
+
+
+        let li_previous = document.createElement("li");
+
+        let previousButton = document.createElement("button");
+
+        previousButton.setAttribute("class", "webex-button webex-button-previous");
+
+        if (webex_buttons.question_previous_alt.length > 0) previousButton.setAttribute("title", webex_buttons.question_previous_alt);
+
+        previousButton.innerHTML = webex_buttons.question_previous; // "Previous question";
+
+        previousButton.addEventListener("click", handleQuestionClick(group, questions, -1));
+
+        li_previous.appendChild(previousButton);
+
+
+
+        if (webex_buttons.question_previous.length > 0) button_ul.appendChild(li_previous);
+
+        if (webex_buttons.question_next.length > 0) button_ul.appendChild(li_next);
+
+    });
+
+  });
+
+
+
+  /* Development options */
+
+  document.querySelectorAll(".webex-question.check").forEach(question => {
+
+      question.querySelector(".webex-button-check").click()
+
+  });
+
+  document.querySelectorAll(".webex-question.solution").forEach(question => {
+
+      let btn = question.querySelector(".webex-button-solution");
+
+      if (btn !== null) { btn.click(); }
+
+  });
+
+
+
+  /* Pre-filling <input> fields */
+
+  document.querySelectorAll(".webex-question.prefill").forEach(question => {
+
+      question.querySelectorAll("input.webex-solveme").forEach(solveme => {
+
+          let x = JSON.parse(solveme.dataset.answer);
+
+          solveme.value = x[0];
+
+          /* Trigger the on change event */
+
+          solveme.dispatchEvent(new Event("change"));
+
+      });
+
+
+
+      /* Pre-filling radiogroups, that is for schoice questions */
+
+      question.querySelectorAll(".webex-radiogroup").forEach(radiogroup => {
+
+          let x = JSON.parse(radiogroup.dataset.answer);
+
+          let idx = x.indexOf(1);
+
+          let radios = radiogroup.querySelectorAll('input[type="radio"]');
+
+          radios[idx].checked = true;
+
+          /* Trigger the on change event */
+
+          radios[idx].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+
+
+      /* Pre-filling checkboxgroups, that is for schoice questions w/ dropdown menus */
+
+      question.querySelectorAll(".webex-select").forEach(dropdown => {
+
+          let x = JSON.parse(dropdown.dataset.answer);
+
+          let idx = x.indexOf(1) + 1; /* +1 to skip the first blank option */
+
+          let options = dropdown.querySelectorAll("option");
+
+          options[idx].selected = true;
+
+          /* Trigger the on change event */
+
+          options[idx].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+
+
+      /* Pre-filling checkboxgroups, that is for mchoice questions */
+
+      question.querySelectorAll(".webex-checkboxgroup").forEach(radiogroup => {
+
+          let x = JSON.parse(radiogroup.dataset.answer);
+
+          let checkboxes = radiogroup.querySelectorAll('input[type="checkbox"]');
+
+          for (let i = 0; i < checkboxes.length; i++) {
+
+              checkboxes[i].checked = x[i];
+
+          }
+
+          /* Trigger the on change event */
+
+          checkboxes[0].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+  });
+
+
+
+  /* Show set tolerance (devel option) */
+
+  function calc_width(x, txt, offset = 20) {
+
+      /* We do the following:
+
+       * Create a new span, insert the value we need in the .tolerance
+
+       * input node, and calculate its offsetWidth. Then remove it
+
+       * again; this is just used to calculate the required width. */
+
+      var cwtmp = document.createElement("span");
+
+      x.appendChild(cwtmp);
+
+      cwtmp.innerHTML = txt || "";
+
+      var w = parseInt(cwtmp.getBoundingClientRect().width) + offset;
+
+      cwtmp.remove();
+
+      return w;
+
+  }
+
+
+
+  /* If tolerance should be shown (devel option) we calculate:
+
+   * - the width required to properly display the solution
+
+   * - the width required to properly display the tolerance
+
+   * - add a new element to display the tolerance
+
+   * - reduce the width of the solution input box. */
+
+  document.querySelectorAll(".webex-question.tolerance").forEach(question => {
+
+      question.querySelectorAll("input[data-tol]").forEach(elem => {
+
+          var w = null;
+
+
+
+          /* Add new element showing the tolerance */
+
+          let tol = document.createElement("input");
+
+          tol.type = "text"; // <inpyt type="text">
+
+          tol.disabled = true; // Disable input element
+
+          tol.classList.add("tolerance"); // Appending class
+
+          tol.value = "Â± " + elem.getAttribute("data-tol");
+
+
+
+          /* Add new node */
+
+          elem.parentNode.insertBefore(tol, elem)
+
+
+
+          var body     = document.querySelector("body");
+
+          //tol.value = "Â± " + "0.0000007";
+
+          //tol.value = "Â± " + "0.07";
+
+          w    = calc_width(body, tol.value);
+
+          wold = parseInt(elem.getBoundingClientRect().width);
+
+          wmin = calc_width(body, elem.value);
+
+
+
+          /* Calculate required width of the 'tolerance' node, and the
+
+           * reduction of the original 'input' node */
+
+          let wnew = Math.max(wmin, wold - w);
+
+          tol.style.width  = w + "px";
+
+          elem.style.width = wnew + "px";
+
+      });
+
+  });
+
+
+
+  update_total_correct();
+
+}
+
+
+
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopiert");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopiert");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/cdeteaching\.github\.io\/CASgrundlagen\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../b5_macht/5_chapter.html" class="pagination-link" aria-label="5 Macht, Politik, Konflikt">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">5 Macht, Politik, Konflikt</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../a1_wissen/w1_chapter.html" class="pagination-link" aria-label="W1 Wissenschaftliches Wissen und Praxiswissen">
+        <span class="nav-page-text"><span class="chapter-title">W1 Wissenschaftliches Wissen und Praxiswissen</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Ein Produkt des <a href="https://www.cde.unibe.ch/"><img src="../images/cdelogo_e.png" class="img-fluid" style="width: auto; height: 35px; padding-left: 10px; padding-right: 10px; margin-bottom:5px;"></a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/CDEteaching/CASgrundlagen/issues/new" class="toc-action"><i class="bi bi-github"></i>Problem melden</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Erstellt mit <a href="https://quarto.org/">Quarto</a>. Lizenz: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de">CC BY-NC-SA 4.0</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,28 @@
+Question
+========
+Ein Energieversorger fragt sich: "Viele ältere Menschen in unserer Region können sich die Sanierung ihrer Häuser nicht leisten. Wie können wir mit unserem Know-how und unserem Netz dazu beitragen, dass sie trotzdem erneuerbar heizen?" Welcher Stufe nach Dyllick und Muff entspricht diese Frage?
+
+Answerlist
+----------
+* Nachhaltigkeit 3.0
+* Nachhaltigkeit 2.0
+* Nachhaltigkeit 1.0
+* Business as usual
+
+Solution
+========
+Die Frage geht von einem gesellschaftlichen Problem aus und fragt nach dem eigenen Beitrag zur Lösung. Das ist die Perspektive von aussen nach innen, die Nachhaltigkeit 3.0 kennzeichnet.
+
+Answerlist
+----------
+* Richtig
+* Falsch: Stufe 2.0 fragt, wie das bestehende Geschäft weniger Schaden anrichtet (von innen nach aussen).
+* Falsch: Stufe 1.0 fragt, welche Nachhaltigkeitsthemen dem Geschäft nützen.
+* Falsch
+
+Meta-information
+================
+exname: Nachhaltigkeit 3.0
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

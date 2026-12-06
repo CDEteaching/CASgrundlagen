@@ -1,0 +1,28 @@
+Question
+========
+Avelino verbindet ihre Machtbegriffe mit der Multi-Level-Perspektive. Welche Zuordnungen treffen zu?
+
+Answerlist
+----------
+* Im Regime wird vor allem bewahrende Macht ausgeübt
+* In Nischen wird vor allem innovative Macht ausgeübt
+* Transformative Macht entsteht, wo neue Strukturen und Institutionen geschaffen werden
+* Die Landschaft ist der Ort, an dem bewahrende Macht entsteht
+
+Solution
+========
+Bewahrende Macht reproduziert Bestehendes, innovative Macht schafft neue Ressourcen, transformative Macht neue Strukturen. Damit wird sichtbar, dass auch die Stabilität des Regimes von Menschen hergestellt wird.
+
+Answerlist
+----------
+* Richtig
+* Richtig
+* Richtig
+* Falsch: Avelino ordnet bewahrende Macht dem Regime zu.
+
+Meta-information
+================
+exname: Avelino Machtformen
+extype: mchoice
+exsolution: 1110
+exshuffle: TRUE

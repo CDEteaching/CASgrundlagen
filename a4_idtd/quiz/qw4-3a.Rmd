@@ -1,0 +1,28 @@
+Question
+========
+Welche Rolle hatte das CDE-Team im Projekt Klimaneutrale Region Oberland-Ost vor allem?
+
+Answerlist
+----------
+* Es gestaltete und moderierte einen Prozess, in dem regionale Akteure eine Vision und Transitionspfade erarbeiteten, und untersuchte diesen Prozess
+* Es berechnete die optimale Lösung und übergab sie den Behörden
+* Es finanzierte die Transitionsexperimente
+* Es beobachtete den Prozess von aussen, ohne einzugreifen
+
+Solution
+========
+Die Forschenden identifizierten Akteure, moderierten Workshops und befragten die Bevölkerung. Die Vision erarbeiteten die regionalen Akteure. Wissenschaft und Praxis haben Wissen gemeinsam erzeugt.
+
+Answerlist
+----------
+* Richtig
+* Falsch
+* Falsch
+* Falsch
+
+Meta-information
+================
+exname: Rolle der Forschung
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

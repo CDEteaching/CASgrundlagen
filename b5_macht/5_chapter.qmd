@@ -1,0 +1,59 @@
+---
+title: "5 Macht, Politik, Konflikt"
+---
+
+::: {.callout-note}
+## In diesem Kapitel
+
+**Zeitbedarf:** ca. 75 Minuten, plus optionale Vertiefung
+
+Nach diesem Kapitel können Sie
+
+- erklären, warum Krisen nicht für sich selbst sprechen, und drei konkurrierende Krisendeutungen unterscheiden,
+- mit dem Machtwürfel sichtbare, verdeckte und unsichtbare Macht sowie geschlossene, eingeladene und erkämpfte Räume erkennen,
+- bewahrende, innovative und transformative Macht unterscheiden und auf die Multi-Level-Perspektive beziehen,
+- sozial-ökologische Mentalitäten und Konfliktlinien beschreiben und begründen, warum Transformation ein demokratisches Projekt sein muss.
+:::
+
+## Einstieg {.unnumbered}
+
+Ein Blick zurück auf den Abstimmungssonntag im Frühling: Im Saal des Gemeindehauses stehen sich zwei kleine Gruppen gegenüber. Die Begegnungszone im Zentrum von Rebmatt ist mit 52 % Nein-Stimmen abgelehnt worden, bei einer Stimmbeteiligung von 38 %.
+
+Der Präsident des Gewerbevereins sagt in die Kamera des Lokalsenders: "Die Bevölkerung hat entschieden. Wir haben nur unser demokratisches Recht wahrgenommen." Eine Vertreterin des Jugendklimarats sagt: "Gewonnen haben die, die schon immer das Sagen hatten. Wir durften nicht einmal abstimmen." Sie ist 16.
+
+Wer hat in Rebmatt Macht? Der Gewerbeverein, der das Referendum ergriffen hat? Die rund 1400 Stimmberechtigten, die Nein gesagt haben, in einer Gemeinde mit 12'000 Einwohner:innen? Der Kanton, dem die Hauptstrasse gehört? Oder die Vorstellung, dass ein Zentrum ohne Parkplätze stirbt, die niemand erfunden hat und an die trotzdem viele glauben?
+
+**Dieses Kapitel zeigt, dass Macht in Transformationen auf mehreren Ebenen wirkt, und dass die sichtbarste davon selten die wichtigste ist.** Kapitel 3 hat Transformation als umkämpften Prozess beschrieben. Hier geht es darum, wer kämpft, mit welchen Mitteln und auf welchem Terrain.
+
+::: {.callout-tip}
+## Gedankenexperiment: Wer sass am Tisch?
+
+Denken Sie an die letzte wichtige Entscheidung in Ihrer Organisation oder Gemeinde.
+
+- Wer war im Raum, als entschieden wurde? Wer nicht?
+- Wer hat bestimmt, was überhaupt auf die Traktandenliste kam?
+- Welche Möglichkeit wurde gar nie diskutiert, weil sie allen "unrealistisch" schien?
+
+Die drei Fragen entsprechen drei Formen von Macht, denen Sie in Abschnitt 5.2 wieder begegnen.
+:::
+
+::: {.callout-note collapse="true"}
+## Was wissen Sie schon? Kurzer Check zum Einstieg
+
+Beantworten Sie die drei Fragen. Wenn alle richtig sind, können Sie Abschnitt 5.1 überfliegen. Die Abschnitte 5.2 bis 5.4 sollten Sie in jedem Fall lesen.
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q5-0a.Rmd", "quiz/q5-0b.Rmd", "quiz/q5-0c.Rmd"), n = 1)
+```
+:::
+
+{{< include "5-1_krisendeutung.qmd" >}}
+
+{{< include "5-2_machtwuerfel.qmd" >}}
+
+{{< include "5-3_machtformen.qmd" >}}
+
+{{< include "5-4_mentalitaeten.qmd" >}}
+
+{{< include "5-5_fall.qmd" >}}
