@@ -9,9 +9,9 @@ title: "0 Orientierung"
 
 Nach diesem Kapitel
 
+- kennen Sie die Gemeinde Rebmatt, die Sie durch das e-Learning begleitet,
 - wissen Sie, was Sie in den Kapiteln 1 bis 6 erwartet und wie die Kapitel aufgebaut sind,
-- wissen Sie, wie Sie Ihre Zeit je nach Vorwissen einteilen können,
-- kennen Sie die Gemeinde Rebmatt, die Sie durch das e-Learning begleitet.
+- wissen Sie, wie Sie Ihre Zeit je nach Vorwissen einteilen können.
 :::
 
 ## Warum dieses e-Learning? {.unnumbered}
@@ -19,6 +19,37 @@ Nach diesem Kapitel
 An der Kick-off Retraite haben Sie eine Challenge aus Ihrer Praxis formuliert: eine Situation, in der Sie etwas in Richtung Nachhaltigkeit bewegen wollen und an Grenzen stossen. Im Verlauf des CAS werden Sie diese Challenge analysieren, Handlungsoptionen entwickeln und Ihre eigene Rolle klären.
 
 Dafür braucht es eine gemeinsame Sprache. Was meinen wir, wenn wir von Nachhaltigkeit sprechen? Warum reichen Effizienz und gute Berichte nicht aus? Was unterscheidet Transformation von Veränderung? Wie hängen Systeme, Macht und Unsicherheit damit zusammen? Das e-Learning baut diese Begriffe auf, damit wir an den Präsenztagen vom 28. bis 30. April 2027 nicht mehr erklären müssen, sondern diskutieren und anwenden können.
+
+Damit die Begriffe nicht abstrakt bleiben, begleitet Sie ein durchgehender Fall: die Gemeinde Rebmatt.
+
+## Willkommen in Rebmatt {.unnumbered}
+
+Rebmatt ist erfunden, aber nicht unrealistisch. Viele Schweizer Gemeinden, Unternehmen und Organisationen werden sich darin wiedererkennen.
+
+::: {.callout-note}
+## Steckbrief Rebmatt
+
+- **Einwohner:innen:** rund 12'000, davon rund ein Viertel ohne Schweizer Pass
+- **Lage:** Mittelland, Autobahnanschluss seit den 1970er-Jahren, Einkaufszentrum am Ortsrand
+- **Zentrum:** Die Hauptstrasse ist eine Kantonsstrasse mit viel Durchgangsverkehr. Viele Läden sind in den letzten Jahrzehnten verschwunden. Der Bus fährt im Halbstundentakt.
+- **Nachhaltigkeit:** Seit 2019 eine Klimastrategie mit dem Ziel netto null bis 2040, das Label Energiestadt, eine jährliche CO₂-Bilanz und ein Nachhaltigkeitsbericht mit 42 Indikatoren
+- **Zivilgesellschaft:** ein aktiver Gewerbeverein, ein Jugendklimarat, ein Repair-Café im alten Feuerwehrmagazin
+:::
+
+![Rebmatt 2026: eine schematische Übersicht.](figures/rebmatt_2026.png){#fig-rebmatt-2026 fig-alt="Schematische Karte der fiktiven Gemeinde Rebmatt. Oben eine Autobahn mit Anschluss, daneben ein Einkaufszentrum mit grossem Parkplatz. Die Hauptstrasse, eine Kantonsstrasse mit vielen Autos, führt vom Anschluss quer durch das Zentrum. Im Zentrum Läden, von denen einige leer stehen, Wohnblöcke einer Pensionskasse, das Gemeindehaus und eine Bushaltestelle mit Halbstundentakt. Ausserhalb ein Schulhaus mit Solarpanels, ein Wohnquartier, ein Repair-Café im alten Feuerwehrmagazin, ein Bach, Hochstammobstgärten und ein Rebberg. Ein Pfeil zeigt Pendel- und Durchgangsverkehr."}
+
+Rebmatt macht vieles richtig und kommt trotzdem kaum voran. Warum das so ist, werden Sie Kapitel für Kapitel genauer verstehen. Im Fall übernehmen Sie die Rolle der **Gemeinderätin für Umwelt und Verkehr**. Ihnen begegnen unter anderem diese Figuren. Die Icons tauchen in den Kapiteln wieder auf:
+
+| | Wer | Worum es ihnen geht |
+|:-:|---|---|
+| ![](figures/figur_sie.png){width=44px fig-alt="Icon: Person mit Blatt"} | **Sie: Gemeinderätin für Umwelt und Verkehr** | Wollen Rebmatt auf Kurs netto null bringen und brauchen dafür Mehrheiten. |
+| ![](figures/figur_praesident.png){width=44px fig-alt="Icon Der Gemeindepräsident"} | **Der Gemeindepräsident** | Will Rebmatt als fortschrittliche Gemeinde zeigen, aber keine Abstimmung verlieren. |
+| ![](figures/figur_bauverwaltung.png){width=44px fig-alt="Icon Die Leiterin der Bauverwaltung"} | **Die Leiterin der Bauverwaltung** | Kennt die Pläne, Reglemente und Gutachten, und deren Grenzen. |
+| ![](figures/figur_gewerbe.png){width=44px fig-alt="Icon Der Präsident des Gewerbevereins"} | **Der Präsident des Gewerbevereins** | Sorgt sich um die Läden im Zentrum und um Parkplätze für die Kundschaft. |
+| ![](figures/figur_jugend.png){width=44px fig-alt="Icon Der Jugendklimarat"} | **Der Jugendklimarat** | Will, dass Rebmatt schneller handelt. Die meisten Mitglieder dürfen noch nicht abstimmen. |
+| ![](figures/figur_tiefbau.png){width=44px fig-alt="Icon Das kantonale Tiefbauamt"} | **Das kantonale Tiefbauamt** | Ist für die Hauptstrasse zuständig, nicht die Gemeinde. |
+| ![](figures/figur_pk.png){width=44px fig-alt="Icon Eine Pensionskasse"} | **Eine Pensionskasse** | Besitzt viele Wohnungen im Zentrum und muss Rendite für ihre Versicherten erwirtschaften. |
+| ![](figures/figur_pendler.png){width=44px fig-alt="Icon Die Pendler:innen"} | **Die Pendler:innen** | Fahren täglich durch das Zentrum, wohnen aber meist anderswo. |
 
 ## Was Sie erwartet {.unnumbered}
 
@@ -70,35 +101,6 @@ Die Teilnehmenden des CAS kommen aus Verwaltung, Unternehmen, NGOs und Bildung, 
 
 Wenn ein Thema für Ihre Challenge besonders wichtig ist, lesen Sie zusätzlich einen der Texte unter "Weiterlesen".
 :::
-
-## Willkommen in Rebmatt {.unnumbered}
-
-Rebmatt ist erfunden, aber nicht unrealistisch. Viele Schweizer Gemeinden, Unternehmen und Organisationen werden sich darin wiedererkennen.
-
-::: {.callout-note}
-## Steckbrief Rebmatt
-
-- **Einwohner:innen:** rund 12'000, davon rund ein Viertel ohne Schweizer Pass
-- **Lage:** Mittelland, Autobahnanschluss seit den 1970er-Jahren, Einkaufszentrum am Ortsrand
-- **Zentrum:** Die Hauptstrasse ist eine Kantonsstrasse mit viel Durchgangsverkehr. Viele Läden sind in den letzten Jahrzehnten verschwunden. Der Bus fährt im Halbstundentakt.
-- **Nachhaltigkeit:** Seit 2019 eine Klimastrategie mit dem Ziel netto null bis 2040, das Label Energiestadt, eine jährliche CO₂-Bilanz und ein Nachhaltigkeitsbericht mit 42 Indikatoren
-- **Zivilgesellschaft:** ein aktiver Gewerbeverein, ein Jugendklimarat, ein Repair-Café im alten Feuerwehrmagazin
-:::
-
-![Rebmatt 2026: eine schematische Übersicht.](figures/rebmatt_2026.png){#fig-rebmatt-2026 fig-alt="Schematische Karte der fiktiven Gemeinde Rebmatt. Oben eine Autobahn mit Anschluss, daneben ein Einkaufszentrum mit grossem Parkplatz. Die Hauptstrasse, eine Kantonsstrasse mit vielen Autos, führt vom Anschluss quer durch das Zentrum. Im Zentrum Läden, von denen einige leer stehen, Wohnblöcke einer Pensionskasse, das Gemeindehaus und eine Bushaltestelle mit Halbstundentakt. Ausserhalb ein Schulhaus mit Solarpanels, ein Wohnquartier, ein Repair-Café im alten Feuerwehrmagazin, ein Bach, Hochstammobstgärten und ein Rebberg. Ein Pfeil zeigt Pendel- und Durchgangsverkehr."}
-
-Rebmatt macht vieles richtig und kommt trotzdem kaum voran. Warum das so ist, werden Sie Kapitel für Kapitel genauer verstehen. Im Fall übernehmen Sie die Rolle der **Gemeinderätin für Umwelt und Verkehr**. Ihnen begegnen unter anderem diese Figuren. Die Icons tauchen in den Kapiteln wieder auf:
-
-| | Wer | Worum es ihnen geht |
-|:-:|---|---|
-| ![](figures/figur_sie.png){width=44px fig-alt="Icon: Person mit Blatt"} | **Sie: Gemeinderätin für Umwelt und Verkehr** | Wollen Rebmatt auf Kurs netto null bringen und brauchen dafür Mehrheiten. |
-| ![](figures/figur_praesident.png){width=44px fig-alt="Icon Der Gemeindepräsident"} | **Der Gemeindepräsident** | Will Rebmatt als fortschrittliche Gemeinde zeigen, aber keine Abstimmung verlieren. |
-| ![](figures/figur_bauverwaltung.png){width=44px fig-alt="Icon Die Leiterin der Bauverwaltung"} | **Die Leiterin der Bauverwaltung** | Kennt die Pläne, Reglemente und Gutachten, und deren Grenzen. |
-| ![](figures/figur_gewerbe.png){width=44px fig-alt="Icon Der Präsident des Gewerbevereins"} | **Der Präsident des Gewerbevereins** | Sorgt sich um die Läden im Zentrum und um Parkplätze für die Kundschaft. |
-| ![](figures/figur_jugend.png){width=44px fig-alt="Icon Der Jugendklimarat"} | **Der Jugendklimarat** | Will, dass Rebmatt schneller handelt. Die meisten Mitglieder dürfen noch nicht abstimmen. |
-| ![](figures/figur_tiefbau.png){width=44px fig-alt="Icon Das kantonale Tiefbauamt"} | **Das kantonale Tiefbauamt** | Ist für die Hauptstrasse zuständig, nicht die Gemeinde. |
-| ![](figures/figur_pk.png){width=44px fig-alt="Icon Eine Pensionskasse"} | **Eine Pensionskasse** | Besitzt viele Wohnungen im Zentrum und muss Rendite für ihre Versicherten erwirtschaften. |
-| ![](figures/figur_pendler.png){width=44px fig-alt="Icon Die Pendler:innen"} | **Die Pendler:innen** | Fahren täglich durch das Zentrum, wohnen aber meist anderswo. |
 
 ::: {.callout-warning}
 ## Eine Bemerkung zur Haltung

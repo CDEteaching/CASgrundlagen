@@ -20,7 +20,7 @@ Nach dem e-Learning können Sie
 
 ## Wie Sie vorgehen
 
-Beginnen Sie mit [Kapitel 0](b0_orientierung/0_chapter.qmd). Dort erfahren Sie, wie die Kapitel aufgebaut sind, wie Sie Ihre Zeit je nach Vorwissen einteilen (ein bis drei Tage) und wer in der Gemeinde Rebmatt lebt. Kapitel 0 erklärt auch, wie das e-Learning mit dem Abschlusstest auf ILIAS endet.
+Beginnen Sie mit [Kapitel 0](b0_orientierung/0_chapter.qmd). Dort lernen Sie zuerst die fiktive Gemeinde Rebmatt und ihre Akteur:innen kennen. Danach erfahren Sie, wie die Kapitel aufgebaut sind und wie Sie Ihre Zeit je nach Vorwissen einteilen (ein bis drei Tage). Kapitel 0 erklärt auch, wie das e-Learning mit dem Abschlusstest auf ILIAS endet.
 
 ## Lizenz und Zitierhinweis
 
