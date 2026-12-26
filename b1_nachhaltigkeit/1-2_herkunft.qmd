@@ -28,8 +28,6 @@ Nach dem Zweiten Weltkrieg wurde "Entwicklung" zu einem geopolitischen Projekt, 
 | 2009 | Planetare Grenzen [@rockstromSafeOperatingSpace2009] | Naturwissenschaftliche Vermessung des "sicheren Handlungsraums" |
 | 2015 | Agenda 2030 mit 17 SDGs; Pariser Klimaabkommen | Ziele gelten für alle Länder, auch für die Schweiz; Begrenzung der Erwärmung auf deutlich unter 2 °C |
 
-<!-- Später ersetzen durch die H5P-Zeitleiste (Kurzname ch1-zeitleiste), Drehbuch: h5p/drehbuecher/ch1-zeitleiste.md -->
-
 Der **Brundtland-Bericht** von 1987 brachte die beiden Stränge zusammen. Seine Diagnose: Globale Umweltprobleme gehen auf nicht nachhaltige Konsum- und Produktionsmuster im Norden und auf grosse Armut im Süden zurück. Daraus folgt die bis heute meistzitierte Definition:
 
 > "Nachhaltige Entwicklung ist eine Entwicklung, welche die Bedürfnisse gegenwärtiger Generationen befriedigt, ohne zu riskieren, dass künftige Generationen ihre Bedürfnisse nicht befriedigen können." [@hauffUnsereGemeinsameZukunft1987, S. 46]

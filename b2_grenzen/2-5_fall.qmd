@@ -37,23 +37,14 @@ Das Muster: Der Bericht zeigt Fortschritt dort, wo Optimierung möglich ist, und
 
 Der Gemeinderat diskutiert mögliche Massnahmen für die nächste Legislatur. Ordnen Sie jede Massnahme ein: Optimiert sie das Bestehende, oder öffnet sie Spielraum für strukturelle Veränderung?
 
-<!-- Später ersetzen durch das H5P Drag & Drop (Kurzname ch2-sortieren), Drehbuch: h5p/drehbuecher/ch2-sortieren.md -->
-
-a. Alle Gemeindefahrzeuge werden durch Elektrofahrzeuge ersetzt.
-b. Das Parkplatzreglement wird geändert: Statt einer Mindestzahl gilt bei Neubauten eine Höchstzahl.
-c. Der Nachhaltigkeitsbericht erhält zehn zusätzliche Indikatoren.
-d. Die Gemeinde fördert gemeinschaftliche Wohnformen mit geteilten Räumen und weniger Wohnfläche pro Person.
-e. Die Gemeinde unterstützt den Ersatz von Ölheizungen durch Wärmepumpen.
-f. Ein Teil der Hauptstrasse wird probeweise für einen Sommer zur Begegnungszone, mit Messungen zu Verkehr und Umsatz.
-g. Die Gemeindeverwaltung führt Homeoffice ein und verkleinert ihre Büroflächen.
-h. In den Schulhäusern wird die Beleuchtung mit Bewegungsmeldern ausgerüstet.
+{{< uebung ch2-sortieren >}}
 
 ::: {.callout-important collapse="true"}
 ## Lösungsvorschlag
 
-- **Eher Optimierung:** a, c, e, h. Sie verbessern Technik oder Daten innerhalb des bestehenden Rahmens. Das ist wichtig (e ist sogar der Hauptgrund für die bisherigen Einsparungen), verändert aber weder Mengen noch Strukturen.
-- **Eher strukturell:** b (verändert eine Regel, die einen Pfad stabilisiert), d (setzt bei der Wohnfläche und damit bei Suffizienz an), f (schafft neue Erfahrungen und kann Denkmodelle verschieben).
-- **Je nach Ausgestaltung:** g. Weniger Bürofläche ist Suffizienz. Wenn die Mitarbeitenden aber zu Hause mehr heizen oder weiter weg ziehen, kann ein Rebound entstehen.
+- **Eher Optimierung:** Elektrofahrzeuge, zusätzliche Indikatoren, Wärmepumpen und Bewegungsmelder. Sie verbessern Technik oder Daten innerhalb des bestehenden Rahmens. Das ist wichtig (der Ersatz der Ölheizungen ist sogar der Hauptgrund für die bisherigen Einsparungen), verändert aber weder Mengen noch Strukturen.
+- **Eher strukturell:** Parkplatzreglement (verändert eine Regel, die einen Pfad stabilisiert), gemeinschaftliche Wohnformen (setzen bei der Wohnfläche und damit bei Suffizienz an), Pilotsommer (schafft neue Erfahrungen und kann Denkmodelle verschieben).
+- **Je nach Ausgestaltung:** Homeoffice mit kleineren Büroflächen. Weniger Bürofläche ist Suffizienz. Wenn die Mitarbeitenden aber zu Hause mehr heizen oder weiter weg ziehen, kann ein Rebound entstehen.
 
 Die Grenze ist nicht scharf. Entscheidend ist, ob eine Massnahme nur den Verbrauch pro Einheit senkt oder ob sie Regeln, Mengen, Gewohnheiten oder Vorstellungen davon verändert, was normal ist.
 :::

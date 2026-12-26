@@ -1,0 +1,126 @@
+{
+  "typ": "sortieren",
+  "titel": "Machtwürfel Rebmatt",
+  "hinweis": "Die Zuordnung ist nicht immer eindeutig. Der Machtwürfel ist ein Suchraster: Er hilft, über die sichtbare Macht hinauszuschauen.",
+  "runden": [
+    {
+      "titel": "Runde 1: Formen der Macht",
+      "zonen": [
+        "Sichtbare Macht",
+        "Verdeckte Macht",
+        "Unsichtbare Macht"
+      ],
+      "karten": [
+        {
+          "text": "Der Gewerbeverein ergreift das Referendum.",
+          "richtig": [
+            0
+          ],
+          "feedback": "Ein offizieller, öffentlicher Akt im politischen Verfahren."
+        },
+        {
+          "text": "Der Präsident des Gewerbevereins bespricht die Vorlage informell mit der Mehrheitspartei, bevor sie in den Gemeinderat kommt.",
+          "richtig": [
+            1
+          ],
+          "feedback": "Einfluss darauf, was überhaupt zur Entscheidung kommt."
+        },
+        {
+          "text": "„Ohne Parkplätze vor der Tür kommen keine Kund:innen.“",
+          "richtig": [
+            2
+          ],
+          "feedback": "Eine Überzeugung, die viele teilen, ohne sie zu prüfen."
+        },
+        {
+          "text": "Das Tiefbauamt entscheidet über den Ausbau der Hauptstrasse.",
+          "richtig": [
+            0
+          ],
+          "feedback": "Ein formeller Entscheid einer zuständigen Behörde."
+        },
+        {
+          "text": "Die Option, Parkplätze im Zentrum abzubauen, kommt in der Vorlage gar nicht vor.",
+          "richtig": [
+            1
+          ],
+          "feedback": "Nicht-Entscheidungen sind auch Macht: Was nicht auf dem Tisch liegt, kann nicht gewählt werden."
+        },
+        {
+          "text": "„Die Hauptstrasse ist eine Verkehrsachse.“",
+          "richtig": [
+            2
+          ],
+          "feedback": "Eine Selbstverständlichkeit, die festlegt, wofür Raum da ist."
+        },
+        {
+          "text": "Das Anlagekomitee der Pensionskasse beschliesst Ersatzneubauten.",
+          "richtig": [
+            1,
+            0
+          ],
+          "feedback": "Ein folgenreicher Entscheid ohne öffentliche Debatte. Je nach Sichtweise auch sichtbar: Der Entscheid ist formell, aber für die Betroffenen nicht zugänglich."
+        },
+        {
+          "text": "52 % Nein an der Urne.",
+          "richtig": [
+            0
+          ],
+          "feedback": "Das Ergebnis eines offiziellen Verfahrens."
+        }
+      ]
+    },
+    {
+      "titel": "Runde 2: Räume der Macht",
+      "zonen": [
+        "Geschlossener Raum",
+        "Eingeladener Raum",
+        "Erkämpfter Raum"
+      ],
+      "karten": [
+        {
+          "text": "Sitzung des Anlagekomitees der Pensionskasse",
+          "richtig": [
+            0
+          ],
+          "feedback": "Kein Zugang für Betroffene."
+        },
+        {
+          "text": "Mitwirkungsabend der Gemeinde",
+          "richtig": [
+            1
+          ],
+          "feedback": "Die Gemeinde setzt Thema und Rahmen. Hier fand er erst nach dem Entscheid statt."
+        },
+        {
+          "text": "Jugendklimarat",
+          "richtig": [
+            2
+          ],
+          "feedback": "Ein Raum, den sich Jugendliche selbst geschaffen haben."
+        },
+        {
+          "text": "Vernehmlassung des Kantons zum Strassenausbau",
+          "richtig": [
+            1
+          ],
+          "feedback": "Stellungnahme möglich, Entscheid bleibt beim Kanton."
+        },
+        {
+          "text": "Petition für einen Pilotsommer",
+          "richtig": [
+            2
+          ],
+          "feedback": "Ein selbst gewählter Weg, ein Thema auf die Agenda zu bringen."
+        },
+        {
+          "text": "Vorstandssitzung der Ortspartei",
+          "richtig": [
+            0
+          ],
+          "feedback": "Nur für Mitglieder des Vorstands."
+        }
+      ]
+    }
+  ]
+}

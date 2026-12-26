@@ -1,0 +1,40 @@
+{
+  "typ": "karten",
+  "titel": "Was wissen wir eigentlich?",
+  "einleitung": "Lesen Sie die Situation. Überlegen Sie: Um welche Art von Wissen oder Nichtwissen geht es, und wie liesse sich damit umgehen? Drehen Sie dann die Karte um.",
+  "abschluss": "Die Zuordnung ist nicht immer eindeutig. Entscheidend ist die Frage, welcher Umgang zur Art des Nichtwissens passt.",
+  "karten": [
+    {
+      "vorne": "Die Verkehrszählung zeigt: Auf der Hauptstrasse fahren an Werktagen rund 9000 Fahrzeuge.",
+      "hinten": "<strong>Gesichertes Wissen.</strong> Mehr Daten ändern wenig. Die Frage ist, was man daraus macht."
+    },
+    {
+      "vorne": "Niemand weiss, ob die Begegnungszone den Umsatz der Läden senkt oder steigert.",
+      "hinten": "<strong>Gewusstes Nichtwissen (Unsicherheit).</strong> Die möglichen Folgen sind bekannt, ihre Wahrscheinlichkeit nicht. Umgang: erproben und messen, Szenarien durchspielen."
+    },
+    {
+      "vorne": "„Unsere Kundschaft kommt mit dem Auto.“ Alle sind sich sicher, gezählt hat es niemand.",
+      "hinten": "<strong>Ungewusstes Wissen.</strong> Eine ungeprüfte Annahme. Umgang: sichtbar machen und prüfen, etwa mit einer Befragung der Kundschaft."
+    },
+    {
+      "vorne": "Gewerbeverein und Jugendklimarat wollen beide ein „lebendiges Zentrum“, meinen aber Verschiedenes.",
+      "hinten": "<strong>Mehrdeutigkeit.</strong> Umstritten ist nicht eine Tatsache, sondern was als Erfolg gilt. Umgang: Erfolgskriterien gemeinsam aushandeln."
+    },
+    {
+      "vorne": "2020 wurden schwefelhaltige Schiffstreibstoffe stark eingeschränkt. Die Luft wurde sauberer, die Meere erwärmten sich wohl etwas schneller.",
+      "hinten": "<strong>Ungewusstes Nichtwissen.</strong> Eine Rückkopplung, an die kaum jemand gedacht hatte. Umgang: Vorhersehen lässt sie sich nicht, aber man kann aufmerksam bleiben und umkehrbar entscheiden."
+    },
+    {
+      "vorne": "Ob die Atlantikströmung (AMOC) einen Kipppunkt erreicht, ist offen. Die Folgen wären gravierend.",
+      "hinten": "<strong>Gewusstes Nichtwissen mit hohem Schadenspotenzial.</strong> Umgang: weiter forschen, aber nicht warten. Das Vorsorgeprinzip gilt."
+    },
+    {
+      "vorne": "Ein Bericht sagt: „Es gibt keine Hinweise auf eine Gesundheitsgefährdung.“",
+      "hinten": "<strong>Vorsicht:</strong> Fehlende Belege für einen Schaden sind kein Beleg für Unschädlichkeit. Nachfragen: Wurde überhaupt danach gesucht?"
+    },
+    {
+      "vorne": "Der Gemeindepräsident sagt: „Dann warten wir, bis wir es wissen.“",
+      "hinten": "<strong>Warten ist auch eine Entscheidung.</strong> Welche Risiken nimmt man damit in Kauf, und wer trägt sie?"
+    }
+  ]
+}

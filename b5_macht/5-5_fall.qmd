@@ -14,13 +14,13 @@ Nach dem verlorenen Referendum will der Gemeinderat einen zweiten Anlauf für ei
 
 Bearbeiten Sie die Akteurslandkarte mit den Werkzeugen dieses Kapitels:
 
-1. **Machtwürfel:** Welche Akteur:innen üben sichtbare, verdeckte oder unsichtbare Macht aus? In welchen Räumen (geschlossen, eingeladen, erkämpft) bewegen sie sich?
+1. **Machtwürfel:** Lösen Sie zuerst die Übung unter dieser Liste. Dann: Welche Akteur:innen üben sichtbare, verdeckte oder unsichtbare Macht aus? In welchen Räumen (geschlossen, eingeladen, erkämpft) bewegen sie sich?
 2. **Bewahren, erneuern, umbauen:** Wer übt eher bewahrende, wer innovative, wer transformative Macht aus?
 3. **Wer sitzt nicht am Tisch?** Welche Betroffenen waren beim ersten Anlauf nicht beteiligt? Was würde sich ändern, wenn sie es wären?
 4. **Mentalitäten:** Welche der drei Mentalitätsspektren vermuten Sie in der Debatte um die Begegnungszone? Wo zeigt sich der Lebensweisekonflikt, wo der Abstraktionskonflikt?
 5. **Öffnen statt schliessen:** Skizzieren Sie in drei bis vier Schritten einen Prozess für den zweiten Anlauf, der eher öffnet als schliesst.
 
-<!-- Später ersetzen durch das H5P Drag and Drop (Kurzname ch5-machtwuerfel), Drehbuch: h5p/drehbuecher/ch5-machtwuerfel.md -->
+{{< uebung ch5-machtwuerfel >}}
 
 ::: {.callout-important collapse="true"}
 ## Lösungsvorschlag

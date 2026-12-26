@@ -13,7 +13,7 @@ In der Debatte sind folgende Aussagen gefallen:
 | E | "Der Verkehr weicht auf die Quartierstrassen aus." |
 | F | "Mit Tempo 20 passieren weniger Unfälle." |
 
-Bearbeiten Sie die folgenden Aufgaben:
+Bearbeiten Sie die folgenden Aufgaben. Zum Aufwärmen für die erste Aufgabe eignen sich die Karten unter der Liste:
 
 1. **Nichtwissen sortieren:** Ordnen Sie die Aussagen A bis F den Feldern aus Abschnitt 6.2 zu. Welche Aussage ist gesichertes Wissen, welche gewusstes Nichtwissen, welche eine ungeprüfte Annahme, welche mehrdeutig?
 2. **Erfolg definieren:** Woran soll gemessen werden, ob der Pilotsommer gelungen ist? Nennen Sie vier Messgrössen. Wer sollte bei dieser Auswahl mitreden?
@@ -21,7 +21,7 @@ Bearbeiten Sie die folgenden Aufgaben:
 4. **Vorher vereinbaren:** Was soll geschehen, wenn die Ergebnisse nicht eindeutig sind? Formulieren Sie eine Regel, die vor dem Versuch beschlossen wird.
 5. **Umkehrbar bleiben:** Was macht den Versuch umkehrbar? Unter welchen Bedingungen würden Sie ihn vorzeitig abbrechen?
 
-<!-- Später ergänzen durch die H5P Dialogkarten (Kurzname ch6-dialogkarten), Drehbuch: h5p/drehbuecher/ch6-dialogkarten.md -->
+{{< uebung ch6-dialogkarten >}}
 
 ::: {.callout-important collapse="true"}
 ## Lösungsvorschlag

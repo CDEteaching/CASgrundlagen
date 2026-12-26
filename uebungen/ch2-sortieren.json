@@ -1,0 +1,73 @@
+{
+  "typ": "sortieren",
+  "titel": "Optimierung oder Transformation?",
+  "hinweis": "Die Grenze ist nicht scharf. Entscheidend ist, ob Regeln, Mengen, Gewohnheiten oder Vorstellungen von Normalität verändert werden.",
+  "runden": [
+    {
+      "titel": "",
+      "zonen": [
+        "Optimiert das Bestehende",
+        "Öffnet Spielraum für strukturelle Veränderung",
+        "Kommt darauf an"
+      ],
+      "karten": [
+        {
+          "text": "Alle Gemeindefahrzeuge werden durch Elektrofahrzeuge ersetzt.",
+          "richtig": [
+            0
+          ],
+          "feedback": "Gleiche Mengen, bessere Technik (Konsistenz)."
+        },
+        {
+          "text": "Das Parkplatzreglement wird geändert: Statt einer Mindestzahl gilt bei Neubauten eine Höchstzahl.",
+          "richtig": [
+            1
+          ],
+          "feedback": "Verändert eine Regel, die einen Pfad stabilisiert."
+        },
+        {
+          "text": "Der Nachhaltigkeitsbericht erhält zehn zusätzliche Indikatoren.",
+          "richtig": [
+            0
+          ],
+          "feedback": "Mehr Daten, gleicher Rahmen."
+        },
+        {
+          "text": "Die Gemeinde fördert gemeinschaftliche Wohnformen mit geteilten Räumen und weniger Wohnfläche pro Person.",
+          "richtig": [
+            1
+          ],
+          "feedback": "Setzt bei der Wohnfläche an (Suffizienz)."
+        },
+        {
+          "text": "Die Gemeinde unterstützt den Ersatz von Ölheizungen durch Wärmepumpen.",
+          "richtig": [
+            0
+          ],
+          "feedback": "Wichtig und wirksam, aber innerhalb des bestehenden Rahmens."
+        },
+        {
+          "text": "Ein Teil der Hauptstrasse wird probeweise für einen Sommer zur Begegnungszone, mit Messungen zu Verkehr und Umsatz.",
+          "richtig": [
+            1
+          ],
+          "feedback": "Neue Erfahrungen können Denkmodelle verschieben."
+        },
+        {
+          "text": "Die Gemeindeverwaltung führt Homeoffice ein und verkleinert ihre Büroflächen.",
+          "richtig": [
+            2
+          ],
+          "feedback": "Suffizienz, aber ein Rebound ist möglich (mehr Heizen zu Hause, längere Wege)."
+        },
+        {
+          "text": "In den Schulhäusern wird die Beleuchtung mit Bewegungsmeldern ausgerüstet.",
+          "richtig": [
+            0
+          ],
+          "feedback": "Effizienz."
+        }
+      ]
+    }
+  ]
+}

@@ -33,6 +33,7 @@ Referenz für alle Kapitel, damit Fakten, Figuren und Zeitleiste des Falls konsi
 | **Kantonales Tiefbauamt** | Eigentümer der Hauptstrasse, plant Ausbau; Gemeinde kann nur Stellung nehmen |
 | **Pensionskasse** | besitzt rund ein Drittel der Wohnungen im Zentrum; Erneuerungsstrategie mit Ersatzneubauten (grössere, teurere Wohnungen); Anlagekomitee tagt in Zürich |
 | **Mieter:innen im Zentrum** | viele ältere Menschen und Familien mit tiefem Einkommen, rund ein Drittel ohne Schweizer Pass, kaum organisiert |
+| **Seniorenrat** | bringt die Sicht älterer Menschen ein, auch aus den Weilern ausserhalb des Zentrums, die auf das Auto angewiesen sind (nur Szenario Kap. 4) |
 | **Pendler:innen** | fahren täglich durch das Zentrum zur Autobahn, wohnen meist in Nachbargemeinden |
 
 ## Zeitleiste
