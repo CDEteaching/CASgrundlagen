@@ -1,0 +1,189 @@
+{
+  "typ": "szenario",
+  "titel": "Wie weiter in Rebmatt?",
+  "abschluss": "Systemwandel entsteht selten durch eine einzelne richtige Entscheidung. Er entsteht, wenn mehrere Ebenen zugleich in Bewegung kommen. Spielen Sie das Szenario nochmals mit anderen Entscheidungen.",
+  "bedingungen": [
+    {
+      "ebene": "Strukturell",
+      "name": "Politiken"
+    },
+    {
+      "ebene": "Strukturell",
+      "name": "Praktiken"
+    },
+    {
+      "ebene": "Strukturell",
+      "name": "Ressourcenflüsse"
+    },
+    {
+      "ebene": "Relational",
+      "name": "Beziehungen"
+    },
+    {
+      "ebene": "Relational",
+      "name": "Machtdynamiken"
+    },
+    {
+      "ebene": "Transformativ",
+      "name": "Denkmodelle"
+    }
+  ],
+  "knoten": {
+    "start": {
+      "titel": "Ausgangslage",
+      "text": "<p>Drei Monate nach dem Referendum. Auf Ihrem Tisch liegen:</p><ul><li>der Nachhaltigkeitsbericht (Emissionen minus 6 %),</li><li>ein offener Brief des Jugendklimarats: „Ihr habt aufgegeben!“,</li><li>eine Einladung des Gewerbevereins zum Apéro.</li></ul><p>Der Gemeinderat erwartet im Herbst einen Vorschlag.</p>",
+      "frage": "Womit beginnen Sie?",
+      "optionen": [
+        {
+          "text": "Begegnungszone light: eine kleinere Version, nur auf 200 Metern und nur am Wochenende",
+          "ziel": "A"
+        },
+        {
+          "text": "Parkplatzreglement revidieren: Höchst- statt Mindestzahl bei Neubauten, Parkplätze im Zentrum bewirtschaften",
+          "ziel": "B"
+        },
+        {
+          "text": "Runder Tisch: Gewerbeverein, Jugendklimarat, Seniorenrat und Anwohnende, moderiert über sechs Monate",
+          "ziel": "C"
+        },
+        {
+          "text": "Pilotsommer: das Zentrum probehalber verkehrsberuhigen, mit Messungen",
+          "ziel": "D"
+        }
+      ]
+    },
+    "A": {
+      "titel": "Begegnungszone light",
+      "text": "<p>Der Gewerbeverein signalisiert Zustimmung. Der Jugendklimarat nennt es Symbolpolitik. Die Verkehrsplanung rechnet vor, dass die Emissionen damit kaum sinken.</p><p><strong>Ambitionsdilemma:</strong> Der Anspruch wird heruntergeschraubt, um machbar zu wirken. Der reale Fortschritt wirkt jetzt kleiner, als er ist.</p>",
+      "frage": "Wie gehen Sie mit der kleinen Zone weiter vor?",
+      "optionen": [
+        {
+          "text": "Ich kombiniere sie mit einem dichteren Bustakt.",
+          "ziel": "A1"
+        },
+        {
+          "text": "Ich ziehe sie so durch. Hauptsache, ein Erfolg.",
+          "ziel": "A2"
+        }
+      ]
+    },
+    "B": {
+      "titel": "Parkplatzreglement",
+      "text": "<p>Fachlich überzeugend. Dann meldet sich der Seniorenrat: Ältere Menschen aus den Weilern sind auf das Auto angewiesen, der Bus fährt nur halbstündlich.</p><p><strong>Gerechtigkeitsdilemma:</strong> Die Regel wirkt, aber die Lasten sind ungleich verteilt.</p>",
+      "frage": "Was machen Sie mit dem Einwand des Seniorenrats?",
+      "optionen": [
+        {
+          "text": "Ich ergänze einen Ausgleich: Rufbus für die Weiler, Ausnahmen für mobilitätseingeschränkte Personen.",
+          "ziel": "B1"
+        },
+        {
+          "text": "Ich bringe das Reglement ohne Ausgleich schnell durch den Rat.",
+          "ziel": "B2"
+        }
+      ]
+    },
+    "C": {
+      "titel": "Runder Tisch",
+      "text": "<p>Die Stimmung entspannt sich, erstmals reden alle miteinander. Nach drei Sitzungen fragt der Jugendklimarat, wann endlich etwas passiert. Der Herbsttermin rückt näher.</p><p><strong>Partizipationsdilemma:</strong> Beziehungen wachsen, aber Aushandlung braucht Zeit, und nicht jeder Interessenkonflikt lässt sich am Tisch lösen.</p>",
+      "frage": "Wie führen Sie den Runden Tisch weiter?",
+      "optionen": [
+        {
+          "text": "Die Runde beschliesst gemeinsam ein kleines Experiment: einen autofreien Markttag.",
+          "ziel": "C1"
+        },
+        {
+          "text": "Wir führen den Prozess weiter, bis Konsens da ist.",
+          "ziel": "C2"
+        }
+      ]
+    },
+    "D": {
+      "titel": "Pilotsommer",
+      "text": "<p>Viele finden die Idee gut. Dann teilt das kantonale Tiefbauamt mit: Auf der Kantonsstrasse ist ein Versuch nur mit kantonaler Bewilligung möglich. Das Verfahren dauert Monate, der Ausgang ist offen.</p><p><strong>Steuerungsdilemma und Pfadabhängigkeit:</strong> Föderalismus und alte Infrastrukturentscheide wirken nach. Die Struktur liegt nicht in Ihrer Hand.</p>",
+      "frage": "Wie reagieren Sie auf das Tiefbauamt?",
+      "optionen": [
+        {
+          "text": "Ich verlege den Versuch auf eine Gemeindestrasse und werde mit anderen Gemeinden beim Kanton vorstellig.",
+          "ziel": "D1"
+        },
+        {
+          "text": "Ich reiche das Gesuch ein und warte auf die Bewilligung.",
+          "ziel": "D2"
+        }
+      ]
+    },
+    "A1": {
+      "ende": "Struktur plus Ressourcen",
+      "text": "<p>Die kleine Zone kommt, dazu fährt der Bus öfter. Erste Zahlen zeigen mehr Fussverkehr. Wer an der Urne Nein gestimmt hat, sieht das Zentrum aber noch mit denselben Augen, und Gewerbeverein und Jugendklimarat reden weiterhin nicht miteinander.</p>",
+      "frage": "Hält das beim nächsten Referendum?",
+      "bewegt": [
+        0,
+        2
+      ]
+    },
+    "A2": {
+      "ende": "Viel Arbeit, wenig bewegt",
+      "text": "<p>Die Zone wird eingerichtet, der Gewerbeverein ist zufrieden. Nach einem Jahr hat sich am Verkehr und an den Emissionen kaum etwas geändert. Die neue Regel gilt auf 200 Metern, darum herum bleibt alles beim Alten.</p>",
+      "frage": "Was hielt das System stabil?",
+      "bewegt": [
+        0
+      ]
+    },
+    "B1": {
+      "ende": "Gerecht gestaltet",
+      "text": "<p>Das Reglement kommt durch, weil der Seniorenrat es mitträgt. Es wird teurer und dauert länger als geplant: Der Rufbus kostet jedes Jahr Geld, und die Ausnahmen müssen einzeln geprüft werden.</p>",
+      "frage": "Wer hat jetzt die Kosten getragen?",
+      "bewegt": [
+        0,
+        2,
+        4
+      ]
+    },
+    "B2": {
+      "ende": "Viel Arbeit, wenig bewegt",
+      "text": "<p>Das Reglement ist rasch beschlossen. Im Seniorenrat und in den Weilern bleibt der Eindruck, übergangen worden zu sein, und der Gewerbeverein prüft das nächste Referendum. Die Regel hat sich geändert, die Unterstützung dafür fehlt.</p>",
+      "frage": "Was hielt das System stabil?",
+      "bewegt": [
+        0
+      ]
+    },
+    "C1": {
+      "ende": "Erfahrung verändert Denkmodelle",
+      "text": "<p>Der Markttag zeigt: Die Umsätze sinken nicht, viele geniessen den Platz. Gewerbeverein und Jugendklimarat haben ihn gemeinsam getragen. Die Überzeugung „Ohne Parkplätze stirbt das Gewerbe“ bekommt Risse. Der Preis: Es hat Monate gedauert, und über die Hauptstrasse entscheidet weiterhin der Kanton.</p>",
+      "frage": "Wie lange trägt ein einzelnes Experiment?",
+      "bewegt": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    "C2": {
+      "ende": "Viel Arbeit, wenig bewegt",
+      "text": "<p>Der Ton am Tisch ist gut, ein Konsens kommt trotzdem nicht zustande. Der Herbst geht vorbei, der Jugendklimarat steigt aus. Man kennt sich jetzt besser, an Regeln, Geld und Gewohnheiten hat sich nichts geändert.</p>",
+      "frage": "Was hielt das System stabil?",
+      "bewegt": [
+        3
+      ]
+    },
+    "D1": {
+      "ende": "Erfahrung verändert Denkmodelle",
+      "text": "<p>Der Versuch auf der Gemeindestrasse zeigt: Die Umsätze sinken nicht, viele geniessen den Platz. Die Überzeugung „Ohne Parkplätze stirbt das Gewerbe“ bekommt Risse. Mehrere Gemeinden fordern beim Kanton gemeinsam mehr Spielraum. Der Preis: Es braucht Zeit, und die Abhängigkeit vom Kanton bleibt.</p>",
+      "frage": "Wie lange trägt ein einzelnes Experiment?",
+      "bewegt": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    "D2": {
+      "ende": "Viel Arbeit, wenig bewegt",
+      "text": "<p>Das Gesuch ist eingereicht. Monate später liegt noch kein Entscheid vor, und die Aufmerksamkeit ist weitergezogen. Eine formelle Regel ist angestossen, sonst hat sich nichts bewegt.</p>",
+      "frage": "Was hielt das System stabil?",
+      "bewegt": [
+        0
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 Drei Monate nach dem gescheiterten Referendum erwartet der Gemeinderat von Ihnen als Gemeinderätin für Umwelt und Verkehr bis zum Herbst einen Vorschlag, wie es weitergeht. Jede Entscheidung, die Sie treffen, öffnet Türen und schliesst andere. Es gibt keine richtige Lösung, aber es gibt Entscheidungen, die mehr Ebenen des Systems in Bewegung bringen als andere.
 
-{{< h5p ch4-rebmatt-scenario title="Branching Scenario: Wie weiter in Rebmatt?" >}}
+{{< uebung ch4-rebmatt-scenario >}}
 
 ::: {.callout-tip collapse="true"}
 ## Nach dem Szenario

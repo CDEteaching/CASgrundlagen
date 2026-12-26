@@ -1,0 +1,81 @@
+/* Farben wie im Callout-System (theme.scss) */
+.uebung {
+  --ue-navy: #003A70; --ue-gruen: #5f7420; --ue-petrol: #2f6a6a; --ue-orange: #b93a17;
+  --ue-flaeche: #fff; --ue-grund: #f6f5f3; --ue-linie: #cfcbc3; --ue-auf-navy: #fff;
+  background: var(--ue-grund); border: 1px solid var(--ue-linie); border-radius: 6px;
+  padding: 1.25rem; margin: 1.5rem 0; scroll-margin-top: 5rem;
+}
+body.quarto-dark .uebung {
+  --ue-navy: #8fbcec; --ue-gruen: #b9d062; --ue-petrol: #8cc9c9; --ue-orange: #ff9a7a;
+  --ue-flaeche: #2b2f33; --ue-grund: #1f2326; --ue-linie: #4a5157; --ue-auf-navy: #14181b;
+}
+.uebung p { margin-bottom: .75rem; }
+.uebung [hidden] { display: none; }
+.uebung .ue-titel { font-size: 1.2rem; font-weight: 700; color: var(--ue-navy); }
+.uebung .ue-rundentitel { font-weight: 700; font-size: 1.05rem; outline: none; }
+.uebung .ue-schritt { font-size: .85rem; opacity: .8; }
+.uebung .ue-frage { font-weight: 700; }
+.uebung .ue-hinweis { border-left: 4px solid var(--ue-navy); padding-left: .75rem; }
+.uebung .ue-runde + .ue-runde { border-top: 1px solid var(--ue-linie); margin-top: 1.5rem; padding-top: 1.25rem; }
+
+.uebung .ue-leiste { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.uebung .ue-btn {
+  background: var(--ue-flaeche); color: inherit; border: 1px solid var(--ue-navy);
+  border-radius: 4px; padding: .5rem .9rem; min-height: 2.75rem;
+}
+.uebung .ue-btn:disabled { opacity: .45; }
+.uebung .ue-haupt { background: var(--ue-navy); color: var(--ue-auf-navy); }
+.uebung .ue-btn:focus-visible, .uebung input:focus-visible { outline: 3px solid var(--ue-orange); outline-offset: 2px; }
+
+/* Sortieren */
+.uebung .ue-karte {
+  background: var(--ue-flaeche); border: 1px solid var(--ue-linie); border-left: 5px solid var(--ue-linie);
+  border-radius: 4px; padding: .75rem 1rem; margin: 0 0 .6rem;
+}
+.uebung .ue-karte legend { float: left; width: 100%; font-size: 1rem; margin: 0 0 .5rem; padding: 0; }
+.uebung .ue-zonen { clear: both; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .92rem; }
+.uebung .ue-zonen label { display: flex; gap: .4rem; align-items: center; min-height: 2rem; cursor: pointer; }
+.uebung .ue-zonen input { accent-color: var(--ue-navy); }
+.uebung .ue-feedback { margin: .4rem 0 0; font-size: .92rem; }
+.uebung .ue-richtig { border-left-color: var(--ue-petrol); }
+.uebung .ue-richtig .ue-feedback strong { color: var(--ue-petrol); }
+.uebung .ue-falsch { border-left-color: var(--ue-orange); }
+.uebung .ue-falsch .ue-feedback strong { color: var(--ue-orange); }
+
+/* Karten */
+.uebung .ue-dialog {
+  background: var(--ue-flaeche); border: 1px solid var(--ue-linie); border-top: 5px solid var(--ue-navy);
+  border-radius: 6px; padding: 1.25rem; min-height: 11rem;
+}
+.uebung .ue-dialog.ue-offen { border-top-color: var(--ue-petrol); }
+.uebung .ue-dialog p { font-size: 1.1rem; margin: .75rem 0 0; }
+
+/* Szenario */
+.uebung .ue-optionen { display: grid; gap: .5rem; }
+.uebung .ue-option { text-align: left; }
+.uebung .ue-option:hover { background: var(--ue-navy); color: var(--ue-auf-navy); }
+.uebung .ue-profil { list-style: none; padding: 0; display: grid; gap: .5rem; grid-template-columns: repeat(3, 1fr); }
+.uebung .ue-profil li { display: flex; flex-direction: column; background: var(--ue-flaeche); border: 1px solid var(--ue-linie); border-radius: 4px; padding: .6rem .75rem; margin: 0; }
+.uebung .ue-profil .ue-bewegt { background: var(--ue-navy); border-color: var(--ue-navy); color: var(--ue-auf-navy); }
+
+/* Zeitleiste: links Grenzen, rechts Entwicklung, ab 1987 gemeinsam in der Mitte */
+.uebung .ue-legende { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-bottom: 1rem; font-size: .92rem; }
+.uebung .ue-legende span::before { content: ""; display: inline-block; width: .8em; height: .8em; margin-right: .4em; background: var(--spur); }
+.uebung .ue-spur-grenzen { --spur: var(--ue-gruen); }
+.uebung .ue-spur-entwicklung { --spur: #3b86c8; }
+.uebung .ue-spur-gemeinsam { --spur: var(--ue-navy); }
+.uebung .ue-zeitleiste { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .6rem 1.25rem; }
+.uebung .ue-zeitleiste li { background: var(--ue-flaeche); border: 1px solid var(--ue-linie); border-left: 5px solid var(--spur); border-radius: 4px; padding: .6rem .9rem; margin: 0; }
+.uebung .ue-zeitleiste li p { margin: .2rem 0 0; font-size: .95rem; }
+.uebung .ue-zeitleiste .ue-spur-grenzen { grid-column: 1; }
+.uebung .ue-zeitleiste .ue-spur-entwicklung { grid-column: 2; }
+.uebung .ue-zeitleiste .ue-spur-gemeinsam { grid-column: 1 / -1; }
+.uebung .ue-jahr { display: block; font-size: .9rem; font-weight: 700; color: var(--spur); }
+
+@media (max-width: 600px) {
+  .uebung { padding: 1rem .8rem; }
+  .uebung .ue-zeitleiste { grid-template-columns: 1fr; }
+  .uebung .ue-zeitleiste li { grid-column: 1 !important; }
+  .uebung .ue-profil { grid-template-columns: 1fr; }
+  .uebung .ue-zonen { flex-direction: column; }
+}

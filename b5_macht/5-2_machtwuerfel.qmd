@@ -48,8 +48,6 @@ Oft liegt die Hoffnung auf dem Staat: Er soll Regeln setzen und durchsetzen, was
 </video>
 ```
 
-<!-- Später ergänzen: H5P Drag and Drop "Machtwürfel Rebmatt", Kurzname ch5-machtwuerfel, Drehbuch: h5p/drehbuecher/ch5-machtwuerfel.md -->
-
 ::: {.callout-warning collapse="true"}
 ## Grenzen des Machtwürfels
 
