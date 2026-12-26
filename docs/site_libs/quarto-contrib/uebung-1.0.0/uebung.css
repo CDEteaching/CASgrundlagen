@@ -58,24 +58,8 @@ body.quarto-dark .uebung {
 .uebung .ue-profil li { display: flex; flex-direction: column; background: var(--ue-flaeche); border: 1px solid var(--ue-linie); border-radius: 4px; padding: .6rem .75rem; margin: 0; }
 .uebung .ue-profil .ue-bewegt { background: var(--ue-navy); border-color: var(--ue-navy); color: var(--ue-auf-navy); }
 
-/* Zeitleiste: links Grenzen, rechts Entwicklung, ab 1987 gemeinsam in der Mitte */
-.uebung .ue-legende { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-bottom: 1rem; font-size: .92rem; }
-.uebung .ue-legende span::before { content: ""; display: inline-block; width: .8em; height: .8em; margin-right: .4em; background: var(--spur); }
-.uebung .ue-spur-grenzen { --spur: var(--ue-gruen); }
-.uebung .ue-spur-entwicklung { --spur: #3b86c8; }
-.uebung .ue-spur-gemeinsam { --spur: var(--ue-navy); }
-.uebung .ue-zeitleiste { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .6rem 1.25rem; }
-.uebung .ue-zeitleiste li { background: var(--ue-flaeche); border: 1px solid var(--ue-linie); border-left: 5px solid var(--spur); border-radius: 4px; padding: .6rem .9rem; margin: 0; }
-.uebung .ue-zeitleiste li p { margin: .2rem 0 0; font-size: .95rem; }
-.uebung .ue-zeitleiste .ue-spur-grenzen { grid-column: 1; }
-.uebung .ue-zeitleiste .ue-spur-entwicklung { grid-column: 2; }
-.uebung .ue-zeitleiste .ue-spur-gemeinsam { grid-column: 1 / -1; }
-.uebung .ue-jahr { display: block; font-size: .9rem; font-weight: 700; color: var(--spur); }
-
 @media (max-width: 600px) {
   .uebung { padding: 1rem .8rem; }
-  .uebung .ue-zeitleiste { grid-template-columns: 1fr; }
-  .uebung .ue-zeitleiste li { grid-column: 1 !important; }
   .uebung .ue-profil { grid-template-columns: 1fr; }
   .uebung .ue-zonen { flex-direction: column; }
 }

@@ -21,7 +21,7 @@ Abschluss: kurzer Test auf ILIAS (nicht Teil dieses Repos).
 - Kapitelnummern stehen im Titel, `number-sections` ist ausgeschaltet
 - Pro Kapitel: `X_chapter.qmd` bindet die Abschnittsdateien mit `{{< include >}}` ein
 - Quizfragen: eine `.Rmd`-Datei pro Frage im Unterordner `quiz/`, eingebunden mit `exams2forms` (R-Pakete `exams` und `exams2forms` nötig)
-- Interaktive Übungen (Kapitel 1, 2, 4, 5, 6): Inhalte in `uebungen/*.json`, eingebunden mit `{{< uebung name >}}`, siehe `uebungen/README.md`
+- Interaktive Übungen (Kapitel 2, 4, 5, 6): Inhalte in `uebungen/*.json`, eingebunden mit `{{< uebung name >}}`, siehe `uebungen/README.md`
 - H5P (zurzeit nicht verwendet): `.h5p`-Exporte aus Lumi nach `h5p/source/`, dann `h5p/extract-h5p.ps1` ausführen und mit `{{< h5p name >}}` einbinden
 - Drehbücher der Übungen: `h5p/drehbuecher/`
 

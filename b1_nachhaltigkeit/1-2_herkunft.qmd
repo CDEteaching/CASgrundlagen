@@ -10,7 +10,7 @@ Der Begriff stammt aus der Forstwirtschaft. 1713 forderte der sächsische Oberbe
 
 Thomas Robert Malthus warnte Ende des 18. Jahrhunderts, die Bevölkerung wachse schneller als die Nahrungsmittelproduktion. Seine Prognose traf nicht ein, und seine Theorie wurde politisch missbraucht: Während der grossen Hungersnot in Irland (1845-1852) dienten malthusianische Argumente dazu, das Ausbleiben britischer Hilfe zu rechtfertigen. Daran lässt sich eine bleibende Frage festmachen: Wer gilt als "zu viel", wenn von Grenzen die Rede ist?
 
-1972 erschien der Bericht *The Limits to Growth* an den Club of Rome [@meadowsLimitsGrowthReport1972]. Mit Computersimulationen zeigte er, dass exponentielles Wachstum von Bevölkerung, Produktion und Umweltverbrauch in einer endlichen Welt zu einem Zusammenbruch führen kann, wenn sich nichts ändert. Der Bericht wurde als zu vereinfacht kritisiert, prägt die Debatte aber bis heute.
+1972 erschien der Bericht *The Limits to Growth* an den Club of Rome. Mit Computersimulationen zeigte er, dass exponentielles Wachstum von Bevölkerung, Produktion und Umweltverbrauch in einer endlichen Welt zu einem Zusammenbruch führen kann, wenn sich nichts ändert. Der Bericht wurde als zu vereinfacht kritisiert, prägt die Debatte aber bis heute.
 
 ### Strang 2: Was heisst Entwicklung?
 
@@ -18,7 +18,15 @@ Nach dem Zweiten Weltkrieg wurde "Entwicklung" zu einem geopolitischen Projekt, 
 
 ### Die Stränge verbinden sich
 
-{{< uebung ch1-zeitleiste >}}
+| Jahr | Ereignis | Bedeutung |
+|---|---|---|
+| 1713 | Carlowitz, *Sylvicultura oeconomica* | Erste Formulierung des Nachhaltigkeitsprinzips (Forstwirtschaft) |
+| 1972 | *Limits to Growth* [@meadowsLimitsGrowthReport1972]; UNO-Umweltkonferenz Stockholm | Grenzen des Wachstums werden zum Thema; Indira Gandhi nennt Armut "den grössten Umweltverschmutzer" |
+| 1987 | Brundtland-Bericht *Our Common Future* | Definition der nachhaltigen Entwicklung, Verbindung von Umwelt und Entwicklung |
+| 1992 | Rio-Konferenz (Erdgipfel) | Klima- und Biodiversitätskonvention, Agenda 21 mit Auftrag an die Gemeinden ("Lokale Agenda 21") |
+| 2000 | Millenniumsziele (MDGs) | Acht Ziele bis 2015, vor allem für Länder des globalen Südens |
+| 2009 | Planetare Grenzen [@rockstromSafeOperatingSpace2009] | Naturwissenschaftliche Vermessung des "sicheren Handlungsraums" |
+| 2015 | Agenda 2030 mit 17 SDGs; Pariser Klimaabkommen | Ziele gelten für alle Länder, auch für die Schweiz; Begrenzung der Erwärmung auf deutlich unter 2 °C |
 
 Der **Brundtland-Bericht** von 1987 brachte die beiden Stränge zusammen. Seine Diagnose: Globale Umweltprobleme gehen auf nicht nachhaltige Konsum- und Produktionsmuster im Norden und auf grosse Armut im Süden zurück. Daraus folgt die bis heute meistzitierte Definition:
 

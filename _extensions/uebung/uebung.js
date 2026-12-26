@@ -18,25 +18,6 @@
   var uid = 0;
 
   var typen = {
-    zeitleiste: function (root, d) {
-      var legende = el('div', 'ue-legende');
-      Object.keys(d.spuren).forEach(function (s) {
-        legende.appendChild(el('span', 'ue-spur-' + s, d.spuren[s]));
-      });
-      root.appendChild(legende);
-      var liste = el('ol', 'ue-zeitleiste');
-      d.stationen.forEach(function (s) {
-        var li = el('li', 'ue-spur-' + s.spur);
-        li.appendChild(el('span', 'ue-jahr', s.jahr));
-        li.appendChild(el('strong', '', s.titel));
-        li.appendChild(el('span', 'visually-hidden', ' (' + d.spuren[s.spur] + ')'));
-        li.appendChild(el('p', '', s.text));
-        liste.appendChild(li);
-      });
-      root.appendChild(liste);
-      root.appendChild(el('p', 'ue-hinweis', '<strong>Zum Nachdenken:</strong> ' + d.frage));
-    },
-
     sortieren: function (root, d) {
       d.runden.forEach(function (runde) {
         var box = el('div', 'ue-runde');
